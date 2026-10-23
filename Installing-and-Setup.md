@@ -32,8 +32,8 @@ These image formats work:
 - a `.cue` file together with its `.bin` file (choose the `.cue`);
 - an `.iso` or `.img` image.
 
-CHD, PBP, ECM, CSO, MDS and CCD images can't be read yet; convert them to `.cue` / `.bin`
-first. If your image is inside a `.zip` or similar archive, extract it first.
+CHD, PBP, ECM, CSO, MDS, CCD, M3U and TOC files can't be read yet; convert those images to
+`.cue` / `.bin` first. If your image is inside a `.zip` or similar archive, extract it first.
 
 **Nothing is included and nothing can be downloaded.** You need to make the images from discs
 you own. Disc 2 is optional at first: you can play until the story changes discs, and the game
@@ -193,7 +193,7 @@ settings folder listed above, after backing up any memory cards you want to keep
 
 | Problem | What to do |
 |---|---|
-| "Not a Star Ocean: The Second Story disc image" | Check you chose the right file: the `.cue`, not the `.bin`, for a cue/bin pair |
+| "Not a Star Ocean: The Second Story disc image" | The file is a CD image, but of something else. Check you chose the right file |
 | "Star Ocean: The Second Story, but another release" | Only the North American discs (SCUS-94421 / SCUS-94422) work today |
 | "The .cue file needs ... in the same folder" | The `.cue` names a `.bin` file that isn't beside it. Keep both files in one folder with their original names |
 | "This is a compressed archive" | Extract it first, then choose the `.cue` inside |
