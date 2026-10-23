@@ -237,6 +237,10 @@ or on a hosting site that accepts uploaded games. To join, you need from the hos
 
 Open the setup program and go to its **Archipelago** page:
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/setup-archipelago.png" alt="The setup program's Archipelago page with a seed file loaded and a server address, slot name and password filled in" width="640">
+</p>
+
 1. **Seed:** press **Browse...** and choose your `.apso2` file. Setup checks it at once and shows
    the seed and slot it was made for, or says what is wrong with the file.
 2. **Address:** enter the room's server address, such as `archipelago.gg:38281`. A `ws://` or
@@ -264,6 +268,9 @@ For a one-off run without changing your settings, start the game with
   usual, for example "Got Blueberries."
 - Items from other players arrive the next time you are free to walk around, with a banner such
   as "Received Revival Card from Alice."
+
+  <img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/ap-item-received.png" alt="A banner reading 'Received Blueberries from Bob' over the village of Arlia" width="560">
+
 - Each save's Archipelago progress is kept in a small file beside the memory card (for example
   `memcard1.slot03.ap.json`), so the card itself stays compatible with the console.
 

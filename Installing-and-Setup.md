@@ -81,6 +81,10 @@ The setup program has seven pages, listed down the side. The buttons at the bott
 
 ### Discs
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/setup-discs.png" alt="The setup program's Discs page with both North American discs chosen and verified" width="640">
+</p>
+
 Choose **Disc 1** and **Disc 2** with **Browse...**, or press **Auto-detect**. Next to each
 disc, a line tells you what the program found, for example "Disc 1, North American release:
 OK", or what is wrong ("That is Disc 2. Please choose Disc 1 here.", "File not found. Was it
@@ -143,6 +147,10 @@ plays unmodified. See [Modding](Modding).
 
 ### Archipelago
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/setup-archipelago.png" alt="The setup program's Archipelago page with a seed file loaded and a server address, slot name and password filled in" width="640">
+</p>
+
 Where you choose an Archipelago seed file and, to play online, the room's server, your slot
 name and its password. With no seed, the game plays as the original. See
 [Archipelago](Archipelago#connecting).
@@ -157,6 +165,10 @@ name and its password. With no seed, the game plays as the original. See
 The game opens with the startup logos and the opening movie, then the title screen: **New
 Game**, **Continue** and **Voice Collection**, as in the original. New Game goes through the
 original's own start-up choices, including whether to follow Claude or Rena.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/title-screen.png" alt="The title screen, with New Game, Continue and Voice Collection" width="560">
+</p>
 
 Later, you can start the game directly with `shattered-stars.exe` / `./shattered-stars`. It
 reads the same settings.

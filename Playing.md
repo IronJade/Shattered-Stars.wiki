@@ -3,6 +3,17 @@
 Shattered Stars plays like the original game. This page covers the controls, saving, the disc
 change, the settings, and the few things that are different from the PlayStation.
 
+<table>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/field-arlia.png" alt="Claude in the village of Arlia, near its fountain"><br><sub>A field map: Arlia, an early town on Expel</sub></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/world-map.png" alt="The world map, with the party leader approaching a town gate and the minimap in the corner"><br><sub>The world map</sub></td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/battle-spell.png" alt="A forest battle with an ice spell and Thunderbolt on screen at once"><br><sub>A battle, with two spells on screen at once (party stats raised for the capture)</sub></td>
+    <td><img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/camp-status.png" alt="The camp menu's Status page for Claude: stats, equipment and portrait"><br><sub>The camp menu's Status page</sub></td>
+  </tr>
+</table>
+
 ## Controls
 
 The game reads your keyboard or gamepad as a PlayStation controller. These are the defaults:

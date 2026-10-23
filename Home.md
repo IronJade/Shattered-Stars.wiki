@@ -1,5 +1,9 @@
 # Shattered Stars
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/title-screen.png" alt="The Shattered Stars title screen: the Star Ocean logo over a starfield, with New Game, Continue and Voice Collection" width="720">
+</p>
+
 **Shattered Stars** is a native PC port of *Star Ocean: The Second Story*, the PlayStation
 role-playing game, in its North American release. The game's code has been rewritten by hand
 in modern C++ (C++20), with SDL3 and OpenGL underneath. It runs on Windows and Linux as an
