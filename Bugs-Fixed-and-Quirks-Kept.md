@@ -48,12 +48,12 @@ for example `SS_HELD_FIXES=S5`. This changes gameplay, so it is not meant for no
 
 | Area | Fixed | Avoided | Kept or held | Total |
 |---|---:|---:|---:|---:|
-| Battle and stages | 7 | 6 | 4 | 17 |
+| Battle and stages | 10 | 6 | 4 | 20 |
 | Enemies | 9 | 2 | 3 (and 1 not a bug) | 15 |
 | Field effects, and party killer moves | 8 | 7 | 3 | 18 |
 | Field, menus and events | 5 | 4 | 1 | 10 |
 | Spells and items | 11 | 1 | 8 | 20 |
-| **All** | **40** | **20** | **19** (and 1 not a bug) | **80** |
+| **All** | **43** | **20** | **19** (and 1 not a bug) | **83** |
 
 The crash and memory cases from every area are also gathered in one table at the end.
 
@@ -71,6 +71,9 @@ The crash and memory cases from every area are also gathered in one table at the
 | B12 | On the same stage, the first hanging object never falls after a spell's finishing hit, because the fall check looks at the wrong object | **Kept (gameplay)**: it decides whether the object falls |
 | B13 | On the stage with the mine cart, the damage number said 50 while the cart took 100 HP | **Fixed**: the number shows the 100 actually taken |
 | B14 | When a party member first jumps at a flying enemy depends on a value nobody set: whatever the stage file left in that spot of memory | **Kept (gameplay)**, and reproduced exactly: the port works out the value the console would read, so the jump starts on the same frame |
+| B18 | In a killer move's ribbon trail, when the trail's first segment was off screen, the first segment drawn started from leftover values nobody had set, which could stretch it across the screen | **Fixed**, visual only: that segment works out its own starting edge. In every recorded case the graphics chip dropped the stretched piece either way, so those frames are unchanged |
+| B19 | The stage lens flare's fan of triangles left the camera's roll out of its first point, so with the camera rolled one wedge overlapped its neighbour (a brighter wedge) and another was left open | **Fixed**, visual only. The roll was 0 at every flare in the recordings and a sweep of 64 stages, so no recorded frame changes |
+| B20 | One kind of stage-model polygon (lit flat triangles) was cut off at an eighth of the distance every other kind reaches, because its depth test ran before a shift instead of after | **Fixed**, visual only. No stage model uses that kind; the few spell polygons it restores in the recordings are hidden behind nearer ones |
 
 B4, B6, B7, B8, B15, B16 and B17 are memory problems; see [Crashes and memory errors](#crashes-and-memory-errors).
 

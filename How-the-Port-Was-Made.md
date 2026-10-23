@@ -88,8 +88,8 @@ At the time of writing, `functions.csv` has **5,452 functions** across 149 code 
 
 | Confidence | Functions | Meaning |
 |---|---:|---|
-| Confirmed | 5,446 | Read in full, or checked against live data or the reimplementation |
-| Likely | 6 | Consistent with the code and its callers |
+| Confirmed | 5,452 | Read in full, or checked against live data or the reimplementation |
+| Likely | 0 | Consistent with the code and its callers |
 | Guess | 0 | A working name from call sites only |
 
 And by port status:
@@ -194,7 +194,6 @@ The game is finishable from start to end, but work continues:
 - **Archipelago:** entrance shuffle is designed but not built; the `.apworld` release and the
   request for official Archipelago support are still to come.
 - **Mods:** a full mod manager is being built ([Modding](Modding)).
-- **The catalog:** the last six "likely" functions are being confirmed.
 - **The reference suite:** 116 references have no automated recipe yet (mostly menu, world-map
   and early field-effect recordings).
 - **Known small differences:** a battle voice line's talking pose is a few frames shorter,
