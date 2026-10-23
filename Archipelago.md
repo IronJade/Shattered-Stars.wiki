@@ -4,6 +4,13 @@ Shattered Stars can play *Star Ocean: The Second Story* as part of an
 [Archipelago](https://archipelago.gg) multiworld. The network client is built into the game,
 so there is no separate client program to run.
 
+> [!WARNING]
+> **Don't use `world_mode: open_world` with `so2.apworld` 0.1.0** (the 0.01.00 release). Some
+> open-world seeds can't be finished: a ship pass can end up behind its own landing, and a key
+> needed later can be placed on Hoffmann Ruins or El, which only the story's ships reach. The
+> default story mode is not affected. A fixed world (0.1.1) is being tested; until it is
+> published, play story mode.
+
 ## What is Archipelago?
 
 Archipelago is a multiworld randomizer. Several players, each playing their own game (and not
