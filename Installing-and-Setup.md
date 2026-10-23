@@ -1,0 +1,203 @@
+# Installing and Setup
+
+This page takes you from download to the title screen. It covers what you need, how to choose
+your disc images, and the setup program's pages.
+
+## What you need
+
+| | Windows | Linux |
+|---|---|---|
+| System | 64-bit Windows | 64-bit (x86-64) Linux with glibc 2.36 or newer (the release is built on Debian 12) |
+| Graphics | OpenGL 3.3 | OpenGL 3.3 |
+| Controls | Keyboard, or any gamepad SDL recognises | The same |
+| The game | Images of your own *Star Ocean: The Second Story* discs, North American release | The same |
+
+There is no macOS build today.
+
+### Your disc images
+
+Shattered Stars needs the **North American** discs. The setup program checks each image and
+tells you if it is the right one:
+
+| Disc | Product code |
+|---|---|
+| Disc 1 | SCUS-94421 |
+| Disc 2 | SCUS-94422 |
+
+Images from the European (PAL) or Japanese releases are recognised as "another release" and
+are not accepted yet.
+
+These image formats work:
+
+- a `.cue` file together with its `.bin` file (choose the `.cue`);
+- an `.iso` or `.img` image.
+
+CHD, PBP, ECM, CSO, MDS and CCD images can't be read yet; convert them to `.cue` / `.bin`
+first. If your image is inside a `.zip` or similar archive, extract it first.
+
+**Nothing is included and nothing can be downloaded.** You need to make the images from discs
+you own. Disc 2 is optional at first: you can play until the story changes discs, and the game
+asks for it then, as the console did.
+
+## Downloads
+
+Each release has two packages, one per system, on the
+[Releases page](https://github.com/IronJade/Shattered-Stars/releases). The first release's
+files will be:
+
+| Package | Contents |
+|---|---|
+| `ShatteredStars-0.01.00-win64.zip` | `shattered-stars.exe` (the game), `setup.exe` (the setup program), `SDL3.dll`, the README, `LICENSE`, the third-party licences and an empty `discs` folder |
+| `ShatteredStars-0.01.00-linux-x86_64.tar.gz` | `shattered-stars` (the game), `shattered-stars-setup` (the setup program), the README, `LICENSE`, the third-party licences and an empty `discs` folder |
+
+The packages are self-contained: there is no installer, and nothing else to install. If no
+release is published yet, see [Building from Source](Building-from-Source).
+
+## Installing
+
+**Windows:** unzip `ShatteredStars-0.01.00-win64.zip` anywhere you like, for example in your
+Documents folder, and run **`setup.exe`**.
+
+**Linux:** unpack the archive and run the setup program:
+
+```sh
+tar xzf ShatteredStars-0.01.00-linux-x86_64.tar.gz
+cd ShatteredStars-0.01.00-linux-x86_64
+./shattered-stars-setup
+```
+
+You can also start the game itself (`shattered-stars.exe` or `./shattered-stars`) straight
+away: while it has no Disc 1, it opens the setup program by itself.
+
+### The quickest way: the discs folder
+
+Put your disc images in the **`discs`** folder next to the game. Subfolders are fine. The game
+finds them by itself, and the setup program's **Auto-detect** button fills them in.
+
+## The setup program
+
+The setup program has seven pages, listed down the side. The buttons at the bottom are
+**Quit**, **Save** and **Save & Play**. If you try to quit with unsaved changes, it asks first.
+
+### Discs
+
+Choose **Disc 1** and **Disc 2** with **Browse...**, or press **Auto-detect**. Next to each
+disc, a line tells you what the program found, for example "Disc 1, North American release:
+OK", or what is wrong ("That is Disc 2. Please choose Disc 1 here.", "File not found. Was it
+moved or renamed?"). **Open discs folder** opens the folder the game searches; hold the mouse
+over the button to see every folder it looks in.
+
+### Display
+
+| Setting | Choices |
+|---|---|
+| Window mode | **Windowed** (a window you can move and resize), **Borderless full screen** (covers the screen at the desktop's resolution; switching to other programs is instant) or **Full screen** (takes over the monitor at the resolution you choose) |
+| Monitor | Shown when you have more than one display |
+| Window size | Windowed mode: 320 x 240 times 1, 2, 3 and so on; 3x is the default |
+| Resolution | Full screen mode: the desktop's resolution or any mode the monitor offers |
+| Vertical sync | Shows each frame in step with the monitor's refresh, so the picture never tears |
+| Dithering | The PlayStation's colour dithering, as on a real console. Off gives smooth, banded gradients |
+
+The picture keeps its original shape at any size. While playing, **F11** or **Alt+Enter**
+switches between the window and full screen.
+
+### Sound
+
+**Sound on**, and a **Volume** slider from 0 to 100%. Music, voices and sound effects all
+follow this volume.
+
+### Controls
+
+A table with a box for each PlayStation button, one column for the keyboard and one for the
+gamepad. Click a box, then press the key or gamepad button you want for it. **Esc** cancels,
+**Delete** unbinds, and **Reset to defaults** puts everything back. The page warns you when
+one key or button is set to press two PlayStation buttons.
+
+Under **Analog stick** you can choose whether the left stick also works the d-pad (in menus,
+as on the console), and set the stick's **Dead zone**. Raise the dead zone if your character
+walks by itself; **Game's** goes back to the game's own value.
+
+The default buttons are listed on [Playing](Playing#controls).
+
+### Memory cards
+
+The game saves on memory card images, just like a PlayStation's cards. One save takes one of a
+card's 15 blocks. For each of the two slots you can:
+
+- tick or untick **Card inserted**;
+- choose a card file with **Browse...**, or go back to the default card;
+- see what is on it: how many Star Ocean saves it holds, or a warning if it is unformatted or
+  not a card image at all.
+
+Card 1 is `memcard1.mcd` in the settings folder (see below). If the file doesn't exist yet,
+the game creates a new, formatted card when it starts. Slot 2 is empty until you insert a card
+there (its default file is `memcard2.mcd`); each slot needs its own file. Raw 128 KB cards from emulators (`.mcd`,
+`.mcr`) work as they are. A DexDrive save (`.gme`) can be turned into a card with **Make a .mcd
+copy**. More on saves: [Playing](Playing#saves-and-memory-cards).
+
+### Mods
+
+The folder the game reads mod patch files from, with **Browse...**, **Default** and **Open
+folder**. The page tells you how many patch files it found. With no patch files, the game
+plays unmodified. See [Modding](Modding).
+
+### Archipelago
+
+Where you choose an Archipelago seed file and, to play online, the room's server, your slot
+name and its password. With no seed, the game plays as the original. See
+[Archipelago](Archipelago#connecting).
+
+## The first launch
+
+1. Choose your discs on the **Discs** page. The status line at the bottom says "Ready to play."
+   once Disc 1 is accepted.
+2. Look over **Display**, **Sound** and **Controls** if you like. The defaults work.
+3. Press **Save & Play**.
+
+The game opens with the startup logos and the opening movie, then the title screen: **New
+Game**, **Continue** and **Voice Collection**, as in the original. New Game goes through the
+original's own start-up choices, including whether to follow Claude or Rena.
+
+Later, you can start the game directly with `shattered-stars.exe` / `./shattered-stars`. It
+reads the same settings.
+
+## Where your files live
+
+The settings, memory cards and mods are kept in your user folder, not next to the game, so a
+new version of the game can replace the old one without touching them.
+
+| | Windows | Linux |
+|---|---|---|
+| The game | `shattered-stars.exe` | `shattered-stars` |
+| The setup program | `setup.exe` | `shattered-stars-setup` |
+| Settings | `%APPDATA%\ShatteredStars\config.ini` | `~/.config/shattered-stars/config.ini` (or `$XDG_CONFIG_HOME/shattered-stars/`) |
+| Memory card 1 | `memcard1.mcd` beside `config.ini` | The same |
+| Mods | `mods\` beside `config.ini` | `mods/` beside `config.ini` |
+| Disc folders searched | `discs\` next to the game, or beside `config.ini` | `discs/` next to the game, or beside `config.ini` |
+
+`config.ini` is plain `key=value` text. The setup program writes it, and keeps any keys it
+doesn't know.
+
+**Back up your memory card** by copying `memcard1.mcd` somewhere safe.
+
+## Updating and uninstalling
+
+To update, unpack the new package and use it in place of the old one. Your settings and memory
+cards stay where they are. If you keep your disc images in the old package's `discs` folder,
+move them across (or into the `discs` folder beside `config.ini`, which every version reads).
+
+To uninstall, delete the game's folder. To remove your settings and saves as well, delete the
+settings folder listed above, after backing up any memory cards you want to keep.
+
+## If something goes wrong
+
+| Problem | What to do |
+|---|---|
+| "Not a Star Ocean: The Second Story disc image" | Check you chose the right file: the `.cue`, not the `.bin`, for a cue/bin pair |
+| "Star Ocean: The Second Story, but another release" | Only the North American discs (SCUS-94421 / SCUS-94422) work today |
+| "The .cue file needs ... in the same folder" | The `.cue` names a `.bin` file that isn't beside it. Keep both files in one folder with their original names |
+| "This is a compressed archive" | Extract it first, then choose the `.cue` inside |
+| The game asks for Disc 2 | Choose Disc 2 in setup. See [Playing](Playing#changing-discs) |
+| Your character walks by itself | Raise the stick's dead zone on the Controls page |
+
+Still stuck? See the [FAQ](FAQ), or [report a bug](Contributing#reporting-a-bug).

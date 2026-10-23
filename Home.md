@@ -1,1 +1,80 @@
-Welcome to the Shattered-Stars wiki!
+# Shattered Stars
+
+**Shattered Stars** is a native PC port of *Star Ocean: The Second Story*, the PlayStation
+role-playing game, in its North American release. The game's code has been rewritten by hand
+in modern C++ (C++20), with SDL3 and OpenGL underneath. It runs on Windows and Linux as an
+ordinary program and plays from images of your own game discs.
+
+It is **not an emulator**, and it contains **no game code or data**. Everything the game
+needs (maps, models, music, text, movies) is read from your disc images while you play.
+
+- Source code: [github.com/IronJade/Shattered-Stars](https://github.com/IronJade/Shattered-Stars)
+- Version: 0.01.00 (the first release)
+- Licence: MIT
+- Maintainer: IronJade
+
+## Highlights
+
+- **The whole game, start to finish.** Both discs, every field map, the world map, every
+  battle and all 85 private endings. The game can be finished from New Game to the credits.
+- **Checked against the original.** Each system was compared with the original game running
+  in the PCSX-Redux emulator: screens, battles, random numbers, sound and save data.
+- **Full speed.** No slowdown when the screen gets busy, and no waiting for the disc to load.
+- **Your saves still work.** Saves use memory card images that are byte-compatible with the
+  original. Cards from emulators work, and DexDrive saves can be converted.
+- **Bugs fixed, gameplay kept.** The original's bugs are corrected only where the fix doesn't
+  change how the game plays. Every decision is listed on
+  [Bugs Fixed and Quirks Kept](Bugs-Fixed-and-Quirks-Kept).
+- **Keyboard or gamepad.** Every button can be rebound. Gamepads have analog walking and
+  rumble.
+- **Window or full screen.** Choose windowed, borderless or exclusive full screen, with
+  optional PlayStation-style colour dithering.
+- **Archipelago built in.** Play in an [Archipelago](Archipelago) multiworld randomizer, with
+  the network client built into the game.
+- **Mods without touching your discs.** Small patch files can change chests, doors, items,
+  shops and enemy stats as the game loads ([Modding](Modding)).
+
+## Status
+
+The port is complete enough to play the whole game:
+
+| Part | State |
+|---|---|
+| Title screen, logos and movies | Done |
+| Field maps, events, shops, menus, item creation | Done, both discs |
+| World map, vehicles | Done |
+| Battles: every enemy, character, spell and item | Done; all 564 encounters run without crashing |
+| Disc change | Done; the game moves to Disc 2 where the original asks for it |
+| Endings | All 85 private endings play |
+| Saves | Byte-compatible with real memory cards |
+| Archipelago | Playable; more options are planned |
+| Mod manager | Being built ([Modding](Modding)) |
+
+Finished releases will be on the
+[Releases page](https://github.com/IronJade/Shattered-Stars/releases) once they are
+published. Until then, you can [build it from source](Building-from-Source).
+
+## Pages
+
+**Playing**
+- [Installing and Setup](Installing-and-Setup): downloads, requirements, choosing your disc
+  images, and the first launch
+- [Playing](Playing): controls, saves, the disc change, settings, and what's different from
+  the console
+- [Bugs Fixed and Quirks Kept](Bugs-Fixed-and-Quirks-Kept): every bug in the original game and
+  how the port handles it
+- [Archipelago](Archipelago): the multiworld randomizer
+- [FAQ](FAQ): common questions
+
+**Making and modding**
+- [Modding](Modding): an overview of the patch files
+- [Building from Source](Building-from-Source): compile the game and run its tests
+- [How the Port Was Made](How-the-Port-Was-Made): the method, for technical readers
+- [Contributing](Contributing): reporting bugs and proposing fixes
+
+## Legal
+
+Shattered Stars contains no code, graphics, sound or other data from *Star Ocean: The Second
+Story*. To play, you need your own copy of the game's discs. This project is not affiliated
+with or endorsed by Square Enix, tri-Ace or Sony Interactive Entertainment. *Star Ocean* is a
+trademark of Square Enix. PlayStation is a trademark of Sony Interactive Entertainment.

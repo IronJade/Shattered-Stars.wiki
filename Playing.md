@@ -1,0 +1,137 @@
+# Playing
+
+Shattered Stars plays like the original game. This page covers the controls, saving, the disc
+change, the settings, and the few things that are different from the PlayStation.
+
+## Controls
+
+The game reads your keyboard or gamepad as a PlayStation controller. These are the defaults:
+
+| PlayStation button | Keyboard | Gamepad |
+|---|---|---|
+| D-pad | Arrow keys | D-pad |
+| Cross | Z | South button (A on Xbox-style pads) |
+| Circle | X | East button (B) |
+| Square | A | West button (X) |
+| Triangle | S | North button (Y) |
+| Start | Enter | Start |
+| Select | Backspace | Back / Select |
+| L1 / R1 | Q / W | Left / right shoulder |
+| L2 / R2 | 1 / 2 | Left / right trigger |
+| L3 / R3 | (none) | Left / right stick click |
+
+**Gamepads** work through SDL and act as a DualShock in analog mode. The left stick walks, as
+it did on the console, and also works the d-pad in menus. The game's own Vibration setting
+drives the rumble. The keyboard on its own acts as a plain digital pad.
+
+**Rebinding:** open the setup program's **Controls** page, click a box and press the key or
+button you want. See [Installing and Setup](Installing-and-Setup#controls).
+
+**Window keys** while playing:
+
+| Key | Does |
+|---|---|
+| F11 or Alt+Enter | Switch between the window and full screen |
+| Esc | Close the game straight away, so save first |
+
+## Saves and memory cards
+
+The game saves exactly as on the PlayStation: at save points, onto a memory card. The card is
+a file on your computer.
+
+- **Card 1** is `memcard1.mcd` in the settings folder (`%APPDATA%\ShatteredStars\` on Windows,
+  `~/.config/shattered-stars/` on Linux). It is created, already formatted, the first time you
+  play.
+- **Card 2** is empty unless you insert one on the setup program's **Memory cards** page.
+- Each card has 15 blocks, and a save takes one block.
+
+**Saves are byte-compatible with the original.** A save made in Shattered Stars loads in the
+original game (for example in an emulator), and a save made in the original loads in
+Shattered Stars with the same state. That means you can:
+
+- carry on from a save made in an emulator: point a slot at its raw 128 KB card (`.mcd` or
+  `.mcr`) on the **Memory cards** page;
+- use a DexDrive save (`.gme`): the **Make a .mcd copy** button on the same page converts it
+  into a card;
+- take a Shattered Stars card back to an emulator.
+
+The game writes to the card it uses, so work on a copy when you try an old card for the first
+time. To back up your saves, copy the card file.
+
+When you play an [Archipelago](Archipelago) seed, its progress is kept in a small file beside
+the memory card (for example `memcard1.slot03.ap.json`), so the card itself stays
+compatible with the console.
+
+## Changing discs
+
+The story moves from Disc 1 to Disc 2 partway through, as on the console.
+
+- If you chose Disc 2 in the setup program, the change happens by itself where the original
+  asked you to swap discs. The game also finds Disc 2 on its own in Disc 1's folder, in a
+  folder named like Disc 1's (for example "... (Disc 2)" beside "... (Disc 1)"), or in a
+  `discs` folder.
+- If not, the game shows the original's "insert disc" screen. Choose Disc 2 in the setup
+  program, then press the action button (it stands in for closing the disc lid). The game
+  checks the images again and says "Wrong Disc" if it still can't find Disc 2.
+
+## Settings
+
+All settings are in the setup program, which writes them to `config.ini`:
+
+| Page | What you set |
+|---|---|
+| Discs | Your Disc 1 and Disc 2 images |
+| Display | Windowed, borderless or full screen; window size or resolution; monitor; vertical sync; dithering |
+| Sound | Sound on or off; volume |
+| Controls | Keyboard and gamepad buttons; the analog stick |
+| Memory cards | The card file in each slot |
+| Mods | The mods folder |
+| Archipelago | Seed file, server, slot name and password |
+
+The game's own options, such as vibration, are in its in-game menus, as on the console.
+
+Each page is described on [Installing and Setup](Installing-and-Setup#the-setup-program).
+
+## What's different from the console
+
+Shattered Stars aims to play **better** than the original without changing **how** it plays.
+Hit timing, damage, difficulty and pacing are the original's.
+
+| | On the console | In Shattered Stars |
+|---|---|---|
+| Slowdown | The game slows down when the screen is busy, for example several enemies casting at once | No slowdown: the game always runs at full speed |
+| World map | Usually runs at 20 frames a second | Runs at its full frame rate |
+| Loading | Waits for the disc | Loads at once |
+| The original's bugs | Present | Fixed where the fix doesn't change how the game plays; see [Bugs Fixed and Quirks Kept](Bugs-Fixed-and-Quirks-Kept) |
+| Picture | Fixed TV picture | Any window size or full screen; dithering optional |
+| Saves | Memory cards | Memory card files, compatible both ways |
+| Extras | | [Archipelago](Archipelago) and [mods](Modding) |
+
+Because loading is instant, a character's talking pose during a battle voice line can be a
+few frames shorter than on the console, which waited for the voice clip to load from the
+disc. Nothing else about the battle changes.
+
+The original showed a notice when the disc lid was open or a read failed. Disc images never do
+either, so those notices don't appear.
+
+## Command-line options
+
+You never need these to play, but they can be handy. Run `shattered-stars --help` for the full
+list.
+
+| Option | Does |
+|---|---|
+| `--disc1 IMAGE`, `--disc2 IMAGE` | Use these disc images (remembered in `config.ini`) |
+| `--memcard1 FILE`, `--memcard2 FILE` | Use these card files |
+| `--no-memcard` | Play with no memory card |
+| `--dither`, `--no-dither` | Turn dithering on or off |
+| `--mods DIR` | Read mods from another folder |
+| `--ap-seed FILE` | Play an [Archipelago](Archipelago#playing-offline) seed for this run only |
+| `--debug` | Open a debug console in the terminal, for testing (see below) |
+| `--version` | Print the version and exit |
+
+**The debug console** (`--debug`) is meant for testing and bug reports. You type commands into
+the terminal the game was started from; `help` lists them. They include `where` (where you
+are), `warp` (move to another map), `fol`, `item`, `heal`, `flag`, `battle` and `noclip`. A
+status line (map, the leader's position, Fol) is shown over the picture and in the window
+title. These commands change your game directly, so use them on a copy of your memory card.
