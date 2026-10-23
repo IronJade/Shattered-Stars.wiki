@@ -12,12 +12,12 @@ python3 tools/so2_mod.py door DISC.cue MAP INDEX --to NEW_MAP [--x X --y Y --z Z
 
 | Page | Doors | Areas |
 |---|---|---|
-| [Maps 1-153](Reference-Doors-1-153) | 448 | Expel, Arlia Village, Planet Milocinia, Shingo Forest, Lacour Front Line, Field of Power and 20 more |
+| [Maps 1-153](Reference-Doors-1-153) | 448 | Expel, Arlia Village, Planet Milocinia, Shingo Forest, Lacour Front Line, Field of Power and 21 more |
 | [Maps 154-299](Reference-Doors-154-299) | 448 | Town of Herlie, Zand's Mansion, Port Hilton, Inn Hilton Island, Skill Guild Skill Power, Tavern Stone and 18 more |
-| [Maps 300-473](Reference-Doors-300-473) | 432 | Fun City Fighting Arena, Fun City, Town of Armlock, Transporter Portal of Sealing, Giveaway, Mountain Palace and 22 more |
-| [Maps 474-614](Reference-Doors-474-614) | 450 | Port Hilton, Hoffmann Ruins, Cross Cave, Ship to El, Field of Intelligence, Eluria Tower and 4 more |
-| [Maps 615-765](Reference-Doors-615-765) | 449 | Field of Power, L'Aqua, disc-swap trigger, Eluria Tower, Field of Intelligence, Field of Courage and 6 more |
-| [Maps 766-1048](Reference-Doors-766-1048) | 214 | Cave of Trials Level 1, Expel, Energy Nede |
+| [Maps 300-473](Reference-Doors-300-473) | 432 | Fun City Fighting Arena, Fun City, Town of Armlock, Transporter Portal of Sealing, Giveaway, Mountain Palace and 21 more |
+| [Maps 474-614](Reference-Doors-474-614) | 450 | Lacour Castle, Hoffmann Ruins, Cross Cave, Ship to El, Field of Intelligence, Eluria Tower and 4 more |
+| [Maps 615-765](Reference-Doors-615-765) | 449 | Field of Power, The Outer Wall, disc-swap trigger, Eluria Tower, Field of Intelligence, Field of Courage and 7 more |
+| [Maps 766-1048](Reference-Doors-766-1048) | 214 | Cave of Trials, Expel, Energy Nede |
 
 ---
 

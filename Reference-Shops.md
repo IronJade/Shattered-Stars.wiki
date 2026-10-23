@@ -158,7 +158,7 @@ no map found that opens it
 
 ### Shop 15
 
-map 105 Port of Clik: entrance / threshold area; map 106 Port of Clik: interior room, about 2 doors in from the entrance
+map 105 Port of Clik: market square (stairs, fountain statue); map 106 Port of Clik: market square (stairs, fountain statue)
 
 | Index | Item | Name |
 |---|---|---|
@@ -167,7 +167,7 @@ map 105 Port of Clik: entrance / threshold area; map 106 Port of Clik: interior 
 
 ### Shop 16
 
-map 105 Port of Clik: entrance / threshold area; map 106 Port of Clik: interior room, about 2 doors in from the entrance
+map 105 Port of Clik: market square (stairs, fountain statue); map 106 Port of Clik: market square (stairs, fountain statue)
 
 | Index | Item | Name |
 |---|---|---|
@@ -600,7 +600,7 @@ map 446 Lacour Front Line: Lacour front line Arsenal
 
 ### Shop 53
 
-map 233 Eluria Colony: interior room, about 1 door in from the entrance
+map 233 Eluria Colony: Weapons Shop (Arsenal)
 
 | Index | Item | Name |
 |---|---|---|
@@ -977,7 +977,7 @@ map 323 Giveaway: Rokumondo's Secondhand Shop
 
 ### Shop 83
 
-map 126 Mars Village: entrance / threshold area
+map 126 Mars Village: village street (shops)
 
 | Index | Item | Name |
 |---|---|---|

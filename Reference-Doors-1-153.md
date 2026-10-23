@@ -12,39 +12,39 @@
 |---|---|---|---|---|---|---|---|
 | 0 | 71 | Salva Drift: dark cave bridge, dead end off the tunnel | 0 | -1157 | 0 | 966 | 270 |
 | 1 | 385 | Lasguss Mountain: entrance / threshold area | 0 | -1009 | 0 | 8 | 0 |
-| 2 | 808 | Cave of Trials Level 1: Cave of Trials Level 11 | 0 | -1248 | 0 | 117 | 180 |
-| 3 | 794 | Cave of Trials Level 1: Cave of Trials Level 10 | 0 | 336 | 0 | -162 | 257 |
+| 2 | 808 | Cave of Trials: Cave of Trials Level 11 | 0 | -1248 | 0 | 117 | 180 |
+| 3 | 794 | Cave of Trials: Cave of Trials Level 10 | 0 | 336 | 0 | -162 | 257 |
 | 4 | 313 | Transporter Portal of Sealing: Transporter Portal of Sealing | 0 | 650 | -195 | 667 | 180 |
 | 5 | 18 | Arlia Village: north: fountain square | 0 | 630 | 0 | -193 | 90 |
-| 6 | 673 | Fienal: entrance / threshold area | 0 | 0 | 0 | -89 | 90 |
-| 7 | 144 | Town of Herlie: entrance / threshold area | 0 | 251 | 0 | -63 | 88 |
-| 8 | 342 | Mountain Palace: entrance / threshold area | 0 | 251 | 0 | -63 | 88 |
-| 9 | 553 | Field of Intelligence: entrance / threshold area | 0 | -1453 | 0 | 1600 | 180 |
+| 6 | 673 | Fienal: mid floors, toward Vesper & Decus (Floor 5): chest room (Spring Water, Pleiad Sword, Fresh Syrup) | 0 | 0 | 0 | -89 | 90 |
+| 7 | 144 | Town of Herlie: market street (shop stalls, signposted) | 0 | 251 | 0 | -63 | 88 |
+| 8 | 342 | Mountain Palace: Ashton's path (west archway, toward Nightmare), about 2 doors in from the entrance | 0 | 251 | 0 | -63 | 88 |
+| 9 | 553 | Field of Intelligence: main floor, spinning-switch chamber (2 of 2) | 0 | -1453 | 0 | 1600 | 180 |
 | 10 | 27 | Arlia Village: Rena's House (inside) | 0 | 0 | 0 | 0 | 0 |
-| 11 | 685 | Fienal: entrance / threshold area | 0 | 0 | 0 | 0 | 0 |
-| 12 | 686 | L'Aqua: entrance / threshold area | 0 | 0 | 0 | 0 | 0 |
-| 13 | 657 | Fienal: entrance / threshold area | 0 | 0 | 0 | 0 | 0 |
-| 14 | 157 | Town of Herlie: entrance / threshold area | 0 | 9 | 0 | -161 | 180 |
-| 15 | 618 | L'Aqua: entrance / threshold area | 0 | -249 | 0 | -115 | 90 |
-| 16 | 478 | Hoffmann Ruins: entrance / threshold area | 0 | -127 | 0 | 255 | 90 |
-| 17 | 482 | Hoffmann Ruins: entrance / threshold area | 0 | -191 | 0 | 16 | 88 |
-| 18 | 307 | Town of Armlock: entrance / threshold area | 0 | 912 | 0 | 767 | 230 |
-| 19 | 318 | Giveaway: entrance / threshold area | 0 | 1256 | 0 | 323 | 180 |
-| 20 | 372 | Mountain Palace: entrance / threshold area | 0 | 308 | 0 | 833 | 181 |
-| 21 | 355 | Mountain Palace: entrance / threshold area | 0 | -147 | 0 | 890 | 180 |
+| 11 | 685 | Fienal: Floor 8: Indalecio's chamber -- final boss (Indalecio Celesta) | 0 | 0 | 0 | 0 | 0 |
+| 12 | 686 | L'Aqua: ritual chamber (fire, wall symbols) | 0 | 0 | 0 | 0 | 0 |
+| 13 | 657 | Fienal: the lobby: boss room (Ruprecht, Nicolus & Jibril; also where Marsilio ambushes the first trip) | 0 | 0 | 0 | 0 | 0 |
+| 14 | 157 | Town of Herlie: Eleanor's House, upstairs | 0 | 9 | 0 | -161 | 180 |
+| 15 | 618 | The Outer Wall: flower-lined path (switchback) | 0 | -249 | 0 | -115 | 90 |
+| 16 | 478 | Hoffmann Ruins: entrance (exterior ruins facade) | 0 | -127 | 0 | 255 | 90 |
+| 17 | 482 | Hoffmann Ruins: entrance & approach, about 2 doors in from the entrance | 0 | -191 | 0 | 16 | 88 |
+| 18 | 307 | Town of Armlock: side street (toward the restaurant) | 0 | 912 | 0 | 767 | 230 |
+| 19 | 318 | Giveaway: snowy courtyard (snowman) | 0 | 1256 | 0 | 323 | 180 |
+| 20 | 372 | Mountain Palace: Ernest's path (east passageway, toward the Flarelizards), about 4 doors in from the entrance | 0 | 308 | 0 | 833 | 181 |
+| 21 | 355 | Mountain Palace: entrance (guard post) | 0 | -147 | 0 | 890 | 180 |
 | 22 | 71 | Salva Drift: dark cave bridge, dead end off the tunnel | 0 | -1157 | 0 | 966 | 270 |
-| 23 | 318 | Giveaway: entrance / threshold area | 0 | 1256 | 0 | 323 | 180 |
+| 23 | 318 | Giveaway: snowy courtyard (snowman) | 0 | 1256 | 0 | 323 | 180 |
 | 24 | 313 | Transporter Portal of Sealing: Transporter Portal of Sealing | 0 | 692 | -195 | 718 | 90 |
-| 25 | 307 | Town of Armlock: entrance / threshold area | 0 | 912 | 0 | 767 | 230 |
-| 26 | 145 | Town of Herlie: entrance / threshold area | 0 | -273 | 0 | 1959 | 90 |
+| 25 | 307 | Town of Armlock: side street (toward the restaurant) | 0 | 912 | 0 | 767 | 230 |
+| 26 | 145 | Town of Herlie: back alley (signpost; side route toward Zand's Mansion) | 0 | -273 | 0 | 1959 | 90 |
 | 27 | 60 | Town of Salva: rocky dockside edge of the square | 0 | -1571 | 0 | 605 | 90 |
-| 28 | 127 | Mars Village: entrance / threshold area | 0 | -1055 | 0 | -6020 | 0 |
+| 28 | 127 | Mars Village: stepping-stone path | 0 | -1055 | 0 | -6020 | 0 |
 | 29 | 41 | Arlia Village: villager's house (unidentified owner) | 1 | 72 | 0 | 66 | 90 |
-| 30 | 125 | Mars Village: entrance / threshold area | 0 | -4721 | 0 | -1797 | 0 |
-| 31 | 124 | Mars Village: entrance / threshold area | 0 | 1617 | 0 | 1554 | 90 |
-| 32 | 124 | Mars Village: entrance / threshold area | 0 | 2160 | 0 | 3847 | 270 |
-| 33 | 581 | L'Aqua: entrance / threshold area | 0 | 0 | 0 | 0 | 0 |
-| 34 | 581 | L'Aqua: entrance / threshold area | 0 | 0 | 0 | 0 | 0 |
+| 30 | 125 | Mars Village: bridge over the millpond | 0 | -4721 | 0 | -1797 | 0 |
+| 31 | 124 | Mars Village: village green (entrance) | 0 | 1617 | 0 | 1554 | 90 |
+| 32 | 124 | Mars Village: village green (entrance) | 0 | 2160 | 0 | 3847 | 270 |
+| 33 | 581 | L'Aqua: overgrown garden path (former aquarium grounds) | 0 | 0 | 0 | 0 | 0 |
+| 34 | 581 | L'Aqua: overgrown garden path (former aquarium grounds) | 0 | 0 | 0 | 0 | 0 |
 
 ### 4 Arlia Village: interior room, about 1 door in from the entrance
 
@@ -116,7 +116,7 @@
 | 1 | 12 | Shingo Forest: entrance / threshold area | 0 | -472 | 0 | -749 | 128 |
 | 2 | 12 | Shingo Forest: entrance / threshold area | 0 | -472 | 0 | -749 | 128 |
 | 3 | 16 | Arlia Village: entrance / threshold area | 2 | -541 | 0 | 202 | 255 |
-| 4 | 556 | Field of Intelligence: entrance / threshold area | 2 | -155 | 0 | 223 | 270 |
+| 4 | 556 | Field of Intelligence: Boss-area transporter chamber, C | 2 | -155 | 0 | 223 | 270 |
 
 ### 15 Arlia Village: interior room, about 2 doors in from the entrance
 
@@ -153,7 +153,7 @@
 | 3 | 34 | Arlia Village: Mayor Regis's House, 1F | 0 | 221 | 0 | 371 | 181 |
 | 4 | 36 | Arlia Village: waterside path behind the Mayor's house | 0 | 570 | 0 | 216 | 180 |
 | 5 | 27 | Arlia Village: Rena's House (inside) | 0 | 368 | -20 | 255 | 181 |
-| 6 | 303 | Fun City Fighting Arena: entrance / threshold area | 0 | -1166 | 80 | -2497 | 92 |
+| 6 | 303 | Fun City Fighting Arena: arena floor (north entrance) | 0 | -1166 | 80 | -2497 | 92 |
 
 ### 19 Arlia Village: side yard off the south square (planet-gate ornament)
 
@@ -240,7 +240,7 @@
 |---|---|---|---|---|---|---|---|
 | 0 | 29 | Arlia Village: Rena's House (inside), at night | 0 | 5 | 0 | -14 | 181 |
 | 1 | 27 | Arlia Village: Rena's House (inside) | 3 | -278 | 129 | -70 | 104 |
-| 2 | 604 | Field of Power: interior room, about 1 door in from the entrance | 2 | -1986 | 0 | -7570 | 205 |
+| 2 | 604 | Field of Power: Temple of Power, entrance | 2 | -1986 | 0 | -7570 | 205 |
 | 3 | 27 | Arlia Village: Rena's House (inside) | 0 | -278 | 134 | -60 | 104 |
 | 4 | 38 | Arlia Village: Rena's Room | 0 | 43 | 0 | -113 | 228 |
 
@@ -822,119 +822,119 @@
 | 0 | 102 | The Prince's Chambers: entrance / threshold area | 0 | 336 | 0 | -2 | 180 |
 | 1 | 97 | Cross Castle, First Floor: entrance / threshold area | 0 | -453 | 0 | -123 | 90 |
 
-### 105 Port of Clik: entrance / threshold area
+### 105 Port of Clik: market square (stairs, fountain statue)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 109 | Port of Clik: interior room, about 1 door in from the entrance | 0 | -418 | 0 | 222 | 0 |
-| 1 | 109 | Port of Clik: interior room, about 1 door in from the entrance | 0 | -418 | 0 | -328 | 0 |
-| 2 | 107 | Port of Clik: entrance / threshold area | 0 | -1088 | -130 | -26 | 3 |
-| 3 | 108 | Port of Clik: entrance / threshold area | 0 | -887 | 0 | 95 | 229 |
+| 0 | 109 | Port of Clik: docks (boats moored) | 0 | -418 | 0 | 222 | 0 |
+| 1 | 109 | Port of Clik: docks (boats moored) | 0 | -418 | 0 | -328 | 0 |
+| 2 | 107 | Port of Clik: harbor plaza (canal) | 0 | -1088 | -130 | -26 | 3 |
+| 3 | 108 | Port of Clik: hillside path (secluded, stairs up) | 0 | -887 | 0 | 95 | 229 |
 | 4 | 123 | Port of Clik: Skill Guild Clik Skills | 0 | 170 | 0 | 288 | 272 |
 | 5 | 119 | Port of Clik: Restaurant The Big Potato | 0 | 88 | 30 | -428 | 140 |
 | 6 | 118 | Port of Clik: Clothing Store Golgo | 0 | -23 | 0 | 123 | 261 |
 | 7 | 121 | Port of Clik: Bakery The Clik Bakery | 0 | 232 | 0 | -190 | 162 |
 
-### 106 Port of Clik: interior room, about 2 doors in from the entrance
+### 106 Port of Clik: market square (stairs, fountain statue)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 109 | Port of Clik: interior room, about 1 door in from the entrance | 0 | -418 | 0 | 222 | 0 |
-| 1 | 109 | Port of Clik: interior room, about 1 door in from the entrance | 0 | -418 | 0 | -328 | 0 |
+| 0 | 109 | Port of Clik: docks (boats moored) | 0 | -418 | 0 | 222 | 0 |
+| 1 | 109 | Port of Clik: docks (boats moored) | 0 | -418 | 0 | -328 | 0 |
 
-### 107 Port of Clik: entrance / threshold area
+### 107 Port of Clik: harbor plaza (canal)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 105 | Port of Clik: entrance / threshold area | 0 | 550 | 0 | -730 | 120 |
+| 0 | 105 | Port of Clik: market square (stairs, fountain statue) | 0 | 550 | 0 | -730 | 120 |
 | 1 | 113 | Port of Clik: International Trading | 0 | 88 | 0 | 292 | 273 |
 | 2 | 116 | Port of Clik: Inn Waterfront | 0 | 7 | 0 | 206 | 206 |
 | 3 | 115 | Port of Clik: Henry's Happy Barrel | 0 | -127 | 0 | 44 | 273 |
 | 4 | 114 | Port of Clik: Antique Shop Milly's Shop | 0 | -63 | 0 | 91 | 238 |
 | 5 | 117 | Port of Clik: The House on the Hill | 0 | 154 | 0 | 87 | 248 |
-| 6 | 111 | Port of Clik: interior room, about 1 door in from the entrance | 0 | -455 | 0 | -50 | 342 |
-| 7 | 112 | Port of Clik: entrance / threshold area | 0 | -80 | 0 | -1000 | 180 |
+| 6 | 111 | Port of Clik: alley (barrels, ladder) | 0 | -455 | 0 | -50 | 342 |
+| 7 | 112 | Port of Clik: garden gate | 0 | -80 | 0 | -1000 | 180 |
 
-### 108 Port of Clik: entrance / threshold area
-
-| Index | Leads to | Name | Mode | x | y | z | dir |
-|---|---|---|---|---|---|---|---|
-| 0 | 105 | Port of Clik: entrance / threshold area | 0 | -271 | 152 | -610 | 100 |
-
-### 109 Port of Clik: interior room, about 1 door in from the entrance
+### 108 Port of Clik: hillside path (secluded, stairs up)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 106 | Port of Clik: interior room, about 2 doors in from the entrance | 0 | -245 | 0 | 579 | 270 |
-| 1 | 105 | Port of Clik: entrance / threshold area | 0 | -245 | 0 | 579 | 270 |
-| 2 | 106 | Port of Clik: interior room, about 2 doors in from the entrance | 0 | 298 | 0 | 511 | 270 |
-| 3 | 105 | Port of Clik: entrance / threshold area | 0 | 298 | 0 | 511 | 270 |
-| 4 | 110 | Port of Clik: interior room, about 2 doors in from the entrance | 0 | -14 | 0 | -360 | 0 |
-| 5 | 110 | Port of Clik: interior room, about 2 doors in from the entrance | 0 | -31 | 0 | -450 | 0 |
+| 0 | 105 | Port of Clik: market square (stairs, fountain statue) | 0 | -271 | 152 | -610 | 100 |
 
-### 110 Port of Clik: interior room, about 2 doors in from the entrance
+### 109 Port of Clik: docks (boats moored)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 109 | Port of Clik: interior room, about 1 door in from the entrance | 0 | -101 | 0 | -278 | 2 |
+| 0 | 106 | Port of Clik: market square (stairs, fountain statue) | 0 | -245 | 0 | 579 | 270 |
+| 1 | 105 | Port of Clik: market square (stairs, fountain statue) | 0 | -245 | 0 | 579 | 270 |
+| 2 | 106 | Port of Clik: market square (stairs, fountain statue) | 0 | 298 | 0 | 511 | 270 |
+| 3 | 105 | Port of Clik: market square (stairs, fountain statue) | 0 | 298 | 0 | 511 | 270 |
+| 4 | 110 | Port of Clik: pier, far end (life rings) | 0 | -14 | 0 | -360 | 0 |
+| 5 | 110 | Port of Clik: pier, far end (life rings) | 0 | -31 | 0 | -450 | 0 |
 
-### 111 Port of Clik: interior room, about 1 door in from the entrance
+### 110 Port of Clik: pier, far end (life rings)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 107 | Port of Clik: entrance / threshold area | 0 | -283 | 0 | -43 | 93 |
+| 0 | 109 | Port of Clik: docks (boats moored) | 0 | -101 | 0 | -278 | 2 |
 
-### 112 Port of Clik: entrance / threshold area
+### 111 Port of Clik: alley (barrels, ladder)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 107 | Port of Clik: entrance / threshold area | 2 | 1006 | 0 | 40 | 183 |
+| 0 | 107 | Port of Clik: harbor plaza (canal) | 0 | -283 | 0 | -43 | 93 |
+
+### 112 Port of Clik: garden gate
+
+| Index | Leads to | Name | Mode | x | y | z | dir |
+|---|---|---|---|---|---|---|---|
+| 0 | 107 | Port of Clik: harbor plaza (canal) | 2 | 1006 | 0 | 40 | 183 |
 
 ### 113 Port of Clik: International Trading
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 107 | Port of Clik: entrance / threshold area | 0 | -957 | -130 | -89 | 93 |
+| 0 | 107 | Port of Clik: harbor plaza (canal) | 0 | -957 | -130 | -89 | 93 |
 
 ### 114 Port of Clik: Antique Shop Milly's Shop
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 107 | Port of Clik: entrance / threshold area | 0 | -319 | 0 | 462 | 93 |
+| 0 | 107 | Port of Clik: harbor plaza (canal) | 0 | -319 | 0 | 462 | 93 |
 
 ### 115 Port of Clik: Henry's Happy Barrel
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 107 | Port of Clik: entrance / threshold area | 0 | -107 | 0 | -49 | 93 |
+| 0 | 107 | Port of Clik: harbor plaza (canal) | 0 | -107 | 0 | -49 | 93 |
 
 ### 116 Port of Clik: Inn Waterfront
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 107 | Port of Clik: entrance / threshold area | 0 | 735 | 0 | -128 | 90 |
+| 0 | 107 | Port of Clik: harbor plaza (canal) | 0 | 735 | 0 | -128 | 90 |
 | 1 | 116 | Port of Clik: Inn Waterfront | 2 | -246 | 0 | 586 | 26 |
 
 ### 117 Port of Clik: The House on the Hill
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 107 | Port of Clik: entrance / threshold area | 0 | 433 | 150 | 558 | 64 |
+| 0 | 107 | Port of Clik: harbor plaza (canal) | 0 | 433 | 150 | 558 | 64 |
 
 ### 118 Port of Clik: Clothing Store Golgo
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 105 | Port of Clik: entrance / threshold area | 0 | -172 | 0 | -14 | 90 |
+| 0 | 105 | Port of Clik: market square (stairs, fountain statue) | 0 | -172 | 0 | -14 | 90 |
 
 ### 119 Port of Clik: Restaurant The Big Potato
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 105 | Port of Clik: entrance / threshold area | 0 | 249 | 20 | -96 | 90 |
-| 1 | 120 | Port of Clik: interior room, about 1 door in from the entrance | 0 | -20 | -50 | -100 | 90 |
+| 0 | 105 | Port of Clik: market square (stairs, fountain statue) | 0 | 249 | 20 | -96 | 90 |
+| 1 | 120 | Port of Clik: Restaurant The Big Potato, dining room (piano lounge) | 0 | -20 | -50 | -100 | 90 |
 
-### 120 Port of Clik: interior room, about 1 door in from the entrance
+### 120 Port of Clik: Restaurant The Big Potato, dining room (piano lounge)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
@@ -944,95 +944,95 @@
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 105 | Port of Clik: entrance / threshold area | 0 | -419 | 0 | 107 | 40 |
+| 0 | 105 | Port of Clik: market square (stairs, fountain statue) | 0 | -419 | 0 | 107 | 40 |
 
 ### 122 Fanzine Convention Hall Oates Hall: Fanzine Convention Hall Oates Hall
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 105 | Port of Clik: entrance / threshold area | 0 | 461 | 10 | 134 | 148 |
+| 0 | 105 | Port of Clik: market square (stairs, fountain statue) | 0 | 461 | 10 | 134 | 148 |
 
 ### 123 Port of Clik: Skill Guild Clik Skills
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 105 | Port of Clik: entrance / threshold area | 0 | -517 | 140 | -392 | 90 |
+| 0 | 105 | Port of Clik: market square (stairs, fountain statue) | 0 | -517 | 140 | -392 | 90 |
 
-### 124 Mars Village: entrance / threshold area
+### 124 Mars Village: village green (entrance)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 130 | Mars Village: interior room, about 1 door in from the entrance | 2 | -180 | 0 | 59 | 180 |
-| 1 | 130 | Mars Village: interior room, about 1 door in from the entrance | 2 | 45 | 0 | 59 | 180 |
+| 0 | 130 | Mars Village: Inn Finn's, guest room | 2 | -180 | 0 | 59 | 180 |
+| 1 | 130 | Mars Village: Inn Finn's, guest room | 2 | 45 | 0 | 59 | 180 |
 | 2 | 465 | Mars Village: Heraldry Forest | 130 | -2 | 0 | 1105 | 270 |
-| 3 | 125 | Mars Village: entrance / threshold area | 2 | -5287 | 0 | -1798 | 0 |
-| 4 | 125 | Mars Village: entrance / threshold area | 2 | -4892 | 0 | -1774 | 0 |
-| 5 | 125 | Mars Village: entrance / threshold area | 0 | -4721 | 0 | -1797 | 0 |
-| 6 | 126 | Mars Village: entrance / threshold area | 0 | -2856 | 0 | -420 | 314 |
+| 3 | 125 | Mars Village: bridge over the millpond | 2 | -5287 | 0 | -1798 | 0 |
+| 4 | 125 | Mars Village: bridge over the millpond | 2 | -4892 | 0 | -1774 | 0 |
+| 5 | 125 | Mars Village: bridge over the millpond | 0 | -4721 | 0 | -1797 | 0 |
+| 6 | 126 | Mars Village: village street (shops) | 0 | -2856 | 0 | -420 | 314 |
 | 7 | 465 | Mars Village: Heraldry Forest | 128 | -2 | 0 | 1105 | 270 |
 | 8 | 465 | Mars Village: Heraldry Forest | 130 | -2 | 0 | 1105 | 270 |
 | 9 | 131 | Elder's House: entrance / threshold area | 0 | 530 | -9 | 1180 | 259 |
 | 10 | 128 | Mars Village: Tool Shop Roof's | 0 | 151 | 0 | 243 | 271 |
 
-### 125 Mars Village: entrance / threshold area
+### 125 Mars Village: bridge over the millpond
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 124 | Mars Village: entrance / threshold area | 2 | 2060 | 0 | 3362 | 270 |
-| 1 | 126 | Mars Village: entrance / threshold area | 2 | -1503 | -80 | -6339 | 75 |
-| 2 | 136 | Mars Village: interior room, about 1 door in from the entrance | 2 | 519 | 0 | -36 | 202 |
+| 0 | 124 | Mars Village: village green (entrance) | 2 | 2060 | 0 | 3362 | 270 |
+| 1 | 126 | Mars Village: village street (shops) | 2 | -1503 | -80 | -6339 | 75 |
+| 2 | 136 | Mars Village: village house interior (fireplace living room) | 2 | 519 | 0 | -36 | 202 |
 
-### 126 Mars Village: entrance / threshold area
+### 126 Mars Village: village street (shops)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 130 | Mars Village: interior room, about 1 door in from the entrance | 2 | 45 | 0 | 59 | 180 |
-| 1 | 136 | Mars Village: interior room, about 1 door in from the entrance | 2 | 519 | 0 | -36 | 202 |
-| 2 | 127 | Mars Village: entrance / threshold area | 0 | -1002 | 0 | -6740 | 91 |
-| 3 | 124 | Mars Village: entrance / threshold area | 0 | 1640 | 0 | 68 | 90 |
+| 0 | 130 | Mars Village: Inn Finn's, guest room | 2 | 45 | 0 | 59 | 180 |
+| 1 | 136 | Mars Village: village house interior (fireplace living room) | 2 | 519 | 0 | -36 | 202 |
+| 2 | 127 | Mars Village: stepping-stone path | 0 | -1002 | 0 | -6740 | 91 |
+| 3 | 124 | Mars Village: village green (entrance) | 0 | 1640 | 0 | 68 | 90 |
 | 4 | 135 | Mars Village: Celine's House | 0 | 598 | 0 | 123 | 181 |
 | 5 | 140 | Mars Village: Grocery Store Golden Spoon | 0 | 725 | 0 | 381 | 271 |
 | 6 | 129 | Mars Village: Bar O'Shane | 0 | 178 | 0 | 297 | 270 |
-| 7 | 141 | Mars Village: interior room, about 1 door in from the entrance | 0 | -2297 | 0 | -1771 | 0 |
+| 7 | 141 | Mars Village: porch (potted plants) | 0 | -2297 | 0 | -1771 | 0 |
 
-### 127 Mars Village: entrance / threshold area
+### 127 Mars Village: stepping-stone path
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 124 | Mars Village: entrance / threshold area | 2 | 2060 | 0 | 3362 | 270 |
-| 1 | 126 | Mars Village: entrance / threshold area | 2 | -1503 | -80 | -6339 | 75 |
+| 0 | 124 | Mars Village: village green (entrance) | 2 | 2060 | 0 | 3362 | 270 |
+| 1 | 126 | Mars Village: village street (shops) | 2 | -1503 | -80 | -6339 | 75 |
 
 ### 128 Mars Village: Tool Shop Roof's
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 124 | Mars Village: entrance / threshold area | 0 | 3381 | 0 | 532 | 0 |
+| 0 | 124 | Mars Village: village green (entrance) | 0 | 3381 | 0 | 532 | 0 |
 
 ### 129 Mars Village: Bar O'Shane
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 126 | Mars Village: entrance / threshold area | 0 | 360 | 0 | -1156 | 44 |
-| 1 | 130 | Mars Village: interior room, about 1 door in from the entrance | 0 | 74 | -88 | 276 | 270 |
+| 0 | 126 | Mars Village: village street (shops) | 0 | 360 | 0 | -1156 | 44 |
+| 1 | 130 | Mars Village: Inn Finn's, guest room | 0 | 74 | -88 | 276 | 270 |
 
-### 130 Mars Village: interior room, about 1 door in from the entrance
+### 130 Mars Village: Inn Finn's, guest room
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 124 | Mars Village: entrance / threshold area | 2 | 1306 | 0 | 2470 | 180 |
+| 0 | 124 | Mars Village: village green (entrance) | 2 | 1306 | 0 | 2470 | 180 |
 | 1 | 129 | Mars Village: Bar O'Shane | 2 | 270 | 126 | -110 | 0 |
 | 2 | 129 | Mars Village: Bar O'Shane | 0 | 270 | 126 | -110 | 0 |
-| 3 | 126 | Mars Village: entrance / threshold area | 2 | 348 | 0 | -1104 | 44 |
+| 3 | 126 | Mars Village: village street (shops) | 2 | 348 | 0 | -1104 | 44 |
 
 ### 131 Elder's House: entrance / threshold area
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 124 | Mars Village: entrance / threshold area | 2 | 1010 | 0 | 2469 | 0 |
-| 1 | 126 | Mars Village: entrance / threshold area | 2 | -1217 | 0 | -3112 | 44 |
-| 2 | 124 | Mars Village: entrance / threshold area | 0 | 992 | 0 | 2545 | 336 |
+| 0 | 124 | Mars Village: village green (entrance) | 2 | 1010 | 0 | 2469 | 0 |
+| 1 | 126 | Mars Village: village street (shops) | 2 | -1217 | 0 | -3112 | 44 |
+| 2 | 124 | Mars Village: village green (entrance) | 0 | 992 | 0 | 2545 | 336 |
 | 3 | 132 | Elder's House: interior room, about 1 door in from the entrance | 0 | 301 | -1 | -122 | 270 |
-| 4 | 124 | Mars Village: entrance / threshold area | 2 | 1261 | 0 | 2250 | 157 |
+| 4 | 124 | Mars Village: village green (entrance) | 2 | 1261 | 0 | 2250 | 157 |
 
 ### 132 Elder's House: interior room, about 1 door in from the entrance
 
@@ -1040,71 +1040,71 @@
 |---|---|---|---|---|---|---|---|
 | 0 | 131 | Elder's House: entrance / threshold area | 0 | 133 | -9 | 83 | 79 |
 
-### 133 Mars Village: interior room, about 1 door in from the entrance
+### 133 Mars Village: Celine's House, hallway (to Celine's Room)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
 | 0 | 135 | Mars Village: Celine's House | 0 | -7 | 175 | -157 | 0 |
 | 1 | 139 | Mars Village: Celine's Room | 0 | 128 | 0 | -253 | 166 |
 
-### 134 Mars Village: interior room, about 1 door in from the entrance
+### 134 Mars Village: village house interior (dim room)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 124 | Mars Village: entrance / threshold area | 2 | 1617 | 0 | 1554 | 90 |
+| 0 | 124 | Mars Village: village green (entrance) | 2 | 1617 | 0 | 1554 | 90 |
 
 ### 135 Mars Village: Celine's House
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 126 | Mars Village: entrance / threshold area | 0 | -3853 | 0 | -4571 | 15 |
-| 1 | 137 | Mars Village: interior room, about 1 door in from the entrance | 0 | 122 | 0 | -264 | 180 |
-| 2 | 133 | Mars Village: interior room, about 1 door in from the entrance | 0 | -247 | -24 | -132 | 182 |
+| 0 | 126 | Mars Village: village street (shops) | 0 | -3853 | 0 | -4571 | 15 |
+| 1 | 137 | Mars Village: Celine's House, bedroom | 0 | 122 | 0 | -264 | 180 |
+| 2 | 133 | Mars Village: Celine's House, hallway (to Celine's Room) | 0 | -247 | -24 | -132 | 182 |
 
-### 136 Mars Village: interior room, about 1 door in from the entrance
+### 136 Mars Village: village house interior (fireplace living room)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 138 | Mars Village: interior room, about 1 door in from the entrance | 2 | -140 | 0 | 71 | 90 |
-| 1 | 134 | Mars Village: interior room, about 1 door in from the entrance | 2 | 66 | 0 | -142 | 272 |
+| 0 | 138 | Mars Village: village house, bedroom | 2 | -140 | 0 | 71 | 90 |
+| 1 | 134 | Mars Village: village house interior (dim room) | 2 | 66 | 0 | -142 | 272 |
 
-### 137 Mars Village: interior room, about 1 door in from the entrance
+### 137 Mars Village: Celine's House, bedroom
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
 | 0 | 135 | Mars Village: Celine's House | 0 | -19 | 0 | -76 | 15 |
 
-### 138 Mars Village: interior room, about 1 door in from the entrance
+### 138 Mars Village: village house, bedroom
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 124 | Mars Village: entrance / threshold area | 2 | 1617 | 0 | 1554 | 90 |
+| 0 | 124 | Mars Village: village green (entrance) | 2 | 1617 | 0 | 1554 | 90 |
 
 ### 139 Mars Village: Celine's Room
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 133 | Mars Village: interior room, about 1 door in from the entrance | 0 | -382 | 0 | 71 | 20 |
+| 0 | 133 | Mars Village: Celine's House, hallway (to Celine's Room) | 0 | -382 | 0 | 71 | 20 |
 
 ### 140 Mars Village: Grocery Store Golden Spoon
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 126 | Mars Village: entrance / threshold area | 0 | -3467 | 0 | -2779 | 0 |
+| 0 | 126 | Mars Village: village street (shops) | 0 | -3467 | 0 | -2779 | 0 |
 
-### 141 Mars Village: interior room, about 1 door in from the entrance
-
-| Index | Leads to | Name | Mode | x | y | z | dir |
-|---|---|---|---|---|---|---|---|
-| 0 | 126 | Mars Village: entrance / threshold area | 0 | -3223 | 0 | -1879 | 224 |
-| 1 | 126 | Mars Village: entrance / threshold area | 0 | -3172 | 0 | -1886 | 224 |
-
-### 142 Town of Herlie: interior room, about 1 door in from the entrance
+### 141 Mars Village: porch (potted plants)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 143 | Town of Herlie: entrance / threshold area | 0 | 497 | -72 | 11 | 180 |
-| 1 | 144 | Town of Herlie: entrance / threshold area | 0 | 19 | 0 | 1466 | 83 |
+| 0 | 126 | Mars Village: village street (shops) | 0 | -3223 | 0 | -1879 | 224 |
+| 1 | 126 | Mars Village: village street (shops) | 0 | -3172 | 0 | -1886 | 224 |
+
+### 142 Town of Herlie: town plaza / shop row (Weapons Premia, Antique Dealer, Tavern, Skill Guild, Eleanor's House, Delicatessen, Inn all open off it)
+
+| Index | Leads to | Name | Mode | x | y | z | dir |
+|---|---|---|---|---|---|---|---|
+| 0 | 143 | Zand's Mansion: front gate / grounds (hilltop, north end of Port of Herlie) | 0 | 497 | -72 | 11 | 180 |
+| 1 | 144 | Town of Herlie: market street (shop stalls, signposted) | 0 | 19 | 0 | 1466 | 83 |
 | 2 | 150 | Town of Herlie: Weapons Shop Premia | 0 | 65 | 0 | 333 | 273 |
 | 3 | 149 | Town of Herlie: Antique Dealer The Grasping Hand | 0 | 320 | 0 | 66 | 180 |
 | 4 | 148 | Town of Herlie: Tavern Wild Man | 0 | 2 | 0 | 38 | 273 |
@@ -1112,92 +1112,92 @@
 | 6 | 151 | Town of Herlie: Delicatessen Red Dragon Manor | 0 | -47 | 0 | 127 | 235 |
 | 7 | 156 | Town of Herlie: Eleanor's House | 0 | 260 | 0 | 152 | 180 |
 | 8 | 152 | Town of Herlie: Inn Ocean View | 0 | 314 | 0 | 7 | 180 |
-| 9 | 143 | Town of Herlie: entrance / threshold area | 2 | 427 | 0 | 11 | 180 |
-| 10 | 157 | Town of Herlie: entrance / threshold area | 2 | -24 | 0 | -79 | 90 |
+| 9 | 143 | Zand's Mansion: front gate / grounds (hilltop, north end of Port of Herlie) | 2 | 427 | 0 | 11 | 180 |
+| 10 | 157 | Town of Herlie: Eleanor's House, upstairs | 2 | -24 | 0 | -79 | 90 |
 
-### 143 Town of Herlie: entrance / threshold area
-
-| Index | Leads to | Name | Mode | x | y | z | dir |
-|---|---|---|---|---|---|---|---|
-| 0 | 142 | Town of Herlie: interior room, about 1 door in from the entrance | 0 | -1101 | 371 | 157 | 358 |
-| 1 | 159 | Zand's Mansion: entrance / threshold area | 0 | 300 | 0 | 9 | 180 |
-| 2 | 142 | Town of Herlie: interior room, about 1 door in from the entrance | 2 | 109 | 0 | 341 | 180 |
-
-### 144 Town of Herlie: entrance / threshold area
+### 143 Zand's Mansion: front gate / grounds (hilltop, north end of Port of Herlie)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 146 | Town of Herlie: interior room, about 1 door in from the entrance | 2 | 103 | 0 | 219 | 270 |
-| 1 | 145 | Town of Herlie: entrance / threshold area | 2 | -273 | 0 | 1959 | 90 |
-| 2 | 145 | Town of Herlie: entrance / threshold area | 0 | -146 | 0 | 1960 | 180 |
-| 3 | 145 | Town of Herlie: entrance / threshold area | 0 | -273 | 0 | 1959 | 90 |
-| 4 | 142 | Town of Herlie: interior room, about 1 door in from the entrance | 0 | 872 | 0 | -31 | 180 |
-| 5 | 146 | Town of Herlie: interior room, about 1 door in from the entrance | 0 | 103 | 0 | 219 | 270 |
-| 6 | 145 | Town of Herlie: entrance / threshold area | 2 | -273 | 0 | 1959 | 90 |
-| 7 | 145 | Town of Herlie: entrance / threshold area | 2 | -273 | 0 | 1959 | 90 |
+| 0 | 142 | Town of Herlie: town plaza / shop row (Weapons Premia, Antique Dealer, Tavern, Skill Guild, Eleanor's House, Delicatessen, Inn all open off it) | 0 | -1101 | 371 | 157 | 358 |
+| 1 | 159 | Zand's Mansion: grand foyer (double staircase) | 0 | 300 | 0 | 9 | 180 |
+| 2 | 142 | Town of Herlie: town plaza / shop row (Weapons Premia, Antique Dealer, Tavern, Skill Guild, Eleanor's House, Delicatessen, Inn all open off it) | 2 | 109 | 0 | 341 | 180 |
 
-### 145 Town of Herlie: entrance / threshold area
+### 144 Town of Herlie: market street (shop stalls, signposted)
+
+| Index | Leads to | Name | Mode | x | y | z | dir |
+|---|---|---|---|---|---|---|---|
+| 0 | 146 | Town of Herlie: Warehouse (south Port of Herlie) | 2 | 103 | 0 | 219 | 270 |
+| 1 | 145 | Town of Herlie: back alley (signpost; side route toward Zand's Mansion) | 2 | -273 | 0 | 1959 | 90 |
+| 2 | 145 | Town of Herlie: back alley (signpost; side route toward Zand's Mansion) | 0 | -146 | 0 | 1960 | 180 |
+| 3 | 145 | Town of Herlie: back alley (signpost; side route toward Zand's Mansion) | 0 | -273 | 0 | 1959 | 90 |
+| 4 | 142 | Town of Herlie: town plaza / shop row (Weapons Premia, Antique Dealer, Tavern, Skill Guild, Eleanor's House, Delicatessen, Inn all open off it) | 0 | 872 | 0 | -31 | 180 |
+| 5 | 146 | Town of Herlie: Warehouse (south Port of Herlie) | 0 | 103 | 0 | 219 | 270 |
+| 6 | 145 | Town of Herlie: back alley (signpost; side route toward Zand's Mansion) | 2 | -273 | 0 | 1959 | 90 |
+| 7 | 145 | Town of Herlie: back alley (signpost; side route toward Zand's Mansion) | 2 | -273 | 0 | 1959 | 90 |
+
+### 145 Town of Herlie: back alley (signpost; side route toward Zand's Mansion)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
 | 0 | 156 | Town of Herlie: Eleanor's House | 2 | 197 | 0 | 190 | 180 |
-| 1 | 144 | Town of Herlie: entrance / threshold area | 2 | -150 | 0 | 1960 | 353 |
-| 2 | 157 | Town of Herlie: entrance / threshold area | 2 | 239 | 0 | 162 | 180 |
-| 3 | 166 | Zand's Mansion: entrance / threshold area | 2 | -234 | 0 | 166 | 0 |
+| 1 | 144 | Town of Herlie: market street (shop stalls, signposted) | 2 | -150 | 0 | 1960 | 353 |
+| 2 | 157 | Town of Herlie: Eleanor's House, upstairs | 2 | 239 | 0 | 162 | 180 |
+| 3 | 166 | Zand's Mansion: storage room (barrels) | 2 | -234 | 0 | 166 | 0 |
 
-### 146 Town of Herlie: interior room, about 1 door in from the entrance
+### 146 Town of Herlie: Warehouse (south Port of Herlie)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 144 | Town of Herlie: entrance / threshold area | 0 | -175 | 0 | 1918 | 60 |
-| 1 | 144 | Town of Herlie: entrance / threshold area | 2 | -210 | 0 | 1878 | 60 |
+| 0 | 144 | Town of Herlie: market street (shop stalls, signposted) | 0 | -175 | 0 | 1918 | 60 |
+| 1 | 144 | Town of Herlie: market street (shop stalls, signposted) | 2 | -210 | 0 | 1878 | 60 |
 
 ### 147 Town of Herlie: Skill Guild Giono Vallon
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 142 | Town of Herlie: interior room, about 1 door in from the entrance | 0 | -416 | 300 | -301 | 38 |
+| 0 | 142 | Town of Herlie: town plaza / shop row (Weapons Premia, Antique Dealer, Tavern, Skill Guild, Eleanor's House, Delicatessen, Inn all open off it) | 0 | -416 | 300 | -301 | 38 |
 
 ### 148 Town of Herlie: Tavern Wild Man
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 142 | Town of Herlie: interior room, about 1 door in from the entrance | 0 | -896 | 300 | -54 | 0 |
+| 0 | 142 | Town of Herlie: town plaza / shop row (Weapons Premia, Antique Dealer, Tavern, Skill Guild, Eleanor's House, Delicatessen, Inn all open off it) | 0 | -896 | 300 | -54 | 0 |
 
 ### 149 Town of Herlie: Antique Dealer The Grasping Hand
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 142 | Town of Herlie: interior room, about 1 door in from the entrance | 0 | -914 | 300 | 354 | 0 |
+| 0 | 142 | Town of Herlie: town plaza / shop row (Weapons Premia, Antique Dealer, Tavern, Skill Guild, Eleanor's House, Delicatessen, Inn all open off it) | 0 | -914 | 300 | 354 | 0 |
 
 ### 150 Town of Herlie: Weapons Shop Premia
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 142 | Town of Herlie: interior room, about 1 door in from the entrance | 0 | -880 | 300 | 469 | 0 |
+| 0 | 142 | Town of Herlie: town plaza / shop row (Weapons Premia, Antique Dealer, Tavern, Skill Guild, Eleanor's House, Delicatessen, Inn all open off it) | 0 | -880 | 300 | 469 | 0 |
 
 ### 151 Town of Herlie: Delicatessen Red Dragon Manor
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 142 | Town of Herlie: interior room, about 1 door in from the entrance | 0 | -228 | 100 | 364 | 0 |
+| 0 | 142 | Town of Herlie: town plaza / shop row (Weapons Premia, Antique Dealer, Tavern, Skill Guild, Eleanor's House, Delicatessen, Inn all open off it) | 0 | -228 | 100 | 364 | 0 |
 
 ### 152 Town of Herlie: Inn Ocean View
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 142 | Town of Herlie: interior room, about 1 door in from the entrance | 0 | 239 | 0 | -31 | 39 |
-| 1 | 154 | Town of Herlie: interior room, about 1 door in from the entrance | 0 | -118 | 0 | -622 | 90 |
-| 2 | 153 | Town of Herlie: interior room, about 1 door in from the entrance | 0 | -112 | 0 | 196 | 270 |
+| 0 | 142 | Town of Herlie: town plaza / shop row (Weapons Premia, Antique Dealer, Tavern, Skill Guild, Eleanor's House, Delicatessen, Inn all open off it) | 0 | 239 | 0 | -31 | 39 |
+| 1 | 154 | Town of Herlie: Inn Ocean View, upstairs hallway (east wing) | 0 | -118 | 0 | -622 | 90 |
+| 2 | 153 | Town of Herlie: Inn Ocean View, upstairs hallway (west wing) | 0 | -112 | 0 | 196 | 270 |
 
-### 153 Town of Herlie: interior room, about 1 door in from the entrance
+### 153 Town of Herlie: Inn Ocean View, upstairs hallway (west wing)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
 | 0 | 152 | Town of Herlie: Inn Ocean View | 0 | 24 | 0 | -248 | 90 |
-| 1 | 155 | Town of Herlie: interior room, about 2 doors in from the entrance | 0 | 4 | 0 | 317 | 273 |
-| 2 | 155 | Town of Herlie: interior room, about 2 doors in from the entrance | 0 | 4 | 0 | 317 | 273 |
-| 3 | 155 | Town of Herlie: interior room, about 2 doors in from the entrance | 0 | 4 | 0 | 317 | 273 |
+| 1 | 155 | Town of Herlie: Inn Ocean View, guest room | 0 | 4 | 0 | 317 | 273 |
+| 2 | 155 | Town of Herlie: Inn Ocean View, guest room | 0 | 4 | 0 | 317 | 273 |
+| 3 | 155 | Town of Herlie: Inn Ocean View, guest room | 0 | 4 | 0 | 317 | 273 |
 
 ---
 
