@@ -59,7 +59,7 @@ the disc's archive as you play. All of them were read:
 
 The tools:
 
-- **Disassembly and decompilation** with the REA reverse-engineering tools and Ghidra.
+- **Disassembly and decompilation** with the [REA](https://github.com/morluto/rea) reverse-engineering tools and Ghidra.
   `tools/psxexe2elf.py` wraps a PS-X EXE (and overlays or RAM dumps) in an ELF file that both
   can open, with the catalog's names embedded as symbols.
 - **Library matching.** Ghidra's signature matcher identified 406 functions from Sony's PsyQ
