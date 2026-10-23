@@ -32,9 +32,9 @@ Some terms used below:
   [Installing and Setup](Installing-and-Setup)).
 - **Archipelago 0.6.8 or newer**, from [archipelago.gg](https://archipelago.gg).
 - **This world's `.apworld` file** (`so2.apworld`) and its options template
-  (`Star Ocean The Second Story.yaml`). They will be published beside the game's packages on
-  the [Releases page](https://github.com/IronJade/Shattered-Stars/releases). Until then, they
-  can be built from source ([Building from Source](Building-from-Source#the-apworld)).
+  (downloaded as `Star.Ocean.The.Second.Story.yaml`), attached to each
+  [release](https://github.com/IronJade/Shattered-Stars/releases/latest) beside the game's packages. They can also be built from source
+  ([Building from Source](Building-from-Source#the-apworld)).
 
 This is a custom world: it works with any Archipelago install but is not yet part of
 Archipelago itself, so the archipelago.gg website doesn't list it.
@@ -188,7 +188,8 @@ Indalecio.
 
 ## Installing the .apworld
 
-1. Download `so2.apworld` and `Star Ocean The Second Story.yaml`.
+1. Download `so2.apworld` and `Star.Ocean.The.Second.Story.yaml` from the
+   [latest release](https://github.com/IronJade/Shattered-Stars/releases/latest).
 2. Copy `so2.apworld` into the **`custom_worlds`** folder of your Archipelago installation.
 3. Make sure there is only one copy of the world: not one in `custom_worlds` and another
    (or an unpacked `so2` folder) in `worlds`. Archipelago refuses to load the same game twice.

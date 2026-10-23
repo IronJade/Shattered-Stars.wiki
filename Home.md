@@ -54,9 +54,7 @@ The port is complete enough to play the whole game:
 | Archipelago | Playable; more options are planned |
 | Mod manager | Done: packages, load order, conflict warnings and a verified list ([Modding](Modding)) |
 
-Finished releases will be on the
-[Releases page](https://github.com/IronJade/Shattered-Stars/releases) once they are
-published. Until then, you can [build it from source](Building-from-Source).
+Download the [latest release](https://github.com/IronJade/Shattered-Stars/releases/latest) (0.01.00), or [build it from source](Building-from-Source).
 
 ## Pages
 

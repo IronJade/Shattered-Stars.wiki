@@ -102,8 +102,8 @@ You can turn the PlayStation's colour dithering on or off.
 
 ### Where do I download it?
 
-From the [Releases page](https://github.com/IronJade/Shattered-Stars/releases), once the first
-release is published. Until then, you can [build it from source](Building-from-Source).
+From the [Releases page](https://github.com/IronJade/Shattered-Stars/releases/latest): the Windows zip or the Linux tarball. You can also
+[build it from source](Building-from-Source).
 
 ## Archipelago and mods
 

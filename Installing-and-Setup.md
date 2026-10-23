@@ -42,8 +42,8 @@ asks for it then, as the console did.
 ## Downloads
 
 Each release has two packages, one per system, on the
-[Releases page](https://github.com/IronJade/Shattered-Stars/releases). The first release's
-files will be:
+[Releases page](https://github.com/IronJade/Shattered-Stars/releases/latest). The 0.01.00
+files are:
 
 | Package | Contents |
 |---|---|
