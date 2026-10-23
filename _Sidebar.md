@@ -11,6 +11,7 @@
 **Making and modding**
 - [Modding](Modding)
 - [Making a Mod](Making-a-Mod)
+- [Modding Reference](Modding-Reference)
 - [Submitting a Mod](Submitting-a-Mod)
 - [Building from Source](Building-from-Source)
 - [How the Port Was Made](How-the-Port-Was-Made)

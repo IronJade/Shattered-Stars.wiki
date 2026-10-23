@@ -15,6 +15,7 @@ verified with the real game.
 |---|---|---|
 | [Installing and Managing Mods](Installing-and-Managing-Mods) | Players | Setup's Mods page, installing from .zip, enabling, load order, conflicts, removing, Archipelago, troubleshooting |
 | [Making a Mod](Making-a-Mod) | Creators | Writing patches from your disc with `so2_mod.py`, the patch format, packaging, testing, and the `mod_check.py` check |
+| [Modding Reference](Modding-Reference) | Creators | Every item, map, door, chest, shop and enemy type with its number and name; names in `so2_mod.py`; the local reference with descriptions and map pictures |
 | [Submitting a Mod](Submitting-a-Mod) | Creators | The curated list, what "verified" means, the pull request, the automatic check, the maintainer's verification, updates |
 
 ## What a mod can change

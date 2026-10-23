@@ -76,9 +76,29 @@ the path in quotes if it holds spaces, for example
 
 ## Step 1: Find what to change
 
-`tools/so2_mod.py` reads your disc and shows what is there. Numbers can be typed in decimal or
-in hexadecimal with `0x` in front (`277` and `0x115` are the same number); the tool prints
-most of them in hexadecimal.
+`tools/so2_mod.py` reads your disc and shows what is there, with names next to the numbers.
+Numbers can be typed in decimal or in hexadecimal with `0x` in front (`277` and `0x115` are the
+same number); the tool prints most of them in hexadecimal. Wherever a command takes a map, an
+item, a shop or an enemy type, you can type its name instead: `"Resurrection Bottle"`,
+`"Cross: Skill Guild"`, `"Hearn's"`. Case, punctuation and plurals don't matter; a name that
+fits several things lists them so you can pick one by number, and a misspelt one gets
+suggestions.
+
+The [Modding Reference](Modding-Reference) lists every item, map, door, chest, shop and enemy
+type with its number and name, so you can look things up without the disc. To search the
+names from the command line:
+
+```sh
+python3 tools/so2_mod.py find DISC.cue skill guild
+```
+
+```text
+maps:
+  80 Town of Cross: Skill Guild (Skillie)
+  123 Port of Clik: Skill Guild Clik Skills
+  147 Town of Herlie: Skill Guild Giono Vallon
+  ...
+```
 
 ### A map's chests and doors
 
@@ -89,43 +109,57 @@ python3 tools/so2_mod.py list DISC.cue 18
 Map 18 is Arlia's square. The output looks like this:
 
 ```text
-map 18: chests
-  flag 0x961  handler word 0x81f  item 0x2a5
+map 18 (Arlia Village: north: fountain square): chests
+  flag 0x961  handler word 0x81f  item 0x2a5 Leather Armor
   flag 0x962  handler word 0x827  200 Fol
-  flag 0x963  handler word 0x830  item 0x115
-map 18: map transfers (map_transfer_c)
-  0: offset 0x748 -> map 17 mode 0 at (110, 0, -457) dir 180
-  1: offset 0x780 -> map 26 mode 0 at (553, 0, -420) dir 180
+  flag 0x963  handler word 0x830  item 0x115 Resurrection Bottle
+map 18 (Arlia Village: north: fountain square): map transfers (map_transfer_c)
+  0: offset 0x748 -> map 17 (Arlia Village: south: bridge and forest path) mode 0 at (110, 0, -457) dir 180
+  1: offset 0x780 -> map 26 (Arlia Village: Hearn's General Store (inside)) mode 0 at (553, 0, -420) dir 180
   ...
 ```
 
 - Each **chest** is known by its **flag** (`0x962`), followed by what it holds now: an item
-  number, or an amount of Fol.
-- Each **map transfer** is a door or exit, numbered from 0. It shows the map it leads to, where
-  the party arrives (x, y, z) and the direction they face.
+  (number and name), or an amount of Fol.
+- Each **map transfer** is a door or exit, numbered from 0. It shows the map it leads to (number
+  and name), where the party arrives (x, y, z) and the direction they face.
+- A map whose script places a **save point** ends with a `save point at (x, y, z)` line.
 
-To find a map's number, start the game with the debug console (`--debug`). Its status line
-shows the map you are on, and its `where` command prints it with your position. See
-[Playing](Playing) for the console. Use it on a copy of your memory card.
+To find a map's number, look it up in [Reference: Maps](Reference-Maps), search with `find`, or
+type its name where a command wants a map: `list DISC.cue "Arlia Village: north"`. In the game,
+the debug console (`--debug`) shows the map you are on in its status line, and its `where`
+command prints it with your position. See [Playing](Playing) for the console. Use it on a copy
+of your memory card.
 
 ### Items, shops and enemies
 
 ```sh
-python3 tools/so2_mod.py items DISC.cue 0x115     # one item's fields
-python3 tools/so2_mod.py shops DISC.cue           # every shop's stock
-python3 tools/so2_mod.py enemies DISC.cue         # every enemy type's stats
-python3 tools/so2_mod.py enemies DISC.cue 4       # one enemy type's stats
+python3 tools/so2_mod.py items DISC.cue "Resurrection Bottle"   # one item's fields
+python3 tools/so2_mod.py shops DISC.cue                         # every shop's stock
+python3 tools/so2_mod.py enemies DISC.cue                       # every enemy type's stats
+python3 tools/so2_mod.py enemies DISC.cue Landworm              # one enemy type's stats
 ```
 
-For example, `items DISC.cue 0x115` (the Resurrection Bottle) prints:
+For example, `items DISC.cue "Resurrection Bottle"` (item `0x115`) prints:
 
 ```text
-item 0x115: price=3600 atk=0 def=0 amount=60 effect=6 type=0 sell=25
+item 0x115 Resurrection Bottle: price=3600 atk=0 def=0 amount=60 effect=6 type=0 sell=25
+  usable item; used in: battle, field; effect: revives, restores HP (%)
 ```
 
-`shops` prints each shop's items in order, the first one being entry 0. Items are known by
-number: `tools/mod_check.py` names the items it mentions, and the repository's
-`docs/ap/field.json` lists every item's name under `item_names` (with decimal numbers).
+`shops` prints each shop with the map that opens it, then its items in order, the first one
+being entry 0:
+
+```text
+shop 1 (0x1): Shop 1 (map 26: Arlia Village: Hearn's General Store (inside))
+  0: 0x2d8 Sandals
+  1: 0xdd Rose Hips
+  ...
+```
+
+The same tables, for every item, shop and enemy type, are on the reference pages:
+[Items](Reference-Items), [Shops](Reference-Shops), [Enemies](Reference-Enemies),
+[Chests](Reference-Chests) and [Doors](Reference-Doors).
 
 ## Step 2: Write the patch lines
 
@@ -150,11 +184,13 @@ python3 tools/so2_mod.py chest DISC.cue 18 0x962 --fol 500 -o my-first-mod/chang
 This makes the chest with flag `0x962` on map 18 give 500 Fol instead of 200. It writes:
 
 ```text
-# map 18 chest 0x962: 200 Fol -> 500 Fol
+# map 18 (Arlia Village: north: fountain square) chest 0x962: 200 Fol -> 500 Fol
 script 18 0x82c 0xffffff38 0xfffffe0c
 ```
 
-Use `--item ID` instead of `--fol N` to put an item in the chest.
+Use `--item ITEM` instead of `--fol N` to put an item in the chest: a number or a name, such as
+`--item "Blueberries"`. A chest that holds an item can only take another item; one that holds
+Fol takes either ([Reference: Chests](Reference-Chests) says which is which).
 
 Some places exist as several maps (the same town at different points of the story), and a
 chest can be on each of them. This crate is also on map 21, so change it there too:
@@ -163,19 +199,21 @@ chest can be on each of them. This crate is also on map 21, so change it there t
 python3 tools/so2_mod.py chest DISC.cue 21 0x962 --fol 500 -o my-first-mod/changes.patch
 ```
 
-You don't need to find the other maps yourself: if you miss one, the check in Step 6 tells
-you ("chest 0x962 is also on map 21 (word 0x297): patch those too").
+[Reference: Chests](Reference-Chests) lists those other maps for every chest (*Also on*), and
+if you miss one, the check in Step 6 tells you ("chest 0x962 is also on map 21 (word 0x297): patch those too").
 
 ### Change a door
 
 ```sh
-python3 tools/so2_mod.py door DISC.cue 18 5 --to 26 --x 553 --y 0 --z -420 --dir 180
+python3 tools/so2_mod.py door DISC.cue 18 5 --to "Hearn's General Store" --x 553 --y 0 --z -420 --dir 180
 ```
 
-This sends map 18's transfer 5 (which led to map 27) to map 26 instead, arriving at the spot
-and facing the direction that transfer 1 uses to enter map 26. `--x`, `--y`, `--z` and
+This sends map 18's transfer 5 (which led to map 27, Rena's house) to map 26, Hearn's store,
+instead, arriving at the spot and facing the direction that transfer 1 uses to enter map 26.
+`--to 26` does the same. `--x`, `--y`, `--z` and
 `--dir` are optional; any you leave out keep the door's old value. The easiest way to get good
-values is to copy them from another door that already leads to the same map, as here.
+values is to copy them from another door that already leads to the same map, as here:
+[Reference: Doors](Reference-Doors) lists every door with where it leads and its arrival point.
 
 A changed door can strand the party or skip part of the story, so the check always asks you to
 explain it (see [Declaring a risky edit](#declaring-a-risky-edit)).
@@ -183,11 +221,11 @@ explain it (see [Declaring a risky edit](#declaring-a-risky-edit)).
 ### Change an item
 
 ```sh
-python3 tools/so2_mod.py item DISC.cue 0x115 price 0 -o my-first-mod/changes.patch
+python3 tools/so2_mod.py item DISC.cue "Resurrection Bottle" price 0 -o my-first-mod/changes.patch
 ```
 
 ```text
-# item 0x115 price: 3600 -> 0
+# item 0x115 Resurrection Bottle price: 3600 -> 0
 item 0x115 0x0 0xe10 0x0
 ```
 
@@ -211,12 +249,13 @@ An item change applies everywhere the game uses the item: shops, menus, battles 
 ### Change a shop
 
 ```sh
-python3 tools/so2_mod.py shop DISC.cue 1 add 0x115   # add an item at the end
-python3 tools/so2_mod.py shop DISC.cue 1 3 0x115     # put it at entry 3, in place of what's there
-python3 tools/so2_mod.py shop DISC.cue 1 3 0         # remove entry 3
+python3 tools/so2_mod.py shop DISC.cue "Hearn's" add "Resurrection Bottle"   # add an item at the end
+python3 tools/so2_mod.py shop DISC.cue 1 3 0x115                             # put it at entry 3, in place of what's there
+python3 tools/so2_mod.py shop DISC.cue 1 3 0                                 # remove entry 3
 ```
 
-Shop 1 is Hearn's general store in Arlia. Entries count from 0, in the order `shops` prints
+Shop 1 is Hearn's general store in Arlia; a shop takes its number or the name of the map that
+opens it. Entries count from 0, in the order `shops` prints
 them. Adding at the end is the friendliest change: when several mods add items to the same
 shop, every one of them is added.
 
@@ -227,24 +266,26 @@ python3 tools/so2_mod.py enemy DISC.cue 4 hp 400
 ```
 
 ```text
-# enemy 4 hp (as in encounter 19): 200 -> 400
+# enemy 4 Landworm hp (as in encounter 19): 200 -> 400
 enemy 4 0x0 0xc8 0x190
 ```
 
 This doubles the HP of every enemy of type 4, wherever it appears. The fields are `hp`, `mp`,
 `exp`, `fol`, `speed`, `drop1` and `drop2` (the items it drops), `atk`, `def`, `int`,
 `level`, `eva`, `acc`, `guts`, and `drop1_odds` and `drop2_odds` (the chance of each drop).
+The type takes a name too (`enemy DISC.cue Landworm hp 400`), and so does a drop's item:
+`enemy DISC.cue Armedknight drop1 "Blackberry"`.
 
 ### Your patch file so far
 
 After the three commands with `-o`, `my-first-mod/changes.patch` holds:
 
 ```text
-# map 18 chest 0x962: 200 Fol -> 500 Fol
+# map 18 (Arlia Village: north: fountain square) chest 0x962: 200 Fol -> 500 Fol
 script 18 0x82c 0xffffff38 0xfffffe0c
-# map 21 chest 0x962: 200 Fol -> 500 Fol
+# map 21 (Arlia Village: north: fountain square, at night) chest 0x962: 200 Fol -> 500 Fol
 script 21 0x297 0xffffff38 0xfffffe0c
-# item 0x115 price: 3600 -> 0
+# item 0x115 Resurrection Bottle price: 3600 -> 0
 item 0x115 0x0 0xe10 0x0
 ```
 
@@ -500,6 +541,9 @@ at the start of this step).
 
 ## Next steps
 
+- Look up any item, map, door, chest, shop or enemy type: [Modding Reference](Modding-Reference)
+  (it also explains how to build a local, searchable copy with item descriptions and map
+  pictures from your own disc).
 - Share your mod: [Submitting a Mod](Submitting-a-Mod).
 - Install and arrange mods as a player: [Installing and Managing Mods](Installing-and-Managing-Mods).
 - Back to the [Modding](Modding) overview.
