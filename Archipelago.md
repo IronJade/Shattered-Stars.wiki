@@ -195,7 +195,13 @@ Indalecio.
 
 ## Making your YAML
 
-Start from the template, `Star Ocean The Second Story.yaml`, and set the options you want. The
+**With a form (easiest).** With `so2.apworld` installed, open the Archipelago Launcher and
+choose **Options Creator**. Pick *Star Ocean: The Second Story*, set each option with buttons
+and sliders (every option shows its description), and export the YAML. If the world is
+later accepted into Archipelago itself, archipelago.gg will also offer a Player Options
+page for it in the browser.
+
+**By hand.** Start from the template, `Star Ocean The Second Story.yaml`, and set the options you want. The
 game's name contains a colon, so it must be quoted, as the template already does. A short
 example:
 
