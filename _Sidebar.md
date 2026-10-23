@@ -4,11 +4,14 @@
 - [Installing and Setup](Installing-and-Setup)
 - [Playing](Playing)
 - [Bugs Fixed and Quirks Kept](Bugs-Fixed-and-Quirks-Kept)
+- [Installing and Managing Mods](Installing-and-Managing-Mods)
 - [Archipelago](Archipelago)
 - [FAQ](FAQ)
 
 **Making and modding**
 - [Modding](Modding)
+- [Making a Mod](Making-a-Mod)
+- [Submitting a Mod](Submitting-a-Mod)
 - [Building from Source](Building-from-Source)
 - [How the Port Was Made](How-the-Port-Was-Made)
 - [Contributing](Contributing)

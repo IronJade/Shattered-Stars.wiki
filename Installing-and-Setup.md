@@ -141,9 +141,16 @@ copy**. More on saves: [Playing](Playing#saves-and-memory-cards).
 
 ### Mods
 
-The folder the game reads mod patch files from, with **Browse...**, **Default** and **Open
-folder**. The page tells you how many patch files it found. With no patch files, the game
-plays unmodified. See [Modding](Modding).
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/setup-mods.png" alt="The setup program's Mods page: the installed mods in load order with tick boxes, conflict and error marks, and the Install from .zip, Move up, Move down and Remove buttons" width="640">
+</p>
+
+Your installed mods, in the order they apply, each with a tick box to turn it on or off. The
+buttons beside the list are **Install from .zip...**, **Move up**, **Move down** and
+**Remove...**; below it, the selected mod's details, README and any conflicts with other
+mods. Above it is the mods folder, with **Browse...**, **Default** and **Open folder**. With no
+mods enabled, the game plays unmodified. Everything on this page is explained in
+[Installing and Managing Mods](Installing-and-Managing-Mods).
 
 ### Archipelago
 

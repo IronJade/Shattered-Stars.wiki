@@ -1,13 +1,25 @@
 # Modding
 
 Shattered Stars can change parts of the game as it loads, without touching your disc images.
-This page is an overview of what exists today. A full mod manager is being built, and step-by-step
-guides will follow once it is ready.
+Mods come as small packages that you install, turn on and off, and put in order on the setup
+program's **Mods** page. The project keeps a curated list of mods that the maintainer has
+verified with the real game.
 
-## Patch files
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/setup-mods.png" alt="The setup program's Mods page: the installed mods in load order with tick boxes, conflict and error marks, and the Install from .zip, Move up, Move down and Remove buttons" width="640">
+</p>
 
-Today's mods are **patch files**: small text files, ending in `.patch`, that change game data
-as the game loads it. They can change:
+## Guides
+
+| Guide | For | Covers |
+|---|---|---|
+| [Installing and Managing Mods](Installing-and-Managing-Mods) | Players | Setup's Mods page, installing from .zip, enabling, load order, conflicts, removing, Archipelago, troubleshooting |
+| [Making a Mod](Making-a-Mod) | Creators | Writing patches from your disc with `so2_mod.py`, the patch format, packaging, testing, and the `mod_check.py` check |
+| [Submitting a Mod](Submitting-a-Mod) | Creators | The curated list, what "verified" means, the pull request, the automatic check, the maintainer's verification, updates |
+
+## What a mod can change
+
+A mod is **data, never code**: lines of text in a small patch format. They can change:
 
 | What | Examples |
 |---|---|
@@ -19,42 +31,46 @@ as the game loads it. They can change:
 
 **Your discs are never modified.** Each change is made in memory as the data loads.
 
-**Each change is checked first.** Every line of a patch carries the value the disc is expected
-to hold, as well as the new value. The change is made only if the original value is still
-there. A patch written for different data is skipped (and noted in the game's log) instead of
-corrupting anything.
+**Each change is checked first.** Every line carries the value the disc is expected to hold, as
+well as the new value. The change is made only if the original value is still there. A line
+written for different data is skipped (and noted in the game's log) instead of corrupting
+anything.
 
-## Using patch files
+## Packages
 
-1. Put the `.patch` files in the **mods** folder. By default this is `mods` beside `config.ini`
-   (`%APPDATA%\ShatteredStars\mods\` on Windows, `~/.config/shattered-stars/mods/` on Linux).
-   The setup program's **Mods** page shows the folder, lets you choose another one, and tells
-   you how many patch files it found.
-2. Start the game. The files are applied in name order.
+A mod package is a folder, or a `.zip` of one, holding:
 
-To play without mods, empty the folder or point the setup program at an empty one. You can also
-start the game with `--mods DIR` to use another folder for one run.
-
-## Writing patch files
-
-The `tools/so2_mod.py` script in the source repository reads your own disc image and writes
-patch lines for you, filling in the original values from the disc. It needs Python 3.
-
-```sh
-tools/so2_mod.py list    DISC.cue MAP                # a map's chests and doors
-tools/so2_mod.py chest   DISC.cue MAP FLAG --item ID # make a chest give item ID (or --fol N)
-tools/so2_mod.py door    DISC.cue MAP INDEX --to MAP2 --x X --z Z
-tools/so2_mod.py items   DISC.cue ITEM               # show an item's fields
-tools/so2_mod.py item    DISC.cue ITEM FIELD VALUE   # e.g. item 0x15 price 4321
-tools/so2_mod.py shops   DISC.cue                    # every shop's stock
-tools/so2_mod.py shop    DISC.cue SHOP INDEX ITEM    # INDEX "add" appends, ITEM 0 removes
-tools/so2_mod.py enemies DISC.cue [TYPE]             # enemy stats
-tools/so2_mod.py enemy   DISC.cue TYPE FIELD VALUE   # e.g. enemy 4 hp 9999
+```text
+my-first-mod/
+  mod.json          the manifest: id, name, version, author, description, the oldest
+                    port version it works with, and its patch files
+  changes.patch     one or more patch files
+  README.md         optional: plain text shown in setup
 ```
 
-Add `-o FILE` to append the lines to a patch file. A few limits: a chest that holds an item can
-only be changed to another item, while a chest that holds Fol can take either; and only doors of
-the simple, fixed kind can be retargeted.
+Nothing else: no images, programs or subfolders. Packages live in the **mods** folder, `mods`
+beside `config.ini` (`%APPDATA%\ShatteredStars\mods\` on Windows,
+`~/.config/shattered-stars/mods/` on Linux).
+
+In short, on the Mods page:
+
+- **Install from .zip...** installs a package, enabled at the end of the list.
+- A package **copied into the folder by hand starts disabled** until you tick it.
+- Enabled mods apply from top to bottom. When two change the same thing, **the later one wins**,
+  and setup warns you about the conflict.
+- Single `.patch` files placed straight in the folder still work, as **Loose patches**.
+
+## The curated list
+
+The [mods folder](https://github.com/IronJade/Shattered-Stars/tree/main/mods) of the
+repository holds the curated list. Only the mods marked verified in its `index.json` are on
+it. Every submission goes through an automatic check (`tools/mod_check.py --strict`, no discs
+needed), and then the maintainer runs it in the real game with `tools/mod_verify.py`: every
+patch line must apply, and every map and battle the mod touches must load and run as it does
+without the mod. Only the maintainer marks a mod verified. Today the list holds two small
+sample mods.
+
+## Quick reference
 
 ### The patch format
 
@@ -72,28 +88,36 @@ Enemy fields: `hp`, `mp`, `exp`, `fol`, `speed`, `drop1`, `drop2`, `atk`, `def`,
 `level`, `eva`, `acc`, `guts`, `drop1_odds`, `drop2_odds`.
 Either can also be a byte offset into the record, written `OFFSET[:SIZE]`.
 
-For example, `item 0x15 price EXPECTED 4321` sets item 0x15's price to 4321, where EXPECTED is
-the price your disc holds. Let `so2_mod.py` write the lines, so the expected value is always the
-one on your disc.
-
 The technical reference for the format is
 [engine/src/game/field/mods.h](https://github.com/IronJade/Shattered-Stars/blob/main/engine/src/game/field/mods.h).
 
-## Coming next: the mod manager
+### The tools
 
-A full mod manager is being built. It is planned to bring:
+All in the repository's `tools` folder; Python 3.10 or newer. Details in
+[Making a Mod](Making-a-Mod) and [Submitting a Mod](Submitting-a-Mod).
 
-- mod packages, rather than loose patch files;
-- turning each mod on or off;
-- a load order you control;
-- warnings when two mods change the same thing;
-- a list of verified mods.
+```sh
+tools/so2_mod.py list    DISC.cue MAP                # a map's chests and doors
+tools/so2_mod.py chest   DISC.cue MAP FLAG --item ID # make a chest give item ID (or --fol N)
+tools/so2_mod.py door    DISC.cue MAP INDEX --to MAP2 [--x X] [--y Y] [--z Z] [--dir D]
+tools/so2_mod.py items   DISC.cue ITEM               # show an item's fields
+tools/so2_mod.py item    DISC.cue ITEM FIELD VALUE   # e.g. item 0x15 price 4321
+tools/so2_mod.py shops   DISC.cue                    # every shop's stock
+tools/so2_mod.py shop    DISC.cue SHOP INDEX ITEM    # INDEX "add" appends, ITEM 0 removes
+tools/so2_mod.py enemies DISC.cue [TYPE]             # enemy stats
+tools/so2_mod.py enemy   DISC.cue TYPE FIELD VALUE   # e.g. enemy 4 hp 9999
+                                                     # add -o FILE to append the lines to a file
 
-Its design is still in progress, so this page doesn't describe it yet. Guides for making a mod,
-installing and managing mods, and submitting a mod to the verified list will be added here when
-it is ready.
+tools/mod_check.py --strict PACKAGE                  # the static check (no discs)
+tools/mod_index.py build                             # regenerate mods/index.json
+tools/mod_verify.py PACKAGE                          # the maintainer's check with the game (needs SS_DISC1)
+```
+
+The full design, including the conflict rules and every check, is in
+[docs/notes/mods.md](https://github.com/IronJade/Shattered-Stars/blob/main/docs/notes/mods.md).
 
 ## Archipelago and mods
 
-An [Archipelago](Archipelago) seed uses the same mechanism: the seed's own patch lines are added
-to your world edits while you play it.
+An [Archipelago](Archipelago) seed uses the same mechanism. Its changes always apply first, and
+no mod can override them: a mod's change to a place the seed changes is skipped. See
+[Installing and Managing Mods](Installing-and-Managing-Mods#archipelago-and-mods).

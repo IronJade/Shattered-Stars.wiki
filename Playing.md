@@ -96,7 +96,7 @@ All settings are in the setup program, which writes them to `config.ini`:
 | Sound | Sound on or off; volume |
 | Controls | Keyboard and gamepad buttons; the analog stick |
 | Memory cards | The card file in each slot |
-| Mods | The mods folder |
+| Mods | The mods folder; which mods are enabled, and their order |
 | Archipelago | Seed file, server, slot name and password |
 
 The game's own options, such as vibration, are in its in-game menus, as on the console.

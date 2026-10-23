@@ -18,7 +18,7 @@ Open an issue on [GitHub](https://github.com/IronJade/Shattered-Stars/issues). P
 | A save near the problem | A copy of your memory card file (`memcard1.mcd`). Say which save slot |
 | Screenshots or a short video | Especially for anything visual |
 | The game's output | If you started the game from a terminal, copy what it printed |
-| Mods or Archipelago | Whether any patch files were in the mods folder, or a seed was loaded |
+| Mods or Archipelago | Which mods were enabled on the setup program's Mods page, or whether a seed was loaded |
 | The original's behaviour | If you can check it, does the same thing happen on a console or in an emulator? That tells a port bug from a bug in the original |
 
 **Never attach disc images or any files taken from the game discs.** A memory card file is

@@ -52,7 +52,7 @@ The port is complete enough to play the whole game:
 | Endings | All 85 private endings play |
 | Saves | Byte-compatible with real memory cards |
 | Archipelago | Playable; more options are planned |
-| Mod manager | Being built ([Modding](Modding)) |
+| Mod manager | Done: packages, load order, conflict warnings and a verified list ([Modding](Modding)) |
 
 Finished releases will be on the
 [Releases page](https://github.com/IronJade/Shattered-Stars/releases) once they are
@@ -67,11 +67,15 @@ published. Until then, you can [build it from source](Building-from-Source).
   the console
 - [Bugs Fixed and Quirks Kept](Bugs-Fixed-and-Quirks-Kept): every bug in the original game and
   how the port handles it
+- [Installing and Managing Mods](Installing-and-Managing-Mods): installing, ordering and
+  removing mods in the setup program
 - [Archipelago](Archipelago): the multiworld randomizer
 - [FAQ](FAQ): common questions
 
 **Making and modding**
-- [Modding](Modding): an overview of the patch files
+- [Modding](Modding): an overview of mods and the mod manager
+- [Making a Mod](Making-a-Mod): a step-by-step guide to making your own
+- [Submitting a Mod](Submitting-a-Mod): getting a mod onto the verified list
 - [Building from Source](Building-from-Source): compile the game and run its tests
 - [How the Port Was Made](How-the-Port-Was-Made): the method, for technical readers
 - [Contributing](Contributing): reporting bugs and proposing fixes

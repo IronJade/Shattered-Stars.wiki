@@ -113,8 +113,10 @@ Yes, with the network client built into the game. See [Archipelago](Archipelago)
 
 ### Can I mod it?
 
-Yes, with patch files that change chests, doors, items, shops and enemy stats as the game loads,
-without touching your discs. A full mod manager is being built. See [Modding](Modding).
+Yes. Mods change chests, doors, items, shops and enemy stats as the game loads, without
+touching your discs, and the setup program's Mods page installs and arranges them. See
+[Installing and Managing Mods](Installing-and-Managing-Mods), or [Making a Mod](Making-a-Mod)
+to make your own.
 
 ## Problems
 
