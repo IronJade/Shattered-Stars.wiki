@@ -102,7 +102,7 @@ python3 tools/so2_mod.py chest DISC.cue MAP FLAG --fol N
 | 416 | Cave of Red Crystal: interior room, about 1 door in from the entrance | 0xa55 | 2645 | ?MINERAL | 0x33b | items |  |
 | 418 | Cave of Red Crystal: interior room, about 4 doors in from the entrance | 0xa3d | 2621 | ?MINERAL | 0x33d | items |  |
 | 418 | Cave of Red Crystal: interior room, about 4 doors in from the entrance | 0xa3e | 2622 | Fruit Syrup | 0xfe | items |  |
-| 429 | King's Room: entrance / threshold area | 0xa0d | 2573 | 10000 Fol |  | items or Fol |  |
+| 429 | King's Room: King's Room, antechamber | 0xa0d | 2573 | 10000 Fol |  | items or Fol |  |
 | 430 | Rosalia's Room: Rosalia's Room | 0xa0e | 2574 | Star Ruby | 0x1b0 | items |  |
 | 449 | Mihne Cavern: entrance / threshold area | 0x9ab | 2475 | ?MINERAL | 0x33f | items |  |
 | 449 | Mihne Cavern: entrance / threshold area | 0x9e5 | 2533 | Fruit Syrup | 0xfe | items |  |

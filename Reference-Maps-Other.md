@@ -2,7 +2,7 @@
 
 [All maps](Reference-Maps) · 9 maps · [`maps.csv`](https://github.com/IronJade/Shattered-Stars/blob/main/docs/modding/reference/maps.csv)
 
-Areas: [(system)](#system) · [world map 3](#world-map-3) · [(unidentified)](#unidentified)
+Areas: [(system)](#system) · [world map 3](#world-map-3) · [disc-swap trigger](#disc-swap-trigger) · [(unidentified)](#unidentified)
 
 ## (system)
 
@@ -19,11 +19,16 @@ Areas: [(system)](#system) · [world map 3](#world-map-3) · [(unidentified)](#u
 | 1113 | world map 3: overworld terrain chunk (not a separate destination) | world | 0 | 0 |  |  |
 | 1114 | world map 3: overworld terrain chunk (not a separate destination) | world | 0 | 0 |  |  |
 
+## disc-swap trigger
+
+| Map | Name | Kind | Doors | Chests | Shops | Save |
+|---|---|---|---|---|---|---|
+| 625 | disc-swap trigger | special | 6 | 0 |  |  |
+
 ## (unidentified)
 
 | Map | Name | Kind | Doors | Chests | Shops | Save |
 |---|---|---|---|---|---|---|
-| 625 | (unidentified) | special | 6 | 0 |  |  |
 | 643 | (unidentified) | special | 0 | 0 |  |  |
 | 687 | (unidentified) | special | 2 | 0 |  |  |
 | 697 | (unidentified) | special | 0 | 0 |  |  |

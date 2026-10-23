@@ -2,7 +2,7 @@
 
 [All maps](Reference-Maps) · 633 maps · [`maps.csv`](https://github.com/IronJade/Shattered-Stars/blob/main/docs/modding/reference/maps.csv)
 
-Areas: [Expel](#expel) · [Arlia Village](#arlia-village) · [Planet Milocinia](#planet-milocinia) · [Shingo Forest](#shingo-forest) · [Lacour Front Line](#lacour-front-line) · [Rena's Room](#renas-room) · [Town of Salva](#town-of-salva) · [Alen's Mansion](#alens-mansion) · [Salva Drift](#salva-drift) · [Town of Cross](#town-of-cross) · [Inn Kingdom Hotel](#inn-kingdom-hotel) · [Cross Castle, First Floor](#cross-castle-first-floor) · [Armory](#armory) · [Waiting Room](#waiting-room) · [The King's Private Chambers](#the-kings-private-chambers) · [Throne Room](#throne-room) · [Cross Castle Kitchen](#cross-castle-kitchen) · [Soldiers' Compartment](#soldiers-compartment) · [The Prince's Chambers](#the-princes-chambers) · [The Princess' Chamber](#the-princess-chamber) · [Port of Clik](#port-of-clik) · [Fanzine Convention Hall Oates Hall](#fanzine-convention-hall-oates-hall) · [Mars Village](#mars-village) · [Elder's House](#elders-house) · [Town of Herlie](#town-of-herlie) · [Zand's Mansion](#zands-mansion) · [Port Hilton](#port-hilton) · [Inn Hilton Island](#inn-hilton-island) · [Skill Guild Skill Power](#skill-guild-skill-power) · [Tavern Stone](#tavern-stone) · [Town of Linga](#town-of-linga) · [Bowman's House](#bowmans-house) · [Bowman's House, Bedroom](#bowmans-house-bedroom) · [Town of Lacour](#town-of-lacour) · [El Beach](#el-beach) · [(unidentified)](#unidentified) · [Eluria Colony](#eluria-colony) · [Mountain Palace](#mountain-palace) · [Lasguss Mountain](#lasguss-mountain) · [Sanctuary of Linga](#sanctuary-of-linga) · [Lacour Castle Registration](#lacour-castle-registration) · [Lacour Castle Throne Room](#lacour-castle-throne-room) · [King's Room](#kings-room) · [Laboratory](#laboratory) · [Rosalia's Room](#rosalias-room) · [Lacour Castle Conference Room](#lacour-castle-conference-room) · [Lacour Castle Great Dining Hall](#lacour-castle-great-dining-hall) · [Lacour Castle Arsenal](#lacour-castle-arsenal) · [Lacour Castle Main Library](#lacour-castle-main-library) · [Meeting Room](#meeting-room) · [Lacour Front Line Field Hospital](#lacour-front-line-field-hospital) · [Commander's Office](#commanders-office) · [Hoffmann Ruins](#hoffmann-ruins) · [Cross Cave](#cross-cave) · [Ship to El](#ship-to-el) · [Eluria Tower](#eluria-tower) · [Cave of Trials Level 1](#cave-of-trials-level-1)
+Areas: [Expel](#expel) · [Arlia Village](#arlia-village) · [Planet Milocinia](#planet-milocinia) · [Shingo Forest](#shingo-forest) · [Lacour Front Line](#lacour-front-line) · [Rena's Room](#renas-room) · [Town of Salva](#town-of-salva) · [Alen's Mansion](#alens-mansion) · [Salva Drift](#salva-drift) · [Town of Cross](#town-of-cross) · [Inn Kingdom Hotel](#inn-kingdom-hotel) · [Cross Castle, First Floor](#cross-castle-first-floor) · [Armory](#armory) · [Waiting Room](#waiting-room) · [The King's Private Chambers](#the-kings-private-chambers) · [Throne Room](#throne-room) · [Cross Castle Kitchen](#cross-castle-kitchen) · [Soldiers' Compartment](#soldiers-compartment) · [The Prince's Chambers](#the-princes-chambers) · [The Princess' Chamber](#the-princess-chamber) · [Port of Clik](#port-of-clik) · [Fanzine Convention Hall Oates Hall](#fanzine-convention-hall-oates-hall) · [Mars Village](#mars-village) · [Elder's House](#elders-house) · [Town of Herlie](#town-of-herlie) · [Zand's Mansion](#zands-mansion) · [Port Hilton](#port-hilton) · [Inn Hilton Island](#inn-hilton-island) · [Skill Guild Skill Power](#skill-guild-skill-power) · [Tavern Stone](#tavern-stone) · [Town of Linga](#town-of-linga) · [Bowman's House](#bowmans-house) · [Bowman's House, Bedroom](#bowmans-house-bedroom) · [Town of Lacour](#town-of-lacour) · [El Beach](#el-beach) · [(unidentified)](#unidentified) · [Eluria Colony](#eluria-colony) · [Mountain Palace](#mountain-palace) · [Lasguss Mountain](#lasguss-mountain) · [Sanctuary of Linga](#sanctuary-of-linga) · [Lacour Castle Registration](#lacour-castle-registration) · [Lacour Castle Throne Room](#lacour-castle-throne-room) · [King's Room](#kings-room) · [Lacour Castle](#lacour-castle) · [Laboratory](#laboratory) · [Rosalia's Room](#rosalias-room) · [Lacour Castle Conference Room](#lacour-castle-conference-room) · [Lacour Castle Great Dining Hall](#lacour-castle-great-dining-hall) · [Lacour Castle Arsenal](#lacour-castle-arsenal) · [Lacour Castle Main Library](#lacour-castle-main-library) · [Meeting Room](#meeting-room) · [Lacour Front Line Field Hospital](#lacour-front-line-field-hospital) · [Commander's Office](#commanders-office) · [Hoffmann Ruins](#hoffmann-ruins) · [Cross Cave](#cross-cave) · [Ship to El](#ship-to-el) · [Eluria Tower](#eluria-tower) · [Cave of Trials Level 1](#cave-of-trials-level-1)
 
 ## Expel
 
@@ -141,11 +141,11 @@ Areas: [Expel](#expel) · [Arlia Village](#arlia-village) · [Planet Milocinia](
 
 | Map | Name | Kind | Doors | Chests | Shops | Save |
 |---|---|---|---|---|---|---|
-| 11 | Lacour Front Line: entrance / threshold area | field | 3 | 0 |  |  |
+| 11 | Lacour Front Line: world-map entrance | field | 3 | 0 |  |  |
 | 13 | Lacour Front Line: unidentified part (not connected to the rest of the cluster by any two-way door found) | field | 0 | 0 |  |  |
-| 438 | Lacour Front Line: entrance / threshold area | field | 1 | 0 |  | yes |
-| 439 | Lacour Front Line: entrance / threshold area | field | 4 | 0 |  |  |
-| 440 | Lacour Front Line: entrance / threshold area | field | 2 | 0 |  |  |
+| 438 | Lacour Front Line: forward position | field | 1 | 0 |  | yes |
+| 439 | Lacour Front Line: camp (hub) | field | 4 | 0 |  |  |
+| 440 | Lacour Front Line: path to the command tents | field | 2 | 0 |  |  |
 | 445 | Lacour Front Line: General Store Lacour Store | interior | 2 | 0 | 50 |  |
 | 446 | Lacour Front Line: Lacour front line Arsenal | field | 1 | 0 | 52 |  |
 
@@ -399,7 +399,6 @@ Areas: [Expel](#expel) · [Arlia Village](#arlia-village) · [Planet Milocinia](
 | 179 | Port Hilton: interior room, about 1 door in from the entrance | interior | 6 | 0 |  |  |
 | 181 | Port Hilton: interior room, about 1 door in from the entrance | interior | 7 | 0 |  |  |
 | 426 | Port Hilton: interior room, about 1 door in from the entrance | interior | 2 | 0 |  |  |
-| 427 | Port Hilton: entrance / threshold area | interior | 8 | 0 |  |  |
 | 434 | Port Hilton: interior room, about 2 doors in from the entrance | interior | 2 | 0 |  |  |
 | 467 | Port Hilton: interior room, about 5 doors in from the entrance | interior | 3 | 0 |  |  |
 | 468 | Port Hilton: interior room, about 3 doors in from the entrance | interior | 6 | 0 |  |  |
@@ -484,10 +483,10 @@ Areas: [Expel](#expel) · [Arlia Village](#arlia-village) · [Planet Milocinia](
 | Map | Name | Kind | Doors | Chests | Shops | Save |
 |---|---|---|---|---|---|---|
 | 210 | Town of Lacour: Weapons Shop Counterpunch | interior | 3 | 0 | 37 38 39 |  |
-| 211 | Town of Lacour: entrance / threshold area | interior | 7 | 0 |  |  |
+| 211 | Town of Lacour: main plaza (round garden) | town | 7 | 0 |  |  |
 | 212 | Town of Lacour: interior room, about 1 door in from the entrance | interior | 3 | 0 |  |  |
-| 213 | Town of Lacour: entrance / threshold area | interior | 4 | 0 |  |  |
-| 214 | Town of Lacour: entrance / threshold area | interior | 4 | 0 |  |  |
+| 213 | Town of Lacour: statued path to the castle gate | town | 4 | 0 |  |  |
+| 214 | Town of Lacour: side alley off the plaza | town | 4 | 0 |  |  |
 | 215 | Town of Lacour: Food Store Carnival | interior | 2 | 0 | 41 42 43 44 88 |  |
 | 216 | Town of Lacour: interior room, about 1 door in from the entrance | interior | 3 | 0 |  |  |
 | 217 | Town of Lacour: interior room, about 2 doors in from the entrance | interior | 2 | 0 |  |  |
@@ -600,22 +599,28 @@ Areas: [Expel](#expel) · [Arlia Village](#arlia-village) · [Planet Milocinia](
 
 | Map | Name | Kind | Doors | Chests | Shops | Save |
 |---|---|---|---|---|---|---|
-| 420 | Lacour Castle Registration: entrance / threshold area | interior | 4 | 0 |  |  |
-| 421 | Lacour Castle Registration: entrance / threshold area | interior | 5 | 0 |  |  |
+| 420 | Lacour Castle Registration: Registration desk | interior | 4 | 0 |  |  |
+| 421 | Lacour Castle Registration: Registration, entrance hall (from the castle grounds) | interior | 5 | 0 |  |  |
 
 ## Lacour Castle Throne Room
 
 | Map | Name | Kind | Doors | Chests | Shops | Save |
 |---|---|---|---|---|---|---|
-| 422 | Lacour Castle Throne Room: entrance / threshold area | interior | 6 | 0 |  |  |
-| 423 | Lacour Castle Throne Room: entrance / threshold area | interior | 2 | 0 |  |  |
-| 424 | Lacour Castle Throne Room: entrance / threshold area | interior | 2 | 0 |  |  |
+| 422 | Lacour Castle Throne Room: Throne Room, main chamber | interior | 6 | 0 |  |  |
+| 423 | Lacour Castle Throne Room: Throne Room, side chamber | interior | 2 | 0 |  |  |
+| 424 | Lacour Castle Throne Room: Throne Room, other side chamber | interior | 2 | 0 |  |  |
 
 ## King's Room
 
 | Map | Name | Kind | Doors | Chests | Shops | Save |
 |---|---|---|---|---|---|---|
-| 425 | King's Room: entrance / threshold area | interior | 4 | 0 |  |  |
+| 425 | King's Room: King's Room, main chamber | interior | 4 | 0 |  |  |
+
+## Lacour Castle
+
+| Map | Name | Kind | Doors | Chests | Shops | Save |
+|---|---|---|---|---|---|---|
+| 427 | Lacour Castle: corridor (Conference Room, Great Dining Hall, Arsenal and Main Library wing) | interior | 8 | 0 |  |  |
 
 ## Laboratory
 
@@ -659,16 +664,16 @@ Areas: [Expel](#expel) · [Arlia Village](#arlia-village) · [Planet Milocinia](
 
 | Map | Name | Kind | Doors | Chests | Shops | Save |
 |---|---|---|---|---|---|---|
-| 441 | Meeting Room: entrance / threshold area | interior | 1 | 0 |  |  |
-| 444 | Meeting Room: entrance / threshold area | interior | 8 | 0 |  |  |
-| 447 | Meeting Room: entrance / threshold area | interior | 6 | 0 |  |  |
+| 441 | Meeting Room: Meeting Room (Lacour Front Line command tent) | interior | 1 | 0 |  |  |
+| 444 | Meeting Room: Meeting Room, second tent | interior | 8 | 0 |  |  |
+| 447 | Meeting Room: Meeting Room, third tent | interior | 6 | 0 |  |  |
 | 448 | Meeting Room: interior room, about 1 door in from the entrance | interior | 1 | 0 |  |  |
 
 ## Lacour Front Line Field Hospital
 
 | Map | Name | Kind | Doors | Chests | Shops | Save |
 |---|---|---|---|---|---|---|
-| 442 | Lacour Front Line Field Hospital: Lacour Front Line Field Hospital | dungeon | 1 | 0 |  |  |
+| 442 | Lacour Front Line Field Hospital: Lacour Front Line Field Hospital | field | 1 | 0 |  |  |
 
 ## Commander's Office
 

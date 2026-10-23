@@ -483,16 +483,16 @@
 | 22 | 108 | Port of Clik: entrance / threshold area | 128 | -887 | 0 | 95 | 229 |
 | 23 | 169 | Port Hilton: entrance / threshold area | 128 | -3795 | 0 | 163 | 269 |
 | 24 | 171 | Port Hilton: entrance / threshold area | 128 | 350 | 0 | 3728 | 180 |
-| 25 | 214 | Town of Lacour: entrance / threshold area | 128 | 766 | 0 | 77 | 217 |
-| 26 | 214 | Town of Lacour: entrance / threshold area | 128 | 766 | 0 | 77 | 217 |
-| 27 | 214 | Town of Lacour: entrance / threshold area | 128 | 766 | 0 | 77 | 217 |
-| 28 | 211 | Town of Lacour: entrance / threshold area | 128 | 733 | 0 | 79 | 197 |
-| 29 | 214 | Town of Lacour: entrance / threshold area | 128 | 766 | 0 | 77 | 217 |
+| 25 | 214 | Town of Lacour: side alley off the plaza | 128 | 766 | 0 | 77 | 217 |
+| 26 | 214 | Town of Lacour: side alley off the plaza | 128 | 766 | 0 | 77 | 217 |
+| 27 | 214 | Town of Lacour: side alley off the plaza | 128 | 766 | 0 | 77 | 217 |
+| 28 | 211 | Town of Lacour: main plaza (round garden) | 128 | 733 | 0 | 79 | 197 |
+| 29 | 214 | Town of Lacour: side alley off the plaza | 128 | 766 | 0 | 77 | 217 |
 | 30 | 183 | Town of Linga: entrance / threshold area | 128 | -3392 | 0 | -1182 | 340 |
 | 31 | 209 | Town of Linga: entrance / threshold area | 128 | 1372 | 0 | -3134 | 60 |
 | 32 | 402 | Sanctuary of Linga: entrance / threshold area | 128 | -46 | 0 | 2810 | 270 |
 | 33 | 524 | Cross Cave: entrance / threshold area | 128 | 31 | -90 | 1446 | 273 |
-| 34 | 438 | Lacour Front Line: entrance / threshold area | 128 | -1139 | 0 | -55 | 190 |
+| 34 | 438 | Lacour Front Line: forward position | 128 | -1139 | 0 | -55 | 190 |
 | 35 | 557 | Eluria Tower: entrance / threshold area | 128 | -92 | 0 | 1907 | 270 |
 | 36 | 229 | El Beach: entrance / threshold area | 128 | -352 | 0 | -270 | 1 |
 | 37 | 232 | Eluria Colony: entrance / threshold area | 0 | 971 | 0 | 16 | 188 |

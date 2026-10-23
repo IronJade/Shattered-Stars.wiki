@@ -334,7 +334,7 @@ Areas: [Energy Nede](#energy-nede) · [Field of Power](#field-of-power) · [Cent
 
 | Map | Name | Kind | Doors | Chests | Shops | Save |
 |---|---|---|---|---|---|---|
-| 429 | King's Room: entrance / threshold area | interior | 1 | 1 |  |  |
+| 429 | King's Room: King's Room, antechamber | interior | 1 | 1 |  |  |
 
 ## Mihne Cavern
 

@@ -475,11 +475,11 @@
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 211 | Town of Lacour: entrance / threshold area | 0 | 115 | 0 | -405 | 90 |
+| 0 | 211 | Town of Lacour: main plaza (round garden) | 0 | 115 | 0 | -405 | 90 |
 | 1 | 220 | Town of Lacour: Weapons Shop Slayer | 0 | 83 | 0 | 310 | 273 |
 | 2 | 215 | Town of Lacour: Food Store Carnival | 0 | 366 | 0 | 545 | 270 |
 
-### 211 Town of Lacour: entrance / threshold area
+### 211 Town of Lacour: main plaza (round garden)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
@@ -488,34 +488,34 @@
 | 2 | 212 | Town of Lacour: interior room, about 1 door in from the entrance | 0 | 13 | 0 | -932 | 271 |
 | 3 | 225 | Town of Lacour: Tavern La Coeur of Lacour | 0 | 5 | 0 | 58 | 273 |
 | 4 | 216 | Town of Lacour: interior room, about 1 door in from the entrance | 0 | -32 | 0 | -608 | 89 |
-| 5 | 214 | Town of Lacour: entrance / threshold area | 0 | 633 | 0 | 4 | 31 |
+| 5 | 214 | Town of Lacour: side alley off the plaza | 0 | 633 | 0 | 4 | 31 |
 | 6 | 225 | Town of Lacour: Tavern La Coeur of Lacour | 2 | 24 | 0 | -105 | 231 |
 
 ### 212 Town of Lacour: interior room, about 1 door in from the entrance
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 211 | Town of Lacour: entrance / threshold area | 0 | -489 | 0 | -13 | 0 |
-| 1 | 213 | Town of Lacour: entrance / threshold area | 0 | 75 | 0 | -5 | 180 |
-| 2 | 213 | Town of Lacour: entrance / threshold area | 1 | 75 | 0 | -5 | 180 |
+| 0 | 211 | Town of Lacour: main plaza (round garden) | 0 | -489 | 0 | -13 | 0 |
+| 1 | 213 | Town of Lacour: statued path to the castle gate | 0 | 75 | 0 | -5 | 180 |
+| 2 | 213 | Town of Lacour: statued path to the castle gate | 1 | 75 | 0 | -5 | 180 |
 
-### 213 Town of Lacour: entrance / threshold area
+### 213 Town of Lacour: statued path to the castle gate
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
 | 0 | 212 | Town of Lacour: interior room, about 1 door in from the entrance | 0 | -97 | 0 | -1834 | 98 |
-| 1 | 421 | Lacour Castle Registration: entrance / threshold area | 0 | 8 | 0 | 616 | 273 |
-| 2 | 421 | Lacour Castle Registration: entrance / threshold area | 128 | 8 | 0 | 616 | 273 |
+| 1 | 421 | Lacour Castle Registration: Registration, entrance hall (from the castle grounds) | 0 | 8 | 0 | 616 | 273 |
+| 2 | 421 | Lacour Castle Registration: Registration, entrance hall (from the castle grounds) | 128 | 8 | 0 | 616 | 273 |
 | 3 | 224 | Town of Lacour: interior room, about 1 door in from the entrance | 1 | 10 | 0 | -244 | 93 |
 
-### 214 Town of Lacour: entrance / threshold area
+### 214 Town of Lacour: side alley off the plaza
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 211 | Town of Lacour: entrance / threshold area | 2 | 483 | 0 | -3 | 211 |
-| 1 | 211 | Town of Lacour: entrance / threshold area | 2 | 483 | 0 | -3 | 211 |
-| 2 | 211 | Town of Lacour: entrance / threshold area | 2 | 483 | 0 | -3 | 211 |
-| 3 | 211 | Town of Lacour: entrance / threshold area | 2 | 483 | 0 | -3 | 211 |
+| 0 | 211 | Town of Lacour: main plaza (round garden) | 2 | 483 | 0 | -3 | 211 |
+| 1 | 211 | Town of Lacour: main plaza (round garden) | 2 | 483 | 0 | -3 | 211 |
+| 2 | 211 | Town of Lacour: main plaza (round garden) | 2 | 483 | 0 | -3 | 211 |
+| 3 | 211 | Town of Lacour: main plaza (round garden) | 2 | 483 | 0 | -3 | 211 |
 
 ### 215 Town of Lacour: Food Store Carnival
 
@@ -528,7 +528,7 @@
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 211 | Town of Lacour: entrance / threshold area | 0 | -231 | 0 | 464 | 270 |
+| 0 | 211 | Town of Lacour: main plaza (round garden) | 0 | -231 | 0 | 464 | 270 |
 | 1 | 226 | Town of Lacour: House Red Roof | 0 | 230 | 0 | -113 | 180 |
 | 2 | 217 | Town of Lacour: interior room, about 2 doors in from the entrance | 0 | -548 | 0 | -25 | 179 |
 
@@ -562,7 +562,7 @@
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 211 | Town of Lacour: entrance / threshold area | 0 | -295 | 0 | -425 | 34 |
+| 0 | 211 | Town of Lacour: main plaza (round garden) | 0 | -295 | 0 | -425 | 34 |
 | 1 | 222 | Town of Lacour: interior room, about 1 door in from the entrance | 0 | -89 | 0 | 154 | 270 |
 | 2 | 223 | Town of Lacour: interior room, about 1 door in from the entrance | 0 | -85 | 0 | -567 | 90 |
 | 3 | 224 | Town of Lacour: interior room, about 1 door in from the entrance | 2 | 10 | 0 | -244 | 93 |
@@ -605,9 +605,9 @@
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 211 | Town of Lacour: entrance / threshold area | 0 | -356 | 0 | 267 | 0 |
-| 1 | 211 | Town of Lacour: entrance / threshold area | 0 | -356 | 0 | 267 | 0 |
-| 2 | 211 | Town of Lacour: entrance / threshold area | 2 | -223 | 0 | 269 | 270 |
+| 0 | 211 | Town of Lacour: main plaza (round garden) | 0 | -356 | 0 | 267 | 0 |
+| 1 | 211 | Town of Lacour: main plaza (round garden) | 0 | -356 | 0 | 267 | 0 |
+| 2 | 211 | Town of Lacour: main plaza (round garden) | 2 | -223 | 0 | 269 | 270 |
 
 ### 226 Town of Lacour: House Red Roof
 
@@ -649,7 +649,7 @@
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 625 | (unidentified) | 0 | -1500 | 0 | 2000 | 0 |
+| 0 | 625 | disc-swap trigger | 0 | -1500 | 0 | 2000 | 0 |
 | 1 | 234 | Eluria Colony: Leader's House | 0 | -302 | 0 | 591 | 272 |
 | 2 | 233 | Eluria Colony: interior room, about 1 door in from the entrance | 0 | 297 | 0 | -2 | 180 |
 

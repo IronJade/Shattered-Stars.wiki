@@ -90,15 +90,15 @@
 | 0 | 9 | Shingo Forest: entrance / threshold area | 0 | 240 | 0 | 5825 | 266 |
 | 1 | 9 | Shingo Forest: entrance / threshold area | 2 | 265 | 0 | 5948 | 266 |
 | 2 | 9 | Shingo Forest: entrance / threshold area | 2 | 265 | 0 | 5948 | 266 |
-| 3 | 11 | Lacour Front Line: entrance / threshold area | 1 | 660 | 0 | 512 | 0 |
+| 3 | 11 | Lacour Front Line: world-map entrance | 1 | 660 | 0 | 512 | 0 |
 
-### 11 Lacour Front Line: entrance / threshold area
+### 11 Lacour Front Line: world-map entrance
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
 | 0 | 10 | Shingo Forest: entrance / threshold area | 1 | 660 | 0 | 512 | 0 |
-| 1 | 439 | Lacour Front Line: entrance / threshold area | 130 | -133 | 0 | 139 | 57 |
-| 2 | 447 | Meeting Room: entrance / threshold area | 130 | -108 | 0 | 1 | 233 |
+| 1 | 439 | Lacour Front Line: camp (hub) | 130 | -133 | 0 | 139 | 57 |
+| 2 | 447 | Meeting Room: Meeting Room, third tent | 130 | -108 | 0 | 1 | 233 |
 
 ### 12 Shingo Forest: entrance / threshold area
 
@@ -329,7 +329,7 @@
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
 | 0 | 21 | Arlia Village: north: fountain square, at night | 2 | 917 | 0 | 200 | 180 |
-| 1 | 11 | Lacour Front Line: entrance / threshold area | 2 | -135 | 0 | -104 | 0 |
+| 1 | 11 | Lacour Front Line: world-map entrance | 2 | -135 | 0 | -104 | 0 |
 | 2 | 37 | Arlia Village: Mayor's house, back porch, at night | 2 | 55 | 0 | 247 | 270 |
 
 ### 43 Town of Salva: square, outer half (path to Salva Drift and Alen's Mansion)
@@ -359,7 +359,7 @@
 | 5 | 54 | Town of Salva: Inn The Hopping Penguin | 0 | 82 | 0 | -62 | 90 |
 | 6 | 59 | Town of Salva: Jewelry Store Fairy Tear | 0 | 240 | 0 | 151 | 273 |
 | 7 | 59 | Town of Salva: Jewelry Store Fairy Tear | 0 | -182 | 0 | 155 | 296 |
-| 8 | 625 | (unidentified) | 2 | 491 | 200 | -50 | 358 |
+| 8 | 625 | disc-swap trigger | 2 | 491 | 200 | -50 | 358 |
 
 ### 45 Town of Salva: side alley between the square's two halves
 

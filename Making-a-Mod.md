@@ -126,7 +126,9 @@ map 18 (Arlia Village: north: fountain square): map transfers (map_transfer_c)
 - A map whose script places a **save point** ends with a `save point at (x, y, z)` line.
 
 To find a map's number, look it up in [Reference: Maps](Reference-Maps), search with `find`, or
-type its name where a command wants a map: `list DISC.cue "Arlia Village: north"`. In the game,
+type its name where a command wants a map: `list DISC.cue "Hearn's General Store"`. A name that
+fits several maps (`"Arlia Village: north"` fits the square by day and by night, maps 18 and
+21) lists them, and you pick one by number. In the game,
 the debug console (`--debug`) shows the map you are on in its status line, and its `where`
 command prints it with your position. See [Playing](Playing) for the console. Use it on a copy
 of your memory card.

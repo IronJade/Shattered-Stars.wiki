@@ -862,115 +862,115 @@
 |---|---|---|---|---|---|---|---|
 | 0 | 413 | Cave of Red Crystal: entrance / threshold area | 0 | -649 | 0 | 2706 | 3 |
 
-### 420 Lacour Castle Registration: entrance / threshold area
+### 420 Lacour Castle Registration: Registration desk
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 421 | Lacour Castle Registration: entrance / threshold area | 0 | -3 | 0 | 361 | 93 |
-| 1 | 427 | Port Hilton: entrance / threshold area | 0 | -6 | 0 | 464 | 270 |
-| 2 | 422 | Lacour Castle Throne Room: entrance / threshold area | 0 | 147 | 0 | 0 | 180 |
-| 3 | 427 | Port Hilton: entrance / threshold area | 0 | -4 | 0 | -584 | 90 |
+| 0 | 421 | Lacour Castle Registration: Registration, entrance hall (from the castle grounds) | 0 | -3 | 0 | 361 | 93 |
+| 1 | 427 | Lacour Castle: corridor (Conference Room, Great Dining Hall, Arsenal and Main Library wing) | 0 | -6 | 0 | 464 | 270 |
+| 2 | 422 | Lacour Castle Throne Room: Throne Room, main chamber | 0 | 147 | 0 | 0 | 180 |
+| 3 | 427 | Lacour Castle: corridor (Conference Room, Great Dining Hall, Arsenal and Main Library wing) | 0 | -4 | 0 | -584 | 90 |
 
-### 421 Lacour Castle Registration: entrance / threshold area
-
-| Index | Leads to | Name | Mode | x | y | z | dir |
-|---|---|---|---|---|---|---|---|
-| 0 | 213 | Town of Lacour: entrance / threshold area | 128 | -315 | 0 | -5 | 0 |
-| 1 | 213 | Town of Lacour: entrance / threshold area | 128 | -315 | 0 | -5 | 0 |
-| 2 | 213 | Town of Lacour: entrance / threshold area | 0 | -652 | 0 | -5 | 0 |
-| 3 | 213 | Town of Lacour: entrance / threshold area | 128 | -652 | 0 | -5 | 0 |
-| 4 | 420 | Lacour Castle Registration: entrance / threshold area | 0 | 0 | 0 | 282 | 273 |
-
-### 422 Lacour Castle Throne Room: entrance / threshold area
+### 421 Lacour Castle Registration: Registration, entrance hall (from the castle grounds)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 420 | Lacour Castle Registration: entrance / threshold area | 0 | -3 | 112 | -192 | 90 |
-| 1 | 424 | Lacour Castle Throne Room: entrance / threshold area | 0 | 2 | 0 | 143 | 270 |
-| 2 | 423 | Lacour Castle Throne Room: entrance / threshold area | 0 | 5 | 0 | -57 | 90 |
-| 3 | 420 | Lacour Castle Registration: entrance / threshold area | 2 | -3 | 112 | -192 | 90 |
+| 0 | 213 | Town of Lacour: statued path to the castle gate | 128 | -315 | 0 | -5 | 0 |
+| 1 | 213 | Town of Lacour: statued path to the castle gate | 128 | -315 | 0 | -5 | 0 |
+| 2 | 213 | Town of Lacour: statued path to the castle gate | 0 | -652 | 0 | -5 | 0 |
+| 3 | 213 | Town of Lacour: statued path to the castle gate | 128 | -652 | 0 | -5 | 0 |
+| 4 | 420 | Lacour Castle Registration: Registration desk | 0 | 0 | 0 | 282 | 273 |
+
+### 422 Lacour Castle Throne Room: Throne Room, main chamber
+
+| Index | Leads to | Name | Mode | x | y | z | dir |
+|---|---|---|---|---|---|---|---|
+| 0 | 420 | Lacour Castle Registration: Registration desk | 0 | -3 | 112 | -192 | 90 |
+| 1 | 424 | Lacour Castle Throne Room: Throne Room, other side chamber | 0 | 2 | 0 | 143 | 270 |
+| 2 | 423 | Lacour Castle Throne Room: Throne Room, side chamber | 0 | 5 | 0 | -57 | 90 |
+| 3 | 420 | Lacour Castle Registration: Registration desk | 2 | -3 | 112 | -192 | 90 |
 | 4 | 169 | Port Hilton: entrance / threshold area | 130 | -3859 | 0 | 73 | 25 |
 | 5 | 169 | Port Hilton: entrance / threshold area | 130 | -3886 | 0 | 170 | 336 |
 
-### 423 Lacour Castle Throne Room: entrance / threshold area
+### 423 Lacour Castle Throne Room: Throne Room, side chamber
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 422 | Lacour Castle Throne Room: entrance / threshold area | 0 | 51 | 0 | 195 | 270 |
-| 1 | 425 | King's Room: entrance / threshold area | 0 | 8 | 0 | 462 | 270 |
+| 0 | 422 | Lacour Castle Throne Room: Throne Room, main chamber | 0 | 51 | 0 | 195 | 270 |
+| 1 | 425 | King's Room: King's Room, main chamber | 0 | 8 | 0 | 462 | 270 |
 
-### 424 Lacour Castle Throne Room: entrance / threshold area
-
-| Index | Leads to | Name | Mode | x | y | z | dir |
-|---|---|---|---|---|---|---|---|
-| 0 | 422 | Lacour Castle Throne Room: entrance / threshold area | 0 | 51 | 0 | -195 | 90 |
-| 1 | 425 | King's Room: entrance / threshold area | 0 | 9 | 0 | -584 | 90 |
-
-### 425 King's Room: entrance / threshold area
+### 424 Lacour Castle Throne Room: Throne Room, other side chamber
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 423 | Lacour Castle Throne Room: entrance / threshold area | 0 | -93 | 180 | -81 | 90 |
-| 1 | 429 | King's Room: entrance / threshold area | 0 | 238 | 0 | -104 | 180 |
+| 0 | 422 | Lacour Castle Throne Room: Throne Room, main chamber | 0 | 51 | 0 | -195 | 90 |
+| 1 | 425 | King's Room: King's Room, main chamber | 0 | 9 | 0 | -584 | 90 |
+
+### 425 King's Room: King's Room, main chamber
+
+| Index | Leads to | Name | Mode | x | y | z | dir |
+|---|---|---|---|---|---|---|---|
+| 0 | 423 | Lacour Castle Throne Room: Throne Room, side chamber | 0 | -93 | 180 | -81 | 90 |
+| 1 | 429 | King's Room: King's Room, antechamber | 0 | 238 | 0 | -104 | 180 |
 | 2 | 430 | Rosalia's Room: Rosalia's Room | 0 | 235 | 0 | -78 | 180 |
-| 3 | 424 | Lacour Castle Throne Room: entrance / threshold area | 0 | -58 | 180 | 159 | 270 |
+| 3 | 424 | Lacour Castle Throne Room: Throne Room, other side chamber | 0 | -58 | 180 | 159 | 270 |
 
 ### 426 Port Hilton: interior room, about 1 door in from the entrance
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 427 | Port Hilton: entrance / threshold area | 0 | -6 | 0 | 464 | 270 |
+| 0 | 427 | Lacour Castle: corridor (Conference Room, Great Dining Hall, Arsenal and Main Library wing) | 0 | -6 | 0 | 464 | 270 |
 | 1 | 434 | Port Hilton: interior room, about 2 doors in from the entrance | 0 | 216 | 0 | 137 | 270 |
 
-### 427 Port Hilton: entrance / threshold area
+### 427 Lacour Castle: corridor (Conference Room, Great Dining Hall, Arsenal and Main Library wing)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
 | 0 | 426 | Port Hilton: interior room, about 1 door in from the entrance | 0 | -8 | 0 | -62 | 90 |
-| 1 | 420 | Lacour Castle Registration: entrance / threshold area | 0 | 306 | 0 | 153 | 183 |
+| 1 | 420 | Lacour Castle Registration: Registration desk | 0 | 306 | 0 | 153 | 183 |
 | 2 | 433 | Lacour Castle Arsenal: Lacour Castle Arsenal | 0 | 14 | 0 | 227 | 272 |
 | 3 | 431 | Lacour Castle Conference Room: Lacour Castle Conference Room | 0 | 319 | 0 | 6 | 180 |
 | 4 | 432 | Lacour Castle Great Dining Hall: Lacour Castle Great Dining Hall | 0 | -27 | 0 | 222 | 273 |
 | 5 | 435 | Lacour Castle Main Library: Lacour Castle Main Library | 0 | -346 | 0 | 300 | 273 |
-| 6 | 420 | Lacour Castle Registration: entrance / threshold area | 0 | -304 | 0 | 148 | 3 |
+| 6 | 420 | Lacour Castle Registration: Registration desk | 0 | -304 | 0 | 148 | 3 |
 | 7 | 428 | Laboratory: entrance / threshold area | 0 | -60 | 180 | 161 | 270 |
 
 ### 428 Laboratory: entrance / threshold area
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 427 | Port Hilton: entrance / threshold area | 0 | -4 | 0 | -584 | 90 |
+| 0 | 427 | Lacour Castle: corridor (Conference Room, Great Dining Hall, Arsenal and Main Library wing) | 0 | -4 | 0 | -584 | 90 |
 | 1 | 436 | Laboratory: interior room, about 1 door in from the entrance | 0 | 14 | 0 | -591 | 89 |
 
-### 429 King's Room: entrance / threshold area
+### 429 King's Room: King's Room, antechamber
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 425 | King's Room: entrance / threshold area | 0 | -194 | 0 | 323 | 0 |
+| 0 | 425 | King's Room: King's Room, main chamber | 0 | -194 | 0 | 323 | 0 |
 
 ### 430 Rosalia's Room: Rosalia's Room
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 425 | King's Room: entrance / threshold area | 0 | -198 | 0 | -447 | 0 |
+| 0 | 425 | King's Room: King's Room, main chamber | 0 | -198 | 0 | -447 | 0 |
 
 ### 431 Lacour Castle Conference Room: Lacour Castle Conference Room
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 427 | Port Hilton: entrance / threshold area | 0 | -199 | 0 | 321 | 0 |
+| 0 | 427 | Lacour Castle: corridor (Conference Room, Great Dining Hall, Arsenal and Main Library wing) | 0 | -199 | 0 | 321 | 0 |
 
 ### 432 Lacour Castle Great Dining Hall: Lacour Castle Great Dining Hall
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 427 | Port Hilton: entrance / threshold area | 0 | -195 | 0 | -447 | 0 |
+| 0 | 427 | Lacour Castle: corridor (Conference Room, Great Dining Hall, Arsenal and Main Library wing) | 0 | -195 | 0 | -447 | 0 |
 
 ### 433 Lacour Castle Arsenal: Lacour Castle Arsenal
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 427 | Port Hilton: entrance / threshold area | 0 | -199 | 0 | 321 | 0 |
+| 0 | 427 | Lacour Castle: corridor (Conference Room, Great Dining Hall, Arsenal and Main Library wing) | 0 | -199 | 0 | 321 | 0 |
 
 ### 434 Port Hilton: interior room, about 2 doors in from the entrance
 
@@ -983,7 +983,7 @@
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 427 | Port Hilton: entrance / threshold area | 0 | -195 | 0 | -447 | 0 |
+| 0 | 427 | Lacour Castle: corridor (Conference Room, Great Dining Hall, Arsenal and Main Library wing) | 0 | -195 | 0 | -447 | 0 |
 
 ### 436 Laboratory: interior room, about 1 door in from the entrance
 
@@ -998,88 +998,88 @@
 |---|---|---|---|---|---|---|---|
 | 0 | 436 | Laboratory: interior room, about 1 door in from the entrance | 0 | 166 | 0 | -453 | 179 |
 
-### 438 Lacour Front Line: entrance / threshold area
+### 438 Lacour Front Line: forward position
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 439 | Lacour Front Line: entrance / threshold area | 0 | -80 | 0 | 190 | 270 |
+| 0 | 439 | Lacour Front Line: camp (hub) | 0 | -80 | 0 | 190 | 270 |
 
-### 439 Lacour Front Line: entrance / threshold area
+### 439 Lacour Front Line: camp (hub)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 438 | Lacour Front Line: entrance / threshold area | 0 | -14444 | 0 | -2444 | 10 |
+| 0 | 438 | Lacour Front Line: forward position | 0 | -14444 | 0 | -2444 | 10 |
 | 1 | 446 | Lacour Front Line: Lacour front line Arsenal | 0 | -45 | 0 | 469 | 270 |
 | 2 | 445 | Lacour Front Line: General Store Lacour Store | 0 | 209 | 0 | -344 | 90 |
-| 3 | 11 | Lacour Front Line: entrance / threshold area | 2 | 660 | 0 | 512 | 0 |
+| 3 | 11 | Lacour Front Line: world-map entrance | 2 | 660 | 0 | 512 | 0 |
 
-### 440 Lacour Front Line: entrance / threshold area
+### 440 Lacour Front Line: path to the command tents
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
 | 0 | 445 | Lacour Front Line: General Store Lacour Store | 0 | -283 | 0 | 612 | 0 |
-| 1 | 444 | Meeting Room: entrance / threshold area | 0 | -41 | 0 | 1557 | 180 |
+| 1 | 444 | Meeting Room: Meeting Room, second tent | 0 | -41 | 0 | 1557 | 180 |
 
-### 441 Meeting Room: entrance / threshold area
+### 441 Meeting Room: Meeting Room (Lacour Front Line command tent)
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 444 | Meeting Room: entrance / threshold area | 0 | -258 | 0 | 2531 | 180 |
+| 0 | 444 | Meeting Room: Meeting Room, second tent | 0 | -258 | 0 | 2531 | 180 |
 
 ### 442 Lacour Front Line Field Hospital: Lacour Front Line Field Hospital
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 444 | Meeting Room: entrance / threshold area | 0 | -865 | 0 | 1031 | 0 |
+| 0 | 444 | Meeting Room: Meeting Room, second tent | 0 | -865 | 0 | 1031 | 0 |
 
 ### 443 Commander's Office: Commander's Office
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 444 | Meeting Room: entrance / threshold area | 0 | -520 | 0 | -406 | 90 |
+| 0 | 444 | Meeting Room: Meeting Room, second tent | 0 | -520 | 0 | -406 | 90 |
 
-### 444 Meeting Room: entrance / threshold area
+### 444 Meeting Room: Meeting Room, second tent
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 441 | Meeting Room: entrance / threshold area | 0 | 1156 | 0 | -745 | 93 |
+| 0 | 441 | Meeting Room: Meeting Room (Lacour Front Line command tent) | 0 | 1156 | 0 | -745 | 93 |
 | 1 | 442 | Lacour Front Line Field Hospital: Lacour Front Line Field Hospital | 0 | 218 | 0 | -118 | 180 |
-| 2 | 440 | Lacour Front Line: entrance / threshold area | 0 | -2021 | 750 | 5 | 0 |
-| 3 | 447 | Meeting Room: entrance / threshold area | 0 | -108 | 0 | 1 | 222 |
+| 2 | 440 | Lacour Front Line: path to the command tents | 0 | -2021 | 750 | 5 | 0 |
+| 3 | 447 | Meeting Room: Meeting Room, third tent | 0 | -108 | 0 | 1 | 222 |
 | 4 | 443 | Commander's Office: Commander's Office | 0 | -296 | 0 | 623 | 0 |
 | 5 | 448 | Meeting Room: interior room, about 1 door in from the entrance | 0 | -108 | 0 | 1 | 222 |
-| 6 | 440 | Lacour Front Line: entrance / threshold area | 2 | -2021 | 750 | 5 | 0 |
-| 7 | 422 | Lacour Castle Throne Room: entrance / threshold area | 130 | -215 | 0 | 0 | 180 |
+| 6 | 440 | Lacour Front Line: path to the command tents | 2 | -2021 | 750 | 5 | 0 |
+| 7 | 422 | Lacour Castle Throne Room: Throne Room, main chamber | 130 | -215 | 0 | 0 | 180 |
 
 ### 445 Lacour Front Line: General Store Lacour Store
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 440 | Lacour Front Line: entrance / threshold area | 0 | -210 | 0 | 5 | 180 |
-| 1 | 439 | Lacour Front Line: entrance / threshold area | 0 | -297 | 0 | 113 | 359 |
+| 0 | 440 | Lacour Front Line: path to the command tents | 0 | -210 | 0 | 5 | 180 |
+| 1 | 439 | Lacour Front Line: camp (hub) | 0 | -297 | 0 | 113 | 359 |
 
 ### 446 Lacour Front Line: Lacour front line Arsenal
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 439 | Lacour Front Line: entrance / threshold area | 0 | 178 | 0 | 177 | 179 |
+| 0 | 439 | Lacour Front Line: camp (hub) | 0 | 178 | 0 | 177 | 179 |
 
-### 447 Meeting Room: entrance / threshold area
+### 447 Meeting Room: Meeting Room, third tent
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 444 | Meeting Room: entrance / threshold area | 0 | -1244 | 0 | -60 | 0 |
-| 1 | 439 | Lacour Front Line: entrance / threshold area | 130 | -151 | 0 | 61 | 269 |
-| 2 | 11 | Lacour Front Line: entrance / threshold area | 2 | 660 | 0 | 512 | 0 |
-| 3 | 11 | Lacour Front Line: entrance / threshold area | 2 | 660 | 0 | 512 | 0 |
-| 4 | 439 | Lacour Front Line: entrance / threshold area | 130 | -151 | 0 | 61 | 269 |
-| 5 | 439 | Lacour Front Line: entrance / threshold area | 130 | -151 | 0 | 61 | 269 |
+| 0 | 444 | Meeting Room: Meeting Room, second tent | 0 | -1244 | 0 | -60 | 0 |
+| 1 | 439 | Lacour Front Line: camp (hub) | 130 | -151 | 0 | 61 | 269 |
+| 2 | 11 | Lacour Front Line: world-map entrance | 2 | 660 | 0 | 512 | 0 |
+| 3 | 11 | Lacour Front Line: world-map entrance | 2 | 660 | 0 | 512 | 0 |
+| 4 | 439 | Lacour Front Line: camp (hub) | 130 | -151 | 0 | 61 | 269 |
+| 5 | 439 | Lacour Front Line: camp (hub) | 130 | -151 | 0 | 61 | 269 |
 
 ### 448 Meeting Room: interior room, about 1 door in from the entrance
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 444 | Meeting Room: entrance / threshold area | 0 | -1244 | 0 | -60 | 0 |
+| 0 | 444 | Meeting Room: Meeting Room, second tent | 0 | -1244 | 0 | -60 | 0 |
 
 ### 449 Mihne Cavern: entrance / threshold area
 

@@ -8,9 +8,9 @@ Doors: what `so2_mod.py door` can change ([doors](Reference-Doors)); chests: [ch
 
 | Page | Maps | Areas |
 |---|---|---|
-| [Disc 1 (Expel)](Reference-Maps-Disc-1) | 633 | 57 |
+| [Disc 1 (Expel)](Reference-Maps-Disc-1) | 633 | 58 |
 | [Disc 2 (Energy Nede)](Reference-Maps-Disc-2) | 322 | 27 |
-| [World script and unplaced maps](Reference-Maps-Other) | 9 | 3 |
+| [World script and unplaced maps](Reference-Maps-Other) | 9 | 4 |
 
 ---
 

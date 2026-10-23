@@ -54,11 +54,11 @@
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 625 | (unidentified) | 0 | -1761 | 10 | 16 | 0 |
+| 0 | 625 | disc-swap trigger | 0 | -1761 | 10 | 16 | 0 |
 | 1 | 620 | Field of Power: interior room, about 1 door in from the entrance | 0 | 40 | 0 | 107 | 90 |
 | 2 | 621 | Field of Power: interior room, about 1 door in from the entrance | 0 | 35 | 0 | 1879 | 270 |
 | 3 | 604 | Field of Power: interior room, about 1 door in from the entrance | 2 | -1986 | 0 | -7570 | 205 |
-| 4 | 625 | (unidentified) | 2 | -2046 | 10 | 16 | 0 |
+| 4 | 625 | disc-swap trigger | 2 | -2046 | 10 | 16 | 0 |
 
 ### 623 Field of Power: entrance / threshold area
 
@@ -73,7 +73,7 @@
 |---|---|---|---|---|---|---|---|
 | 0 | 621 | Field of Power: interior room, about 1 door in from the entrance | 0 | -1529 | 0 | 457 | 0 |
 
-### 625 (unidentified)
+### 625 disc-swap trigger
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
@@ -236,7 +236,7 @@
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 625 | (unidentified) | 2 | -1500 | 0 | 2000 | 0 |
+| 0 | 625 | disc-swap trigger | 2 | -1500 | 0 | 2000 | 0 |
 | 1 | 641 | Field of Courage: interior room, about 1 door in from the entrance | 0 | 49 | 0 | 10981 | 91 |
 
 ### 644 Arlia Village: interior room, about 1 door in from the entrance
@@ -385,9 +385,9 @@
 
 | Index | Leads to | Name | Mode | x | y | z | dir |
 |---|---|---|---|---|---|---|---|
-| 0 | 625 | (unidentified) | 2 | 0 | 0 | 0 | 0 |
-| 1 | 625 | (unidentified) | 2 | 0 | 0 | 0 | 0 |
-| 2 | 625 | (unidentified) | 2 | 0 | 0 | 0 | 0 |
+| 0 | 625 | disc-swap trigger | 2 | 0 | 0 | 0 | 0 |
+| 1 | 625 | disc-swap trigger | 2 | 0 | 0 | 0 | 0 |
+| 2 | 625 | disc-swap trigger | 2 | 0 | 0 | 0 | 0 |
 | 3 | 687 | (unidentified) | 0 | -3919 | 0 | 74 | 0 |
 | 4 | 655 | Fienal: interior room, about 1 door in from the entrance | 0 | 622 | 0 | 51 | 180 |
 
