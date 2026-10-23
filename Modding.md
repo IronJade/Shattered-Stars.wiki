@@ -37,6 +37,22 @@ well as the new value. The change is made only if the original value is still th
 written for different data is skipped (and noted in the game's log) instead of corrupting
 anything.
 
+## Mods and the releases
+
+A mod applies to every supported release: North American, European, French and German. Its
+lines name places in the map scripts as they are on the North American disc, and the game
+translates them for the disc you play, so one mod file serves every release. The guard does
+the rest: a line applies only where that release holds the expected value.
+
+- Items, shops, enemy stats and chests hold the same values in all four releases, so those
+  lines apply everywhere.
+- Doors mostly match too. The French and German map scripts differ in more places than the
+  European one (their text windows are sized for the translation), so a line that changes
+  other script words is more often skipped there. The game's log says which lines it skipped.
+
+`so2_mod.py` reads the disc of any supported release and always writes North American word
+numbers. Both sample mods pass the maintainer's verification on the European disc.
+
 ## Packages
 
 A mod package is a folder, or a `.zip` of one, holding:
@@ -94,7 +110,8 @@ The technical reference for the format is
 
 ### The tools
 
-All in the repository's `tools` folder; Python 3.10 or newer. Details in
+All in the repository's `tools` folder; Python 3.10 or newer. `DISC.cue` is your Disc 1 (or
+Disc 2) of any supported release. Details in
 [Making a Mod](Making-a-Mod) and [Submitting a Mod](Submitting-a-Mod).
 
 ```sh

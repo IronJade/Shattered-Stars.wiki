@@ -35,8 +35,12 @@ A few limits come from how the game stores things:
 
 ## What you need
 
-- **Your own disc images** of *Star Ocean: The Second Story*, North American release. The
-  examples here use Disc 1's `.cue` file.
+- **Your own disc images** of *Star Ocean: The Second Story*: the North American, European,
+  French or German release. The examples here use Disc 1's `.cue` file. `so2_mod.py` writes
+  the same North American word numbers from any of them, and the game translates them for the
+  release being played ([Modding](Modding#mods-and-the-releases)). For a mod you'll submit to
+  the curated list, use the North American discs: its automatic check compares every line
+  with them ([Submitting a Mod](Submitting-a-Mod#the-rules)).
 - **Shattered Stars**, to try your mod (see [Installing and Setup](Installing-and-Setup)).
 - **Python 3.10 or newer.** The tools are Python scripts and need nothing else installed.
 - **A copy of the Shattered Stars source repository.** The tools live in its `tools` folder
@@ -324,7 +328,8 @@ stored as negative numbers, which is why `200 Fol` looks like `0xffffff38`.)
 there. If it finds something else, it leaves the value alone and writes a note in its log
 saying the line was skipped. That can happen when:
 
-- the line was written for different data (another release of the game, for example);
+- the line was written for different data (a value that differs in the release being played,
+  for example);
 - another mod earlier in the load order already changed the same value;
 - an Archipelago seed changes the same place (a seed always wins).
 

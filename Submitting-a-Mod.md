@@ -53,7 +53,10 @@ mod's files makes it unverified** until it is verified again.
   only the small expected and new values of the format, which `so2_mod.py` reads from your own
   disc. Don't copy anything else from the discs into your package or its README.
 - **Written against the North American discs.** Every line's EXPECTED must be what that
-  release holds; `so2_mod.py` fills it in from your disc.
+  release holds; `so2_mod.py` fills it in from your disc. The automatic check compares each
+  line with the North American disc's tables. Once on the list, a mod applies on the European,
+  French and German discs too, wherever they hold the same values
+  ([Modding](Modding#mods-and-the-releases)).
 - **Named after its id.** The folder is `mods/<id>/`, and the id is unique on the list.
 - **Within the limits:** 32 patch files of up to 256 KiB, `README.md` up to 64 KiB, `mod.json`
   up to 16 KiB, 1 MiB in all; UTF-8 text.

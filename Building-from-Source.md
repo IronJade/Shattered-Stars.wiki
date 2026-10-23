@@ -65,7 +65,7 @@ engine/build/shattered-stars --disc1 ".../Star Ocean - The Second Story (Disc 1)
                              --disc2 ".../Star Ocean - The Second Story (Disc 2).cue"
 ```
 
-The project version (0.01.00 today) is set once, in `engine/CMakeLists.txt`'s `project(...)`
+The project version (0.02.00 today) is set once, in `engine/CMakeLists.txt`'s `project(...)`
 line. The programs print it with `--version`.
 
 ## Tests

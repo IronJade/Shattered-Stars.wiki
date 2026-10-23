@@ -66,6 +66,15 @@ Shattered Stars with the same state. That means you can:
   into a card;
 - take a Shattered Stars card back to an emulator.
 
+**Each release keeps its own saves.** A save is written in the format of the release you play,
+with that release's product code (`BASCUS-94421` North American, `BASCES-02159` European,
+`BESCES-02160` French, `BESCES-02161` German), save signature and icon setting, so the card
+works with that release's console and emulators. Checked in PCSX-Redux: the North American,
+European, French and German originals each list and load a save Shattered Stars wrote, and
+Shattered Stars loads a save the French original wrote. The game uses the saves of the release
+you play; importing a save from another release isn't offered yet. The setup program's
+**Memory cards** page counts the saves of every release.
+
 The game writes to the card it uses, so work on a copy when you try an old card for the first
 time. To back up your saves, copy the card file.
 
@@ -84,6 +93,9 @@ The story moves from Disc 1 to Disc 2 partway through, as on the console.
 - If not, the game shows the original's "insert disc" screen. Choose Disc 2 in the setup
   program, then press the action button (it stands in for closing the disc lid). The game
   checks the images again and says "Wrong Disc" if it still can't find Disc 2.
+
+Disc 2 must come from the same release as Disc 1. The game looks only for that release's
+Disc 2, and leaves out a Disc 2 of another release.
 
 ## Settings
 
@@ -124,6 +136,27 @@ disc. Nothing else about the battle changes.
 
 The original showed a notice when the disc lid was open or a read failed. Disc images never do
 either, so those notices don't appear.
+
+## European, French and German discs
+
+These releases play with their own text and data: the translation and its fonts, the French
+and German name-entry keyboards and menus, the staff in the credits, and the rumble lengths of
+their scenes. Underneath, the game logic is the North American one, running at 60 Hz, so they
+play the same verified game at the full frame rate.
+
+The PAL originals ran at 50 frames a second and changed a few things for it. Shattered Stars
+documents those changes but doesn't reproduce them:
+
+| | On a PAL console | In Shattered Stars |
+|---|---|---|
+| Frame rate | 50 frames a second | 60, as in the North American release |
+| Movement and camera | Each frame's step scaled by 6/5, to make up for the slower frame rate | The North American steps |
+| Anything counted in frames (waits, battle timers, animations) | Runs 5/6 as fast in real time | The North American pace |
+| Projectile clash | Removed | On, as in the North American release: opposing elemental projectiles whose hit boxes overlap cancel or overpower each other |
+| The credits | Timed in 50 Hz frames | The same timing, converted to 60 Hz |
+
+An [Archipelago](Archipelago) seed works with any of the four releases, and
+[mods](Modding#mods-and-the-releases) apply to every release.
 
 ## Command-line options
 

@@ -167,6 +167,46 @@ automated references passed; the rest were open leads under investigation. How e
 is judged, and the gaps still to close, are in
 [tools/refs/README.md](https://github.com/IronJade/Shattered-Stars/blob/main/tools/refs/README.md).
 
+## Other releases: region profiles
+
+The port was written against the North American release. The European (English), French and
+German releases play on the same build: the game recognises a disc by its serial and picks
+that release's **profile**, which holds its address maps, how its code modules are found, its
+text system and its save product code. The code is in `engine/src/runtime/region.cpp`; the
+design is in
+[docs/notes/regions.md](https://github.com/IronJade/Shattered-Stars/blob/main/docs/notes/regions.md).
+
+- **Address maps.** The ported code reads the original's tables from the program images at
+  their North American addresses. The other releases load their programs elsewhere and moved
+  many tables, so `tools/region_map.py` aligns each of the 149 images the port reads with the
+  North American one and writes only pairs of offsets (no game data) to
+  `engine/data/regions/`. Every read goes through one translating function, and each image is
+  checked against the one its map was made from. Enemy and spell modules are found by a hash
+  of their normalised instructions, since the same code relinked elsewhere hashes alike. A
+  coverage check confirms that every address the port reads in the suites and sweeps (6,690 of
+  them) has a counterpart in each release.
+- **Map scripts.** Where a release lays out a map's script differently (7 maps in Europe, 24 in
+  France, 32 in Germany), a script map translates the North American offsets that Archipelago
+  seeds and mods use, so one seed and one mod file serve every release.
+- **Text.** Europe uses the North American text system. France and Germany have their own: a
+  132-glyph Latin font, other glyph numbers, word-wrap rules, name-entry keyboards and moved
+  layouts, read from their programs and ported as a module of its own. Its North American rules
+  give the same result as the ported field code for 3,302,816 layouts, and the lines of the
+  opening match the French and German originals running in PCSX-Redux.
+- **Timing.** Every release runs the North American game logic at 60 Hz, by decision: the PAL
+  versions' 6/5 movement scaling and their removal of the projectile clash are documented, not
+  ported. Data the PAL versions count in 50 Hz frames, such as the credits' cues, is converted
+  to 60 Hz.
+- **Saves.** Each release writes its own product code, save signature and icon flag, taken from
+  the running program, and the originals load the port's saves in PCSX-Redux.
+
+The same checks as for North America then run on the other discs: on Disc 1, the European
+event sweep gives the same result as North America's for all 5,326 entries.
+
+The Japanese release is a different matter: it is the version North America was translated
+from, with about 510 functions changed, gameplay code among them. It is recognised, but not
+supported yet.
+
 ## Enhance, don't degrade
 
 The port aims to play **better** than the original without changing **how** it plays:
@@ -196,6 +236,8 @@ The game is finishable from start to end, but work continues:
 - **Mods:** a full mod manager is being built ([Modding](Modding)).
 - **The reference suite:** 116 references have no automated recipe yet (mostly menu, world-map
   and early field-effect recordings).
+- **The Japanese release:** recognised but not supported yet (see
+  [Other releases](#other-releases-region-profiles)).
 - **Known small differences:** a battle voice line's talking pose is a few frames shorter,
   because the port loads instantly where the console waited for the disc. The timing of the
   battle AI's first random draw in one late-game reference is still being investigated. A few

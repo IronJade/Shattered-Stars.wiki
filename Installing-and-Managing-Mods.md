@@ -174,7 +174,7 @@ long as they don't touch the places the seed changes.
 
 A mod marked with a red **x** is never loaded, even if it is ticked. Click it to read the
 reason in its info panel, for example "It can't be loaded: needs port version 9.0 or newer
-(this is 0.01.00)." The reasons are:
+(this is 0.02.00)." The reasons are:
 
 - its `mod.json` is missing, isn't valid, or lacks a required field;
 - a patch file its `mod.json` lists is missing from its folder;
@@ -224,8 +224,11 @@ This means one of the following:
 - **Another mod changed it first.** The log names that mod's line ("set by ... earlier in the
   load order"). Reorder the two mods, or disable one.
 - **The Archipelago seed changes it.** The seed always wins.
-- **The mod was written for different data**, such as another release of the game. Only the
-  North American release is supported; ask the mod's author.
+- **The mod was written for different data**, such as a value that differs in the release you
+  play. Items, shops, enemy stats and chests are the same in every supported release, but some
+  door and other script words differ, mostly on the French and German discs
+  ([Modding](Modding#mods-and-the-releases)). The mod's other lines still apply; ask the mod's
+  author if a skipped one matters.
 
 A skipped line never damages anything: the value stays as it was.
 

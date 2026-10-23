@@ -10,22 +10,32 @@ your disc images, and the setup program's pages.
 | System | 64-bit Windows | 64-bit (x86-64) Linux with glibc 2.36 or newer (the release is built on Debian 12) |
 | Graphics | OpenGL 3.3 | OpenGL 3.3 |
 | Controls | Keyboard, or any gamepad SDL recognises | The same |
-| The game | Images of your own *Star Ocean: The Second Story* discs, North American release | The same |
+| The game | Images of your own *Star Ocean: The Second Story* discs, North American, European, French or German release | The same |
 
 There is no macOS build today.
 
 ### Your disc images
 
-Shattered Stars needs the **North American** discs. The setup program checks each image and
-tells you if it is the right one:
+Shattered Stars plays four releases of the game. The setup program checks each image and
+tells you which disc and release it is:
 
-| Disc | Product code |
-|---|---|
-| Disc 1 | SCUS-94421 |
-| Disc 2 | SCUS-94422 |
+| Release | Disc 1 | Disc 2 | Text |
+|---|---|---|---|
+| North American | SCUS-94421 | SCUS-94422 | English |
+| European | SCES-02159 | SCES-12159 | English |
+| French | SCES-02160 | SCES-12160 | French |
+| German | SCES-02161 | SCES-12161 | German |
 
-Images from the European (PAL) or Japanese releases are recognised as "another release" and
-are not accepted yet.
+The European, French and German releases are supported from version 0.02.00. They play with
+their own text and data on the North American game logic, at 60 Hz;
+[Playing](Playing#european-french-and-german-discs) has what that means.
+
+**Both discs must come from the same release.** Setup refuses a pair from two releases, and
+says which is which. Each release keeps its own saves (see
+[Playing](Playing#saves-and-memory-cards)).
+
+Images of the Japanese release (SLPM-86105 / SLPM-86106) are recognised, but not supported
+yet: setup says so and lists the releases it plays.
 
 These image formats work:
 
@@ -42,27 +52,27 @@ asks for it then, as the console did.
 ## Downloads
 
 Each release has two packages, one per system, on the
-[Releases page](https://github.com/IronJade/Shattered-Stars/releases/latest). The 0.01.00
+[Releases page](https://github.com/IronJade/Shattered-Stars/releases/latest). The 0.02.00
 files are:
 
 | Package | Contents |
 |---|---|
-| `ShatteredStars-0.01.00-win64.zip` | `shattered-stars.exe` (the game), `setup.exe` (the setup program), `SDL3.dll`, the README, `LICENSE`, the third-party licences and an empty `discs` folder |
-| `ShatteredStars-0.01.00-linux-x86_64.tar.gz` | `shattered-stars` (the game), `shattered-stars-setup` (the setup program), the README, `LICENSE`, the third-party licences and an empty `discs` folder |
+| `ShatteredStars-0.02.00-win64.zip` | `shattered-stars.exe` (the game), `setup.exe` (the setup program), `SDL3.dll`, the README, `LICENSE`, the third-party licences and an empty `discs` folder |
+| `ShatteredStars-0.02.00-linux-x86_64.tar.gz` | `shattered-stars` (the game), `shattered-stars-setup` (the setup program), the README, `LICENSE`, the third-party licences and an empty `discs` folder |
 
 The packages are self-contained: there is no installer, and nothing else to install. If no
 release is published yet, see [Building from Source](Building-from-Source).
 
 ## Installing
 
-**Windows:** unzip `ShatteredStars-0.01.00-win64.zip` anywhere you like, for example in your
+**Windows:** unzip `ShatteredStars-0.02.00-win64.zip` anywhere you like, for example in your
 Documents folder, and run **`setup.exe`**.
 
 **Linux:** unpack the archive and run the setup program:
 
 ```sh
-tar xzf ShatteredStars-0.01.00-linux-x86_64.tar.gz
-cd ShatteredStars-0.01.00-linux-x86_64
+tar xzf ShatteredStars-0.02.00-linux-x86_64.tar.gz
+cd ShatteredStars-0.02.00-linux-x86_64
 ./shattered-stars-setup
 ```
 
@@ -86,10 +96,15 @@ The setup program has seven pages, listed down the side. The buttons at the bott
 </p>
 
 Choose **Disc 1** and **Disc 2** with **Browse...**, or press **Auto-detect**. Next to each
-disc, a line tells you what the program found, for example "Disc 1, North American release:
-OK", or what is wrong ("That is Disc 2. Please choose Disc 1 here.", "File not found. Was it
-moved or renamed?"). **Open discs folder** opens the folder the game searches; hold the mouse
-over the button to see every folder it looks in.
+disc, a line tells you what the program found, for example "Disc 1, French release: OK", or
+what is wrong ("That is Disc 2. Please choose Disc 1 here.", "File not found. Was it moved or
+renamed?"). **Open discs folder** opens the folder the game searches; hold the mouse over the
+button to see every folder it looks in.
+
+If the two discs come from different releases, Disc 2 is marked as an error, **Save** and
+**Save & Play** are disabled, and the bottom bar says which release each one is, for example
+"Disc 2 is the European release and Disc 1 the French one. Both discs must be the same
+release." Choose a matching Disc 2 (or none for now) to go on.
 
 ### Display
 
@@ -130,8 +145,8 @@ card's 15 blocks. For each of the two slots you can:
 
 - tick or untick **Card inserted**;
 - choose a card file with **Browse...**, or go back to the default card;
-- see what is on it: how many Star Ocean saves it holds, or a warning if it is unformatted or
-  not a card image at all.
+- see what is on it: how many Star Ocean saves it holds (of every release), or a warning if it
+  is unformatted or not a card image at all.
 
 Card 1 is `memcard1.mcd` in the settings folder (see below). If the file doesn't exist yet,
 the game creates a new, formatted card when it starts. Slot 2 is empty until you insert a card
@@ -213,7 +228,9 @@ settings folder listed above, after backing up any memory cards you want to keep
 | Problem | What to do |
 |---|---|
 | "Not a Star Ocean: The Second Story disc image" | The file is a CD image, but of something else. Check you chose the right file |
-| "Star Ocean: The Second Story, but another release" | Only the North American discs (SCUS-94421 / SCUS-94422) work today |
+| "Star Ocean: The Second Story, Japanese release ...: not supported yet" | The Japanese discs aren't supported yet. Use the North American, European, French or German discs ([the table above](#your-disc-images)) |
+| "Star Ocean: The Second Story, but a release Shattered Stars doesn't know" | A release that isn't in [the table above](#your-disc-images). The message lists the releases that work |
+| "Both discs must be the same release." | Disc 1 and Disc 2 come from different releases. Choose the Disc 2 of Disc 1's release |
 | "The .cue file needs ... in the same folder" | The `.cue` names a `.bin` file that isn't beside it. Keep both files in one folder with their original names |
 | "This is a compressed archive" | Extract it first, then choose the `.cue` inside |
 | The game asks for Disc 2 | Choose Disc 2 in setup. See [Playing](Playing#changing-discs) |

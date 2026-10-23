@@ -5,15 +5,15 @@
 </p>
 
 **Shattered Stars** is a native PC port of *Star Ocean: The Second Story*, the PlayStation
-role-playing game, in its North American release. The game's code has been rewritten by hand
-in modern C++ (C++20), with SDL3 and OpenGL underneath. It runs on Windows and Linux as an
+role-playing game, in its North American, European (English), French and German releases. The
+game's code has been rewritten by hand in modern C++ (C++20), with SDL3 and OpenGL underneath. It runs on Windows and Linux as an
 ordinary program and plays from images of your own game discs.
 
 It is **not an emulator**, and it contains **no game code or data**. Everything the game
 needs (maps, models, music, text, movies) is read from your disc images while you play.
 
 - Source code: [github.com/IronJade/Shattered-Stars](https://github.com/IronJade/Shattered-Stars)
-- Version: 0.01.00 (the first release)
+- Version: 0.02.00
 - Licence: MIT
 - Maintainer: IronJade
 
@@ -35,6 +35,8 @@ needs (maps, models, music, text, movies) is read from your disc images while yo
   optional PlayStation-style colour dithering.
 - **Archipelago built in.** Play in an [Archipelago](Archipelago) multiworld randomizer, with
   the network client built into the game.
+- **Four releases.** The North American, European, French and German discs all play, each
+  with its own text, on the same verified game logic ([Installing and Setup](Installing-and-Setup#your-disc-images)).
 - **Mods without touching your discs.** Small patch files can change chests, doors, items,
   shops and enemy stats as the game loads ([Modding](Modding)).
 
@@ -50,17 +52,18 @@ The port is complete enough to play the whole game:
 | Battles: every enemy, character, spell and item | Done; all 564 encounters run without crashing |
 | Disc change | Done; the game moves to Disc 2 where the original asks for it |
 | Endings | All 85 private endings play |
-| Saves | Byte-compatible with real memory cards |
+| Saves | Byte-compatible with real memory cards, in each release's own format |
+| Releases | North American, European (English), French and German; Japanese later |
 | Archipelago | Playable; more options are planned |
 | Mod manager | Done: packages, load order, conflict warnings and a verified list ([Modding](Modding)) |
 
-Download the [latest release](https://github.com/IronJade/Shattered-Stars/releases/latest) (0.01.00), or [build it from source](Building-from-Source).
+Download the [latest release](https://github.com/IronJade/Shattered-Stars/releases/latest) (0.02.00), or [build it from source](Building-from-Source).
 
 ## Pages
 
 **Playing**
-- [Installing and Setup](Installing-and-Setup): downloads, requirements, choosing your disc
-  images, and the first launch
+- [Installing and Setup](Installing-and-Setup): downloads, requirements, the supported discs,
+  choosing your disc images, and the first launch
 - [Playing](Playing): controls, saves, the disc change, settings, and what's different from
   the console
 - [Bugs Fixed and Quirks Kept](Bugs-Fixed-and-Quirks-Kept): every bug in the original game and

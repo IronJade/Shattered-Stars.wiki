@@ -4,12 +4,14 @@ Shattered Stars can play *Star Ocean: The Second Story* as part of an
 [Archipelago](https://archipelago.gg) multiworld. The network client is built into the game,
 so there is no separate client program to run.
 
-> [!WARNING]
-> **Don't use `world_mode: open_world` with `so2.apworld` 0.1.0** (the 0.01.00 release). Some
-> open-world seeds can't be finished: a ship pass can end up behind its own landing, and a key
-> needed later can be placed on Hoffmann Ruins or El, which only the story's ships reach. The
-> default story mode is not affected. A fixed world (0.1.1) is being tested; until it is
-> published, play story mode.
+> [!IMPORTANT]
+> **Open world needs `so2.apworld` 0.1.1** (released with Shattered Stars 0.02.00). With 0.1.0
+> (the 0.01.00 release), about 4 in 10 seeds with `world_mode: open_world` can't be finished: a
+> ship's landing pass could be placed where only that ship reaches, and a key the story needs
+> later could be placed on Hoffmann Ruins or Eluria Colony, which only the story's ships reach.
+> If your multiworld has an open-world Star Ocean slot generated with 0.1.0, **generate it
+> again with 0.1.1**. The default story mode was never affected: 0.1.1 makes story-mode seeds
+> exactly as 0.1.0 did. See [What changed in 0.1.1](#what-changed-in-011).
 
 ## What is Archipelago?
 
@@ -35,8 +37,9 @@ Some terms used below:
 
 ## What you need
 
-- **Shattered Stars**, set up with your own North American disc images (see
-  [Installing and Setup](Installing-and-Setup)).
+- **Shattered Stars**, set up with your own disc images of the North American, European, French
+  or German release (see [Installing and Setup](Installing-and-Setup)). One seed works with any
+  of them, so the players of a multiworld can each use their own release.
 - **Archipelago 0.6.8 or newer**, from [archipelago.gg](https://archipelago.gg).
 - **This world's `.apworld` file** (`so2.apworld`) and its options template
   (downloaded as `Star.Ocean.The.Second.Story.yaml`), attached to each
@@ -197,9 +200,32 @@ Indalecio.
 
 1. Download `so2.apworld` and `Star.Ocean.The.Second.Story.yaml` from the
    [latest release](https://github.com/IronJade/Shattered-Stars/releases/latest).
-2. Copy `so2.apworld` into the **`custom_worlds`** folder of your Archipelago installation.
+2. Copy `so2.apworld` into the **`custom_worlds`** folder of your Archipelago installation. If
+   an older `so2.apworld` is there, replace it.
 3. Make sure there is only one copy of the world: not one in `custom_worlds` and another
    (or an unpacked `so2` folder) in `worlds`. Archipelago refuses to load the same game twice.
+
+### What changed in 0.1.1
+
+Version 0.1.1 of the world (with Shattered Stars 0.02.00) changes open world only. Story mode,
+the item pool, and the location names and ids are the same as in 0.1.0.
+
+- **Two ship landings were missing from the logic.** The Lacour continent is reached only by
+  the Herlie ship, which lands at Port Hilton (the Hilton Pass opens it), and Hoffmann Ruins
+  only by the Hilton ship, which lands on its beach (the Map 231 Pass). 0.1.0 could put the
+  Hilton Pass in Lacour Castle, or the Map 231 Pass in Hoffmann Ruins: places you can't reach
+  without those very keys. 0.1.1 asks for the landing's key in every area reached by ship.
+- **The teleporter doesn't reach Expel's islands.** Fun City's old man takes you back to
+  Expel, where you can walk the Cross continent and take the Herlie ferry to the Lacour
+  continent, but not reach Hoffmann Ruins or the El continent, which only the story's ships
+  reach. 0.1.0 counted Hoffmann Ruins' 26 chests and Eluria Colony's 2 gifts as reachable again,
+  so they could hold another player's progression, or a key needed after the disc change that
+  was lost for good if you hadn't picked it up. In 0.1.1 they hold only the Expel story's own
+  keys, which you collect before Expel closes.
+
+The fix was proven with the world's tests, Archipelago's general tests, a 96-seed batch with
+no error (with 0.1.0, 44 of its 114 open-world slots had an unreachable key), the late-game and
+teleporter proofs, and end-to-end games in Shattered Stars against a local server.
 
 ## Making your YAML
 
@@ -287,13 +313,16 @@ For a one-off run without changing your settings, start the game with
 
 - Each save's Archipelago progress is kept in a small file beside the memory card (for example
   `memcard1.slot03.ap.json`), so the card itself stays compatible with the console.
+- On the French and German discs, these messages use the game's own font. A symbol it doesn't
+  have, in a player's or an item's name, shows as a similar character or a space.
 
 ## Troubleshooting
 
 | Problem | What to do |
 |---|---|
 | "Did not load ... as its game ... is already loaded." | The world is installed twice. Keep one copy only, in `custom_worlds` |
-| Setup won't accept your disc image | Only the North American discs work. See [Installing and Setup](Installing-and-Setup#your-disc-images) |
+| Setup won't accept your disc image | The North American, European, French and German discs work, both from the same release; Japanese discs don't yet. See [Installing and Setup](Installing-and-Setup#your-disc-images) |
+| An open-world seed can't be finished | It was probably generated with `so2.apworld` 0.1.0. Install 0.1.1 and generate again (see [What changed in 0.1.1](#what-changed-in-011)) |
 | The connection is refused | Check the slot name and password against what the host gave you. The game reports the server's refusal rather than failing silently |
 | Setup says the seed file isn't valid | It isn't an `.apso2` seed, or it is damaged. Get a fresh copy from the generated zip |
 | You don't receive items | Items arrive in free play, not during scenes, menus or battles |
