@@ -9,6 +9,8 @@ so there is no separate client program to run.
 > (the 0.01.00 release), about 4 in 10 seeds with `world_mode: open_world` can't be finished: a
 > ship's landing pass could be placed where only that ship reaches, and a key the story needs
 > later could be placed on Hoffmann Ruins or Eluria Colony, which only the story's ships reach.
+> In almost every open-world seed, a key could also be left behind for good when the ship sails
+> to El.
 > If your multiworld has an open-world Star Ocean slot generated with 0.1.0, **generate it
 > again with 0.1.1**. The default story mode was never affected: 0.1.1 makes story-mode seeds
 > exactly as 0.1.0 did. See [What changed in 0.1.1](#what-changed-in-011).
@@ -135,8 +137,9 @@ and there is room in the party.
 
 Expel is never permanently lost:
 
-- In `open_world`, the old man in Fun City's arena (once you reach that point in the story) can
-  take you back to Expel at any time (`expel_teleporter`, on by default).
+- In `open_world`, the old man in Fun City's arena can take you back to Expel at any time
+  (`expel_teleporter`, on by default). Fun City lies on a different island of Energy Nede from
+  Central City, so you reach him once the Synard flies.
 - In story mode, the same character reopens it, as Virtual Expel, once you have saved at the
   game's last save point.
 
@@ -150,7 +153,7 @@ them before Expel closes behind you.
 |---|---|---|
 | `goal` | `final_boss` | Defeat Indalecio (the only choice today) |
 | `world_mode` | `story` (default), `open_world` | `open_world`: the 35 area keys lock the world map's entrances until you find them |
-| `expel_teleporter` | on (default), off | Open world only: from partway through the story, Fun City's arena takes you back to Expel. Off: Expel reopens only at the late-game save point, and until then holds only non-progression items and this world's own area keys |
+| `expel_teleporter` | on (default), off | Open world only: once the Synard flies, Fun City's arena takes you back to Expel. Off: Expel reopens only at the late-game save point, and until then holds only non-progression items and this world's own area keys |
 | `shuffle_shops` | `off` (default), `specials`, `full` | Turns shop slots into locations. `specials`: the 98 slots that sell something unique to their shop. `full`: every slot of every shop a script opens. Never progression |
 | `protagonist` | `any` (default), `claude`, `rena` | `claude` or `rena` starts that story and leaves the other one's locations out. With `any`, both exist, but a location that belongs to only one story holds filler |
 | `missable_locations` | `exclude` (default), `include`, `remove` | See [Missable locations](#missable-locations) |
@@ -222,10 +225,28 @@ the item pool, and the location names and ids are the same as in 0.1.0.
   so they could hold another player's progression, or a key needed after the disc change that
   was lost for good if you hadn't picked it up. In 0.1.1 they hold only the Expel story's own
   keys, which you collect before Expel closes.
+- **The ship to El waits for the El passes.** After the battle at the Lacour Front Line, the
+  meeting at the Front Line starts a chain of scenes that ends at sea: once you are on El, the
+  Cross and Lacour continents and Hoffmann Ruins stay out of reach until much later. 0.1.0 could
+  leave the El Beach, Eluria or Eluria Tower Pass back there. Now the logic puts those passes
+  where you can still get them before you sail, and the game doesn't start that meeting until
+  you hold all three: walking into it shows "El Beach Pass needed to sail" for each one you're
+  missing, and you can go and fetch them first.
+- **The teleporter needs the Synard.** 0.1.0 counted on Fun City's teleporter from your first
+  walk on Energy Nede. With `expel_teleporter` and `expel_progression` both on (the defaults),
+  other players' progression can sit in Expel until the Synard flies, so the ship to El also
+  waits for the North City, Noel's House and Red Crystal Passes, which the story needs before
+  then.
+- **No walking out of Central City or Noel's House too early.** The story brings you into both
+  without going through their entrance. Until the story is done there, their exit asks for that
+  area's pass ("Central City Pass needed to leave"), so you can't lock yourself out on an island
+  you can't leave yet.
 
 The fix was proven with the world's tests, Archipelago's general tests, a 96-seed batch with
-no error (with 0.1.0, 44 of its 114 open-world slots had an unreachable key), the late-game and
-teleporter proofs, and end-to-end games in Shattered Stars against a local server.
+no error (with 0.1.0, 44 of its 114 open-world slots had an unreachable key, and 110 had an El
+pass you could sail away from), the late-game, teleporter and voyage proofs, and end-to-end
+games in Shattered Stars against a local server, on the North American, European and French
+discs.
 
 ## Making your YAML
 

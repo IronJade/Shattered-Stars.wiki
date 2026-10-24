@@ -144,7 +144,7 @@ and German name-entry keyboards and menus, the staff in the credits, and the rum
 their scenes. Underneath, the game logic is the North American one, running at 60 Hz, so they
 play the same verified game at the full frame rate.
 
-The PAL originals ran at 50 frames a second and changed a few things for it. Shattered Stars
+The PAL originals ran at 50 frames a second and changed a few things, mostly for that. Shattered Stars
 documents those changes but doesn't reproduce them:
 
 | | On a PAL console | In Shattered Stars |
@@ -153,6 +153,7 @@ documents those changes but doesn't reproduce them:
 | Movement and camera | Each frame's step scaled by 6/5, to make up for the slower frame rate | The North American steps |
 | Anything counted in frames (waits, battle timers, animations) | Runs 5/6 as fast in real time | The North American pace |
 | Projectile clash | Removed | On, as in the North American release: opposing elemental projectiles whose hit boxes overlap cancel or overpower each other |
+| Spells that never clash | The North American seven, plus the item spells The Scream and Judgement Day | The North American seven, so those two item spells can clash with another caster's spell |
 | The credits | Timed in 50 Hz frames | The same timing, converted to 60 Hz |
 
 An [Archipelago](Archipelago) seed works with any of the four releases, and
