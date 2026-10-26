@@ -4,6 +4,21 @@ This page is for technical readers: how *Star Ocean: The Second Story* was turne
 C++ program, and how the result is checked against the original. It assumes some familiarity
 with reverse engineering and the PlayStation.
 
+## Written with AI
+
+In the open: most of this project was written by **Claude**, Anthropic's AI model, working through
+[Claude Code](https://claude.com/claude-code) under the direction of the project's maintainer.
+That includes the reverse engineering and the function catalog, the C++ port, the setup program,
+the European, French and German releases, all of the Archipelago work, and this wiki. The
+maintainer chose the project and its goals, made the design decisions, played and tested the
+port, and decides each release. Every commit Claude wrote carries a `Co-Authored-By: Claude`
+line, so the repository's history shows which ones.
+
+Nothing is taken on trust because an AI wrote it: every function is checked against the original
+game running in PCSX-Redux, as the sections below describe, and the port's behaviour is measured,
+not assumed. The repository's history starts in October 2026; the maintainer's earlier work on the
+game is not part of it.
+
 ## The approach: a hand port
 
 There are three common ways to bring a console game to the PC:
@@ -84,11 +99,13 @@ has to be worked out twice:
 | `formats.md` | File and data formats: archive, compression, programs, maps, scripts, text, sound |
 | `COVERAGE.md` | A generated report of the catalog's coverage per module |
 
-At the time of writing, `functions.csv` has **5,452 functions** across 149 code modules:
+At the time of writing, `functions.csv` has **5,536 functions** across 172 code modules: 149
+modules of the North American programs, and 23 of the French and German releases' own code
+(their text system; see [Other releases](#other-releases-region-profiles)):
 
 | Confidence | Functions | Meaning |
 |---|---:|---|
-| Confirmed | 5,452 | Read in full, or checked against live data or the reimplementation |
+| Confirmed | 5,536 | Read in full, or checked against live data or the reimplementation |
 | Likely | 0 | Consistent with the code and its callers |
 | Guess | 0 | A working name from call sites only |
 
@@ -96,7 +113,7 @@ And by port status:
 
 | Port status | Functions |
 |---|---:|
-| Ported to C++ | 4,463 |
+| Ported to C++ | 4,547 |
 | Not needed: dead code nothing calls, stale copies, or hardware the PC doesn't have (CD drive, physical memory cards, the console's own drawing paths) | 901 |
 | Sony library routines replaced by the port's runtime | 88 |
 
@@ -148,8 +165,9 @@ the same input) and in the port, and compared:
   point through the final battle and the endings in both, with the same input and the same
   seven endings.
 
-**Automated tests.** Three suites run at every project checkpoint (see
-[Building from Source](Building-from-Source#tests)):
+**Automated tests.** Three suites are run before a change counts as verified (see
+[Building from Source](Building-from-Source#tests)); `tools/checkpoint.sh` builds and runs them
+all, then the quick reference set below:
 
 | Suite | What it covers |
 |---|---|
@@ -161,8 +179,8 @@ the same input) and in the port, and compared:
 inventoried in `tools/refs/refs.csv`: 339 references covering killer moves, stages, enemy
 families, spells, menus and the world map. `tools/ref_regress.py` replays the 223 that have an
 automated recipe through the port (never through PCSX-Redux) and judges each against its
-documented expectation. A quick set of 28 references, which takes well under a minute, runs at
-every project checkpoint alongside the three suites. At the last full run, 219 of the 223
+documented expectation. A quick set of 28 references, which takes well under a minute, runs
+alongside the three suites. At the last full run, 219 of the 223
 automated references passed; the rest were open leads under investigation. How each reference
 is judged, and the gaps still to close, are in
 [tools/refs/README.md](https://github.com/IronJade/Shattered-Stars/blob/main/tools/refs/README.md).
@@ -231,9 +249,11 @@ Every decision is listed for players on [Bugs Fixed and Quirks Kept](Bugs-Fixed-
 
 The game is finishable from start to end, but work continues:
 
-- **Archipelago:** entrance shuffle is designed but not built; the `.apworld` release and the
-  request for official Archipelago support are still to come.
-- **Mods:** a full mod manager is being built ([Modding](Modding)).
+- **Archipelago:** entrance shuffle is designed but not built. The world ships as a custom
+  `.apworld` with each release; asking for it to become part of Archipelago itself is still to
+  come.
+- **Mods:** the mod manager is done; the curated list holds two sample mods so far
+  ([Modding](Modding)).
 - **The reference suite:** 116 references have no automated recipe yet (mostly menu, world-map
   and early field-effect recordings).
 - **The Japanese release:** recognised but not supported yet (see
@@ -242,7 +262,8 @@ The game is finishable from start to end, but work continues:
   because the port loads instantly where the console waited for the disc. The timing of the
   battle AI's first random draw in one late-game reference is still being investigated. A few
   original bugs are marked "not fixed yet".
-- **Polish** found by testing, such as the save screen's music handling.
+- **Polish** found by testing and by players' reports; see
+  [Bugs in the port](Bugs-Fixed-and-Quirks-Kept#bugs-in-the-port) for the latest fixes.
 
 The project's checklist,
 [docs/CHECKLIST.md](https://github.com/IronJade/Shattered-Stars/blob/main/docs/CHECKLIST.md),

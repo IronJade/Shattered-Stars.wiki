@@ -162,19 +162,19 @@ two combine:
 - **The seed's changes always apply first, and no mod can override them.**
 - A mod's line that changes the same place as the seed is skipped, since the seed's value is
   there. Everything else the mod does still applies.
-- With a seed chosen on the Archipelago page, the Mods page includes it in its conflict
-  warnings: "The Archipelago seed changes ... too; the seed wins, so ...'s line (...) is
+- With a seed chosen on the Archipelago page (and Archipelago switched on), the Mods page
+  includes it in its conflict warnings: "The Archipelago seed changes ... too; the seed wins, so ...'s line (...) is
   skipped."
 
-A seed puts an item from the multiworld in every chest, so a mod's chest changes give way to
-the seed while you play it. Changes to doors, items, shops and enemies combine with a seed as
+A seed puts an item from the multiworld in the chests that are its locations, so a mod's
+changes to those chests give way to the seed while you play it. Changes to doors, items, shops and enemies combine with a seed as
 long as they don't touch the places the seed changes.
 
 ## Packages that can't load
 
 A mod marked with a red **x** is never loaded, even if it is ticked. Click it to read the
 reason in its info panel, for example "It can't be loaded: needs port version 9.0 or newer
-(this is 0.02.00)." The reasons are:
+(this is 0.02.50)." The reasons are:
 
 - its `mod.json` is missing, isn't valid, or lacks a required field;
 - a patch file its `mod.json` lists is missing from its folder;

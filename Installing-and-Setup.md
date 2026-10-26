@@ -47,37 +47,58 @@ CHD, PBP, ECM, CSO, MDS, CCD, M3U and TOC files can't be read yet; convert those
 
 **Nothing is included and nothing can be downloaded.** You need to make the images from discs
 you own. Disc 2 is optional at first: you can play until the story changes discs, and the game
-asks for it then, as the console did.
+asks for it then, as the console did. (An [Archipelago](Archipelago#hub-mode) seed in hub mode
+needs it from New Game.)
 
 ## Downloads
 
 Each release has two packages, one per system, on the
-[Releases page](https://github.com/IronJade/Shattered-Stars/releases/latest). The 0.02.00
+[Releases page](https://github.com/IronJade/Shattered-Stars/releases/latest). The 0.02.50
 files are:
 
 | Package | Contents |
 |---|---|
-| `ShatteredStars-0.02.00-win64.zip` | `shattered-stars.exe` (the game), `setup.exe` (the setup program), `SDL3.dll`, the README, `LICENSE`, the third-party licences and an empty `discs` folder |
-| `ShatteredStars-0.02.00-linux-x86_64.tar.gz` | `shattered-stars` (the game), `shattered-stars-setup` (the setup program), the README, `LICENSE`, the third-party licences and an empty `discs` folder |
+| `ShatteredStars-0.02.50-win64.zip` | `shattered-stars.exe` (the game), `setup.exe` (the setup program), `SDL3.dll`, the README, `LICENSE`, the third-party licences and an empty `discs` folder |
+| `ShatteredStars-0.02.50-linux-x86_64.tar.gz` | `shattered-stars` (the game), `shattered-stars-setup` (the setup program), the README, `LICENSE`, the third-party licences, an empty `discs` folder, and `install-desktop-entry.sh` with a `desktop` folder (the optional menu entries and icon) |
 
 The packages are self-contained: there is no installer, and nothing else to install. If no
 release is published yet, see [Building from Source](Building-from-Source).
 
 ## Installing
 
-**Windows:** unzip `ShatteredStars-0.02.00-win64.zip` anywhere you like, for example in your
+**Windows:** unzip `ShatteredStars-0.02.50-win64.zip` anywhere you like, for example in your
 Documents folder, and run **`setup.exe`**.
 
 **Linux:** unpack the archive and run the setup program:
 
 ```sh
-tar xzf ShatteredStars-0.02.00-linux-x86_64.tar.gz
-cd ShatteredStars-0.02.00-linux-x86_64
+tar xzf ShatteredStars-0.02.50-linux-x86_64.tar.gz
+cd ShatteredStars-0.02.50-linux-x86_64
 ./shattered-stars-setup
 ```
 
 You can also start the game itself (`shattered-stars.exe` or `./shattered-stars`) straight
 away: while it has no Disc 1, it opens the setup program by itself.
+
+### Linux: the application menu and the taskbar
+
+To start the game from your desktop's application menu, run the package's
+`install-desktop-entry.sh` once, from the unpacked folder:
+
+```sh
+./install-desktop-entry.sh
+```
+
+It adds **Shattered Stars** and **Shattered Stars Setup** to the menu, with their icon, for
+your user only: two `.desktop` files in `~/.local/share/applications` and the icon in
+`~/.local/share/icons/hicolor` (no root needed). It is optional, but GNOME and KDE Plasma on
+Wayland show a program's name and icon in the taskbar only once its desktop entry is
+installed; without it the game still runs, with a generic icon there. The entries point at the
+programs in that folder, so run the script again after moving or updating the folder.
+`./install-desktop-entry.sh --uninstall` removes them.
+
+On Windows nothing is needed: the icon and the names ("Shattered Stars", "Shattered Stars
+Setup") are built into the two programs.
 
 ### The quickest way: the discs folder
 
@@ -86,7 +107,7 @@ finds them by itself, and the setup program's **Auto-detect** button fills them 
 
 ## The setup program
 
-The setup program has seven pages, listed down the side. The buttons at the bottom are
+The setup program has eight pages, listed down the side. The buttons at the bottom are
 **Quit**, **Save** and **Save & Play**. If you try to quit with unsaved changes, it asks first.
 
 ### Discs
@@ -138,6 +159,21 @@ walks by itself; **Game's** goes back to the game's own value.
 
 The default buttons are listed on [Playing](Playing#controls).
 
+### Gameplay
+
+Two dialogue settings, both off by default. With them off the game plays exactly as on the
+console; with them on, only the time messages wait changes, never what happens. They work in
+every game, Archipelago seeds included.
+
+| Setting | What it does |
+|---|---|
+| Instant text | Each message page appears at once instead of letter by letter, and text that scrolls up moves at once. Pauses that scenes time themselves still wait. |
+| Auto-advance | A message waiting for the confirm button moves on by itself, exactly as if you had pressed it. It stops at every choice (yes / no, shops, inns, names): you always choose. |
+| Wait | How long auto-advance waits once the page is complete: 0.5, 1 (the default), 1.5, 2 or 3 seconds |
+
+You can still press the button yourself at any time. The game's own message speed (in the camp
+menu's options) still applies while instant text is off.
+
 ### Memory cards
 
 The game saves on memory card images, just like a PlayStation's cards. One save takes one of a
@@ -153,6 +189,10 @@ the game creates a new, formatted card when it starts. Slot 2 is empty until you
 there (its default file is `memcard2.mcd`); each slot needs its own file. Raw 128 KB cards from emulators (`.mcd`,
 `.mcr`) work as they are. A DexDrive save (`.gme`) can be turned into a card with **Make a .mcd
 copy**. More on saves: [Playing](Playing#saves-and-memory-cards).
+
+While an Archipelago seed is chosen (and Archipelago is switched on), the page says so: the game
+then plays on that seed's own memory card, not on these, and uses them again once the seed is
+cleared or Archipelago is switched off.
 
 ### Mods
 
@@ -173,20 +213,38 @@ mods enabled, the game plays unmodified. Everything on this page is explained in
   <img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/setup-archipelago.png" alt="The setup program's Archipelago page with a seed file loaded and a server address, slot name and password filled in" width="640">
 </p>
 
-Where you choose an Archipelago seed file and, to play online, the room's server, your slot
-name and its password. With no seed, the game plays as the original. See
-[Archipelago](Archipelago#connecting).
+Where you choose an Archipelago seed and, to play online, the room's server, your slot name and
+its password. With no seed, the game plays as the original. The page has three parts:
+
+- **Seed:** **Browse...** starts in Archipelago's own `output` folder (or in the folder of the
+  seed already chosen). Choose the `AP_<number>.zip` the generator made (no need to unpack it)
+  or a loose `.apso2` seed file; **Clear** removes it. If the zip holds seeds for several Star
+  Ocean players, a **Your slot** list appears. The line below says which seed and slot it is
+  and how many locations it has, or what is wrong.
+- **Saves** (once a seed is chosen): each seed plays on its own memory card. This part says
+  whether it holds saves yet, and **Open folder** shows it.
+- **Server:** the **Address** (leave it empty to play offline), the **Slot name** (the box hints
+  at the one in your seed) and the **Password**, with **Show**.
+
+**The on / off switch.** The Archipelago row in the list of pages has a switch of its own. Off,
+the game plays exactly as the original, on your ordinary memory cards, and the seed and server
+stay filled in for later; the page then shows a warning line saying so. Hold the mouse over the
+switch to see which way it is set.
+
+Everything about playing a seed is on [Archipelago](Archipelago#connecting).
 
 ## The first launch
 
 1. Choose your discs on the **Discs** page. The status line at the bottom says "Ready to play."
    once Disc 1 is accepted.
-2. Look over **Display**, **Sound** and **Controls** if you like. The defaults work.
+2. Look over **Display**, **Sound**, **Controls** and **Gameplay** if you like. The defaults work.
 3. Press **Save & Play**.
 
 The game opens with the startup logos and the opening movie, then the title screen: **New
 Game**, **Continue** and **Voice Collection**, as in the original. New Game goes through the
-original's own start-up choices, including whether to follow Claude or Rena.
+original's own start-up choices, including whether to follow Claude or Rena. (An
+[Archipelago](Archipelago#the-starting-character) seed can make that choice for you, or add a
+character select.)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/title-screen.png" alt="The title screen, with New Game, Continue and Voice Collection" width="560">
@@ -206,22 +264,26 @@ new version of the game can replace the old one without touching them.
 | The setup program | `setup.exe` | `shattered-stars-setup` |
 | Settings | `%APPDATA%\ShatteredStars\config.ini` | `~/.config/shattered-stars/config.ini` (or `$XDG_CONFIG_HOME/shattered-stars/`) |
 | Memory card 1 | `memcard1.mcd` beside `config.ini` | The same |
+| Archipelago seeds' memory cards | `archipelago\<seed>_<slot>\memcard1.mcd` beside `config.ini` | `archipelago/<seed>_<slot>/memcard1.mcd` beside `config.ini` |
 | Mods | `mods\` beside `config.ini` | `mods/` beside `config.ini` |
 | Disc folders searched | `discs\` next to the game, or beside `config.ini` | `discs/` next to the game, or beside `config.ini` |
 
 `config.ini` is plain `key=value` text. The setup program writes it, and keeps any keys it
 doesn't know.
 
-**Back up your memory card** by copying `memcard1.mcd` somewhere safe.
+**Back up your memory card** by copying `memcard1.mcd` somewhere safe. For an Archipelago
+seed's card, copy its whole folder, so the `.ap.json` files beside the card go with it.
 
 ## Updating and uninstalling
 
 To update, unpack the new package and use it in place of the old one. Your settings and memory
-cards stay where they are. If you keep your disc images in the old package's `discs` folder,
+cards stay where they are. On Linux, run the new package's `install-desktop-entry.sh` if you
+use the menu entries and the new folder has a different name. If you keep your disc images in the old package's `discs` folder,
 move them across (or into the `discs` folder beside `config.ini`, which every version reads).
 
-To uninstall, delete the game's folder. To remove your settings and saves as well, delete the
-settings folder listed above, after backing up any memory cards you want to keep.
+To uninstall, delete the game's folder. On Linux, if you added the menu entries, run
+`./install-desktop-entry.sh --uninstall` first. To remove your settings and saves as well,
+delete the settings folder listed above, after backing up any memory cards you want to keep.
 
 ## If something goes wrong
 

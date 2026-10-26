@@ -43,7 +43,14 @@ button you want. See [Installing and Setup](Installing-and-Setup#controls).
 | Key | Does |
 |---|---|
 | F11 or Alt+Enter | Switch between the window and full screen |
-| Esc | Close the game straight away, so save first |
+| Esc | Pause and ask "Quit Shattered Stars?" |
+
+**Esc asks before quitting.** The game pauses (picture, sound and all) under a small window with
+two choices, **Keep playing** (highlighted) and **Quit**. Left / Right choose, and Enter, or the
+button you use as Cross, picks one; Esc again, or Circle, goes back to the game exactly where it
+was. Quit closes the game: progress since your last save is lost. The window's close button and
+Alt+F4 still close the game straight away. Esc and F11 are the port's own keys, so they can't be
+bound to a PlayStation button.
 
 ## Saves and memory cards
 
@@ -78,8 +85,11 @@ you play; importing a save from another release isn't offered yet. The setup pro
 The game writes to the card it uses, so work on a copy when you try an old card for the first
 time. To back up your saves, copy the card file.
 
-When you play an [Archipelago](Archipelago) seed, its progress is kept in a small file beside
-the memory card (for example `memcard1.slot03.ap.json`), so the card itself stays
+**Archipelago seeds have memory cards of their own.** While you play an
+[Archipelago](Archipelago#your-saves-a-memory-card-for-each-seed) seed, the game saves on that
+seed's own card (`archipelago/<seed>_<slot>/memcard1.mcd` in the settings folder), never on your
+ordinary cards, and only that seed's own saves load. Each save's Archipelago progress is kept in
+a small file beside the card (for example `memcard1.slot03.ap.json`), so the card itself stays
 compatible with the console.
 
 ## Changing discs
@@ -107,9 +117,10 @@ All settings are in the setup program, which writes them to `config.ini`:
 | Display | Windowed, borderless or full screen; window size or resolution; monitor; vertical sync; dithering |
 | Sound | Sound on or off; volume |
 | Controls | Keyboard and gamepad buttons; the analog stick |
+| Gameplay | Instant text; auto-advance and its wait |
 | Memory cards | The card file in each slot |
 | Mods | The mods folder; which mods are enabled, and their order |
-| Archipelago | Seed file, server, slot name and password |
+| Archipelago | On or off; the seed (the generator's zip or a seed file) and your slot; the server, slot name and password |
 
 The game's own options, such as vibration, are in its in-game menus, as on the console.
 
@@ -128,6 +139,7 @@ Hit timing, damage, difficulty and pacing are the original's.
 | The original's bugs | Present | Fixed where the fix doesn't change how the game plays; see [Bugs Fixed and Quirks Kept](Bugs-Fixed-and-Quirks-Kept) |
 | Picture | Fixed TV picture | Any window size or full screen; dithering optional |
 | Saves | Memory cards | Memory card files, compatible both ways |
+| Messages | Typed out letter by letter; wait for the button | The same by default; optionally instant, and moving on by themselves (never past a choice) |
 | Extras | | [Archipelago](Archipelago) and [mods](Modding) |
 
 Because loading is instant, a character's talking pose during a battle voice line can be a
@@ -171,7 +183,8 @@ list.
 | `--no-memcard` | Play with no memory card |
 | `--dither`, `--no-dither` | Turn dithering on or off |
 | `--mods DIR` | Read mods from another folder |
-| `--ap-seed FILE` | Play an [Archipelago](Archipelago#playing-offline) seed for this run only |
+| `--ap-seed FILE` | Play an [Archipelago](Archipelago#playing-offline) seed for this run only: the generator's zip or a `.apso2` |
+| `--ap-seed-entry NAME` | With `--ap-seed`: which seed to play, when the zip holds several Star Ocean seeds |
 | `--debug` | Open a debug console in the terminal, for testing (see below) |
 | `--version` | Print the version and exit |
 
@@ -179,4 +192,8 @@ list.
 the terminal the game was started from; `help` lists them. They include `where` (where you
 are), `warp` (move to another map), `fol`, `item`, `heal`, `flag`, `battle` and `noclip`. A
 status line (map, the leader's position, Fol) is shown over the picture and in the window
-title. These commands change your game directly, so use them on a copy of your memory card.
+title ("Shattered Stars - map 18 | ..."). These commands change your game directly, so use them on a copy of your memory card.
+
+**Not in an Archipelago game.** While a seed is being played, the debug console and the other
+testing switches (starting on a chosen map or in a battle, scripted input, memory cards named on
+the command line) are ignored. Turn Archipelago off in the setup program to use them.

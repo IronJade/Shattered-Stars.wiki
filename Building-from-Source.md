@@ -65,7 +65,7 @@ engine/build/shattered-stars --disc1 ".../Star Ocean - The Second Story (Disc 1)
                              --disc2 ".../Star Ocean - The Second Story (Disc 2).cue"
 ```
 
-The project version (0.02.00 today) is set once, in `engine/CMakeLists.txt`'s `project(...)`
+The project version (0.02.50 today) is set once, in `engine/CMakeLists.txt`'s `project(...)`
 line. The programs print it with `--version`.
 
 ## Tests
@@ -92,7 +92,8 @@ None of them write to your own settings.
 
 - **Headless runs:** `--headless` runs the game without a window; it uses only memory cards
   named for the run (`--memcard1`) and never writes `config.ini`. Use `SDL_AUDIO_DRIVER=dummy`
-  to keep a run silent.
+  to keep a run silent. With an Archipelago seed, a headless run uses the seed's own memory card
+  only with `SS_AP_SEED_CARD=1`, and `SS_AP_ANY_SAVE=1` lets it load an ordinary save.
 - **AddressSanitizer:** configure a separate build directory with `-fsanitize=address` to catch
   memory errors.
 - **Reference regression suite:** `tools/ref_regress.py` replays recorded comparisons with the

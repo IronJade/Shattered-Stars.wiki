@@ -51,11 +51,13 @@ for example `SS_HELD_FIXES=S5`. This changes gameplay, so it is not meant for no
 | Battle and stages | 10 | 6 | 4 | 20 |
 | Enemies | 9 | 2 | 3 (and 1 not a bug) | 15 |
 | Field effects, and party killer moves | 8 | 7 | 3 | 18 |
-| Field, menus and events | 5 | 4 | 1 | 10 |
+| Field, menus and events | 6 | 4 | 2 | 12 |
 | Spells and items | 11 | 1 | 8 | 20 |
-| **All** | **43** | **20** | **19** (and 1 not a bug) | **83** |
+| **All** | **44** | **20** | **20** (and 1 not a bug) | **85** |
 
-The crash and memory cases from every area are also gathered in one table at the end.
+The crash and memory cases from every area are also gathered in one table at the end. Bugs in
+Shattered Stars itself, rather than in the original, are listed separately:
+[Bugs in the port](#bugs-in-the-port).
 
 ## Battle and stages
 
@@ -127,8 +129,9 @@ F2, F9, F10, F11 and F16 are memory problems; see [Crashes and memory errors](#c
 | M1 | Renaming Claude in the camp menu compared the new name with "Crawd" (the Japanese release's name) instead of "Claude", so keeping the name "Claude" switched his battle voices to the lines that avoid saying his name | **Fixed**: the check uses "Claude", as the title screen's naming already did |
 | M2 | When typing a name, reaching seven characters moved the cursor onto Delete, so the next press deleted the letter just typed | **Fixed**: the cursor moves to OK |
 | M3 | The rename screen doesn't put back some of the video memory it uses | **Not fixed yet**, and harmless: everything affected is reloaded afterwards |
+| W5 | The courier who delivers an order adds all its copies at once. If that would take you past 20 of the item (because you found more of it between ordering and the delivery), every copy is lost, though the delivery still says they arrived | **Kept (gameplay)**: fixing it changes what you hold. With an [Archipelago](Archipelago#shops) seed the copies that fit go in and the rest wait until you have room, since a shop slot's check can bring one more of an item you ordered |
 
-W2, W3, M4, M5, V1 and V2 are memory problems; see [Crashes and memory errors](#crashes-and-memory-errors).
+W2, W3, W4, M4, M5, V1 and V2 are memory problems; see [Crashes and memory errors](#crashes-and-memory-errors).
 
 ## Spells and items
 
@@ -182,10 +185,23 @@ original goes wrong, it plays exactly the same.
 | F16 | Ashton's darts | The sound plays at a dart that failed to appear | **Avoided**: no sound then |
 | W2 | Vehicles on the world map | With no direction held, the speed limit comes from an unset value | **Avoided** (zero, as the original shows in practice) |
 | W3 | An event-script command | Gives a character two unset values | **Avoided**: they keep their previous values |
+| W4 | A sound command in two scenes: the Field of Courage before the Guardian, and Eluria Tower before Berle | The scenes give the command one value fewer than it takes, so it takes a stray value from below the script's stack and leaves the stack one place short. After the battle that follows, the script ran with its stack far outside its own memory until the map changed. In the port this was a memory overflow that could crash | **Fixed** (sound only): the command reads the missing value as 0, as the console in practice did, and the stack stays balanced. The scenes' sound and everything after them are unchanged. The values the scenes pass suggest a change of volume and pitch was meant, but the original never applied it, so the port doesn't either |
 | M4 | Menu sprites | Some sprites read their "colours loaded" mark past the end of a table | **Avoided**: their colours are uploaded every time |
 | M5 | Rename screen | A line of text could be written past the end of its buffer | **Avoided**: a bigger buffer |
 | V1 | On-screen notices | Closing a notice whose window is already gone writes through an empty pointer into low memory. No shipped event was seen doing this; the port's full event sweep found it | **Fixed**: the step is skipped when the window is gone |
 | V2 | Talking to characters | When a conversation ends by removing the character you spoke to (for example on map 753), the original keeps using it after freeing it, and frees it twice. Harmless on the console only by luck; the port crashed there | **Fixed**: the step stops once the character is gone |
+
+## Bugs in the port
+
+The lists above are the original game's bugs. Shattered Stars has had bugs of its own too, where
+the port didn't yet do what the original does. These were fixed in **0.02.50**:
+
+| What it was | Since | What the port does now |
+|---|---|---|
+| **Claude's sword in Rena's game.** A party member's weapon was drawn with the wrong part of its texture whenever they weren't in the party's first slot, so in Rena's game, where Rena is first, Claude's sword looked like a stretched blur. It affected every weapon user outside the first slot, in any game | 0.01.00 | Weapons are drawn right in every slot, as on the console. Graphics only: the battles play out exactly as before |
+| **The menus read past their window art.** Every menu (the camp menu, shops, saving, the title's Continue screen) read about 9.5 KB past the end of its window graphics when it opened, and copied those bytes into a part of video memory the screen doesn't show. Nothing on screen changed, but reading past a buffer can crash | 0.01.00 | The menus upload exactly the window art the original does. Every menu looks the same as before |
+| **The Cave of Trials' learn chests in Archipelago seeds.** In seeds made with `so2.apworld` 0.1.x and the Cave of Trials on, the three spots where Leon learns Extinction, Ashton tri-Ace and Celine Meteor Swarm counted as item chests, and opening one made the game read and write outside the party members' records | 0.01.00 | Nothing is learned or written there, and the spot gives or sends its location's item. Script commands that pick a member's move by number now check that the number is in range (the original's own scripts always pass one that is). 0.2.0 seeds no longer have those locations |
+| **The shop mark that never showed.** 0.02.00 meant to show Archipelago shop slots still to check in another colour, but the colour was set too late to take effect, so they looked like any other entry | 0.02.00 | The Archipelago logo marks them; see [Archipelago](Archipelago#shops). Buying from such a slot also gives you what you bought now, as well as the check |
 
 ## Reporting a new one
 

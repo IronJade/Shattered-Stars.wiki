@@ -13,7 +13,7 @@ It is **not an emulator**, and it contains **no game code or data**. Everything 
 needs (maps, models, music, text, movies) is read from your disc images while you play.
 
 - Source code: [github.com/IronJade/Shattered-Stars](https://github.com/IronJade/Shattered-Stars)
-- Version: 0.02.00
+- Version: 0.02.50 (with the Archipelago world `so2.apworld` 0.2.0)
 - Licence: MIT
 - Maintainer: IronJade
 
@@ -33,8 +33,11 @@ needs (maps, models, music, text, movies) is read from your disc images while yo
   rumble.
 - **Window or full screen.** Choose windowed, borderless or exclusive full screen, with
   optional PlayStation-style colour dithering.
+- **Faster dialogue, if you want it.** Optional instant text and auto-advance on the setup
+  program's Gameplay page; both off by default, and they never answer a choice for you.
 - **Archipelago built in.** Play in an [Archipelago](Archipelago) multiworld randomizer, with
-  the network client built into the game.
+  the network client built into the game: the story, an open world, or a hub with the whole
+  game open from the start.
 - **Four releases.** The North American, European, French and German discs all play, each
   with its own text, on the same verified game logic ([Installing and Setup](Installing-and-Setup#your-disc-images)).
 - **Mods without touching your discs.** Small patch files can change chests, doors, items,
@@ -54,10 +57,10 @@ The port is complete enough to play the whole game:
 | Endings | All 85 private endings play |
 | Saves | Byte-compatible with real memory cards, in each release's own format |
 | Releases | North American, European (English), French and German; Japanese later |
-| Archipelago | Playable; more options are planned |
+| Archipelago | Playable: story, open-world and hub modes; entrance shuffle is planned |
 | Mod manager | Done: packages, load order, conflict warnings and a verified list ([Modding](Modding)) |
 
-Download the [latest release](https://github.com/IronJade/Shattered-Stars/releases/latest) (0.02.00), or [build it from source](Building-from-Source).
+Download the [latest release](https://github.com/IronJade/Shattered-Stars/releases/latest) (0.02.50), or [build it from source](Building-from-Source).
 
 ## Pages
 

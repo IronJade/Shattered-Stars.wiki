@@ -86,7 +86,8 @@ so convert them to `.cue` / `.bin` first. See
 ### Do I need both discs to start?
 
 No. Disc 2 is only needed when the story changes discs. If it isn't set up by then, the game
-shows the original's "insert disc" screen and waits for you to choose it.
+shows the original's "insert disc" screen and waits for you to choose it. (An Archipelago seed
+in hub mode starts where the story would be on Disc 2, so it needs Disc 2 from New Game.)
 
 ### Will my saves work?
 
@@ -98,7 +99,9 @@ setup program. Saves made in Shattered Stars also load in the original game. See
 ### Where are my saves?
 
 In `memcard1.mcd`, in the settings folder: `%APPDATA%\ShatteredStars\` on Windows,
-`~/.config/shattered-stars/` on Linux. Copy that file to back them up.
+`~/.config/shattered-stars/` on Linux. Copy that file to back them up. An Archipelago seed saves
+on a card of its own, in the `archipelago` folder there; see
+[Archipelago](Archipelago#your-saves-a-memory-card-for-each-seed).
 
 ## Running it
 
@@ -117,6 +120,13 @@ game's Vibration setting drives the rumble. Every button can be rebound in the s
 Yes. Choose borderless or exclusive full screen in the setup program, or press F11 or Alt+Enter
 while playing.
 
+### Can the dialogue go faster?
+
+Yes, if you want it to. The setup program's Gameplay page has **Instant text** (each message
+page appears at once) and **Auto-advance** (a message moves on by itself after a wait you
+choose). Both are off by default, and auto-advance always stops at a choice. See
+[Installing and Setup](Installing-and-Setup#gameplay).
+
 ### Is there widescreen or higher-resolution rendering?
 
 No. The picture is the original's, scaled to fit the window or screen while keeping its shape.
@@ -131,14 +141,27 @@ From the [Releases page](https://github.com/IronJade/Shattered-Stars/releases/la
 
 ### Does it support Archipelago?
 
-Yes, with the network client built into the game. See [Archipelago](Archipelago).
+Yes, with the network client built into the game, in three world modes: the story, an open
+world, or a hub with the whole game open from the start. See [Archipelago](Archipelago).
+
+### Which version of the Archipelago world do I need?
+
+`so2.apworld` 0.2.0, released with Shattered Stars 0.02.50. A 0.2.0 seed that uses its new
+features needs Shattered Stars 0.02.50; Shattered Stars 0.02.50 also plays seeds made with
+0.1.0 and 0.1.1. See [Archipelago](Archipelago#what-changed-in-020).
+
+### Where did my saves go while I play a seed?
+
+An Archipelago seed plays on its own memory card, so your ordinary saves and the seed's never
+mix. Turn Archipelago off with the switch in the setup program (or clear the seed) to play on
+your ordinary cards again. See [Archipelago](Archipelago#your-saves-a-memory-card-for-each-seed).
 
 ### Does a seed work with my European, French or German discs?
 
 Yes. One seed works with the discs of any supported release, so the players of a multiworld
-can each use their own. If you play `world_mode: open_world`, generate your seed with
-`so2.apworld` 0.1.1 or newer: some open-world seeds made with 0.1.0 can't be finished. See
-[Archipelago](Archipelago).
+can each use their own. If you play `world_mode: open_world`, don't use a seed made with
+`so2.apworld` 0.1.0: some of its open-world seeds can't be finished. See
+[Archipelago](Archipelago#what-changed-in-011).
 
 ### Can I mod it?
 

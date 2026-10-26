@@ -9,7 +9,7 @@ Open an issue on [GitHub](https://github.com/IronJade/Shattered-Stars/issues). P
 
 | What | Why, or how to find it |
 |---|---|
-| The version | `shattered-stars --version`, or the package name (for example `ShatteredStars-0.02.00-win64.zip`) |
+| The version | `shattered-stars --version`, or the package name (for example `ShatteredStars-0.02.50-win64.zip`) |
 | Your system | Windows or Linux, and whether you use a release package or your own build |
 | Your disc images | Which disc, and the format (`.cue` / `.bin`, `.iso`, ...) |
 | What happened, and what you expected | As exactly as you can |
@@ -71,6 +71,8 @@ your real settings (a headless run never writes `config.ini`).
 The game has debug options for reaching a scene quickly, such as starting on a given map
 (`--map N`) or in a given battle (`--battle ENC`). They are listed under "Debug options" in
 [docs/HANDOFF.md](https://github.com/IronJade/Shattered-Stars/blob/main/docs/HANDOFF.md).
+A windowed game playing an Archipelago seed ignores them (and the `SS_*` debugging variables);
+headless runs keep them all, so the tests can use them with a seed.
 
 ## Coding conventions
 
