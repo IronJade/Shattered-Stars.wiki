@@ -13,7 +13,7 @@ It is **not an emulator**, and it contains **no game code or data**. Everything 
 needs (maps, models, music, text, movies) is read from your disc images while you play.
 
 - Source code: [github.com/IronJade/Shattered-Stars](https://github.com/IronJade/Shattered-Stars)
-- Version: 0.02.50 (with the Archipelago world `so2.apworld` 0.2.0)
+- Version: 0.02.51 (the Archipelago world, `so2.apworld`, is 0.2.1, released on its own)
 - Licence: MIT
 - Maintainer: IronJade
 
@@ -37,7 +37,7 @@ needs (maps, models, music, text, movies) is read from your disc images while yo
   program's Gameplay page; both off by default, and they never answer a choice for you.
 - **Archipelago built in.** Play in an [Archipelago](Archipelago) multiworld randomizer, with
   the network client built into the game: the story, an open world, or a hub with the whole
-  game open from the start.
+  game open from the start, with a party of up to twelve.
 - **Four releases.** The North American, European, French and German discs all play, each
   with its own text, on the same verified game logic ([Installing and Setup](Installing-and-Setup#your-disc-images)).
 - **Mods without touching your discs.** Small patch files can change chests, doors, items,
@@ -60,7 +60,8 @@ The port is complete enough to play the whole game:
 | Archipelago | Playable: story, open-world and hub modes; entrance shuffle is planned |
 | Mod manager | Done: packages, load order, conflict warnings and a verified list ([Modding](Modding)) |
 
-Download the [latest release](https://github.com/IronJade/Shattered-Stars/releases/latest) (0.02.50), or [build it from source](Building-from-Source).
+Download the [latest release](https://github.com/IronJade/Shattered-Stars/releases/latest) (0.02.51), or [build it from source](Building-from-Source).
+The Archipelago world has releases of its own: [so2.apworld 0.2.1](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.1).
 
 ## Pages
 

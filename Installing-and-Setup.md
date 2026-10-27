@@ -220,7 +220,8 @@ its password. With no seed, the game plays as the original. The page has three p
   seed already chosen). Choose the `AP_<number>.zip` the generator made (no need to unpack it)
   or a loose `.apso2` seed file; **Clear** removes it. If the zip holds seeds for several Star
   Ocean players, a **Your slot** list appears. The line below says which seed and slot it is
-  and how many locations it has, or what is wrong.
+  and how many locations it has, or what is wrong. A
+  [hell seed](Archipelago#hell-seeds) gets a warning under it.
 - **Saves** (once a seed is chosen): each seed plays on its own memory card. This part says
   whether it holds saves yet, and **Open folder** shows it.
 - **Server:** the **Address** (leave it empty to play offline), the **Slot name** (the box hints

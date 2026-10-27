@@ -9,7 +9,7 @@ Open an issue on [GitHub](https://github.com/IronJade/Shattered-Stars/issues). P
 
 | What | Why, or how to find it |
 |---|---|
-| The version | `shattered-stars --version`, or the package name (for example `ShatteredStars-0.02.50-win64.zip`) |
+| The version | `shattered-stars --version`, or the package name (for example `ShatteredStars-0.02.51-win64.zip`) |
 | Your system | Windows or Linux, and whether you use a release package or your own build |
 | Your disc images | Which disc, and the format (`.cue` / `.bin`, `.iso`, ...) |
 | What happened, and what you expected | As exactly as you can |

@@ -4,16 +4,14 @@ Shattered Stars can play *Star Ocean: The Second Story* as part of an
 [Archipelago](https://archipelago.gg) multiworld. The network client is built into the game,
 so there is no separate client program to run.
 
-This page describes **`so2.apworld` 0.2.0**, the world released with **Shattered Stars 0.02.50**.
+This page describes **`so2.apworld` 0.2.1**, the world that goes with **Shattered Stars 0.02.51**.
 
 > [!IMPORTANT]
-> **Seeds made with 0.2.0 need Shattered Stars 0.02.50.** Shattered Stars 0.02.00 refuses a
-> seed that uses any of 0.2.0's new features (the hub, the new goals, a starting character,
-> craftsanity, killer-move checks, skillsanity, a difficulty other than Earth, the open-world
-> party rules) with "unsupported version 2" (or 3, for a hub seed), and plays any other 0.2.0
-> seed without some of its settings: it knows only the options' old names, so the story route
-> and the first-drop checks are lost. Shattered Stars 0.02.50 plays every seed: 0.2.0's, and
-> those made with 0.1.0 and 0.1.1. See [What changed in 0.2.0](#what-changed-in-020).
+> **A seed made with the bench needs Shattered Stars 0.02.51.** The bench is on by default in
+> 0.2.1 for open world with `character_items` and for hub mode. Shattered Stars 0.02.50 refuses
+> such a seed with "unsupported version 4" and plays every other 0.2.1 seed (a hell seed without
+> its warning). Shattered Stars 0.02.51 plays every seed: 0.2.1's, 0.2.0's, and those made with
+> 0.1.0 and 0.1.1. See [What changed in 0.2.1](#what-changed-in-021).
 
 ## What is Archipelago?
 
@@ -39,14 +37,14 @@ Some terms used below:
 
 ## What you need
 
-- **Shattered Stars 0.02.50**, set up with your own disc images of the North American,
+- **Shattered Stars 0.02.51**, set up with your own disc images of the North American,
   European, French or German release (see [Installing and Setup](Installing-and-Setup)). One
   seed works with any of them, so the players of a multiworld can each use their own release.
 - **Archipelago 0.6.8 or newer**, from [archipelago.gg](https://archipelago.gg).
 - **This world's `.apworld` file** (`so2.apworld`) and its options template
-  (downloaded as `Star.Ocean.The.Second.Story.yaml`), attached to each
-  [release](https://github.com/IronJade/Shattered-Stars/releases/latest) beside the game's
-  packages. They can also be built from source
+  (downloaded as `Star.Ocean.The.Second.Story.yaml`), from the world's own release,
+  [so2.apworld 0.2.1](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.1). The world is released apart from the game, so either can
+  be updated without the other. They can also be built from source
   ([Building from Source](Building-from-Source#the-apworld)).
 
 This is a custom world: it works with any Archipelago install but is not yet part of
@@ -87,11 +85,12 @@ story always carries on, whatever you find.
 
 In hub mode only the locations the hub can reach exist; see [Hub mode](#hub-mode).
 
-**Where progression items never go**, in any mode: shop slots, gift sites, join sites, crafts,
-skill-guild checks and learn points. A price can run into the tens of thousands of Fol, so
-nothing the logic needs is ever behind a purchase. Enemy drops follow `drop_progression`
-([Enemy drops](#enemy-drops)), killer-move levels `killer_move_progression`
-([Killer moves](#killer-moves)).
+**Where progression items never go**, in any mode: shop slots, gift sites, join sites and
+crafts. A price can run into the tens of thousands of Fol, so nothing the logic needs is ever
+behind a purchase. Enemy drops follow `drop_progression` ([Enemy drops](#enemy-drops)),
+killer-move levels `killer_move_progression` ([Killer moves](#killer-moves)); skill-guild checks
+and learn levels may hold progression once the logic can count on reaching them
+([Skillsanity](#skillsanity)).
 
 ## The goal
 
@@ -171,26 +170,61 @@ In open world with `character_items`, and always in hub mode, the party rules ar
 
 - **No lockouts.** Any member but your story route's hero can be an item: the other hero (Rena
   in Claude's game, Claude in Rena's), Noel, Leon and Dias in either game, Bowman together with
-  Precis, Ashton together with Opera and Ernest. The pool holds as many members as fit the
-  party's 8 places with the hero and your starting character, picked at random when more are
-  allowed. Members who aren't in the pool never join.
-- **`exclude_characters`** keeps the members you list out of the pool, to make room for the ones
-  you want. The hero can't be excluded.
-- **A healer is guaranteed.** Rena and Noel are the only healers, so if neither would be in your
-  party, one of them takes a random pool member's place, unless you have excluded both.
+  Precis, Ashton together with Opera and Ernest. With [the bench](#the-bench) (on by default)
+  the pool holds every member you haven't excluded. Without it, the pool holds as many members
+  as fit the party's 8 places with the hero and your starting character, picked at random when
+  more are allowed. Members who aren't in the pool never join.
+- **`exclude_characters`** keeps the members you list out of the pool (without the bench, to
+  make room for the ones you want). The hero can't be excluded.
+- **A healer is guaranteed** without the bench. Rena and Noel are the only healers, so if
+  neither would be in your party, one of them takes a random pool member's place, unless you
+  have excluded both. With the bench both are in the pool unless you exclude them.
 - In hub mode no join scene runs, so with `story_route: any` both Claude and Rena are items; the
   one you pick at New Game is with you already, so their item does nothing.
 
 **The join level.** In open world and hub mode, with or without `character_items`, a member who
-joins takes the median level of the party members already with you, raised through the game's
-own level-ups or lowered by the levels' average gains (never below the heroes' level-1 values).
-Their equipment and SP stay as they come. Story mode keeps each member's own join level.
+joins takes the median level of the party members in its 8 places (the bench doesn't count),
+raised through the game's own level-ups or lowered by the levels' average gains (never below the
+heroes' level-1 values). Their equipment and SP stay as they come. Story mode keeps each member's
+own join level.
+
+### The bench
+
+`bench` (on by default; open world with `character_items`, and hub mode) gives the party 12
+places: the game's 8 (4 in front, 4 in reserve) and a **bench** of 4 more that Shattered Stars
+0.02.51 keeps. Every member you haven't excluded is an item, and all of them fit.
+
+- **A member who arrives with the 8 places full joins the bench**, with everything they have,
+  instead of taking someone's place.
+- **You choose who fights.** In the camp menu's **Party Order**, L1 / R1 flips the right-hand
+  column between the reserve and the bench, and you swap members in and out as you swap the
+  front and the reserve; your first pick stays held across the flip. **Tactics** flips the same
+  way. Anyone but the hero can be benched, except a member who has joined only for a while.
+- **Benched members are kept, not used.** They keep their equipment, levels and skills, and you
+  can manage them in the camp menu (Equipment, Skills, Tactics, Status, their Specialty
+  settings), but they aren't in play until you bring them in: no Private Actions, specialties,
+  field spells or Link Combos, inns don't heal them, and the endings don't count them.
+- **Lent for a fight they make alone.** When the story needs a benched member for a fight they
+  make alone (Claude in Shingo Forest in Rena's game, Dias or Claude at the Lacour tournament),
+  they are lent to the party for that fight and go back to the bench afterwards with what it
+  gave them.
+- Bench moves wait while the story holds the party (a Private Action, a party split for a
+  scene). Your save keeps the bench; Shattered Stars 0.02.50 can't load a save with anyone on
+  it.
+- `starting_character: any` offers every member you haven't excluded.
+
+Set `bench: false` for the classic 8 places (and a seed that also plays on Shattered Stars
+0.02.50). Story mode, and open world without `character_items`, keep the story's party and
+ignore the option.
 
 ### The starting character
 
 `starting_character` (open world and hub mode; ignored in story mode) puts a member in the
-party from the very start, as its leader. The hero stays in the party. A starting character
-joins at your hero's level, so at level 1 on New Game.
+party from the very start, as its leader. The hero stays in the party, right behind them: your
+starting member takes the party's first place (the one you control in battle, first in every
+menu) and the hero the second. Whatever order you leave in the camp menu (Party Order, and
+Formation > Leader) comes back once a story scene that shuffles the party is over, and your save
+keeps it. A starting character joins at your hero's level, so at level 1 on New Game.
 
 | Value | Effect |
 |---|---|
@@ -216,7 +250,8 @@ wait for their keys:
 
 - **Area keys.** Each world-map entrance stays shut until its area's key arrives. Walking into
   one shows a banner naming the missing key, such as "Salva Pass needed". You start with the
-  Arlia Pass and the Fun City Pass (and the North City Pass when `expel_teleporter` is off).
+  Arlia Pass and the Fun City Pass, and with the North City Pass and the Noel's House Pass too
+  unless `expel_teleporter` and `expel_progression` are both on (the defaults).
 - **Port Hilton's captain.** The sailor at Port Hilton becomes a captain who asks "Where to,
   matey?": **Cross**, **Hoffmann Ruins** (from the point in the story where its ship first
   sails until just before the Final Save Point), **El** (only when the story is ready to sail
@@ -313,8 +348,9 @@ Marsilio's first fight in Fienal, Zand), the side quests' bosses the late game n
 (Flarelizard, Nightmare and Ghost; XINE stays), and the Portal of Sealing.
 
 Progression items in hub mode go only to those chests, the boss fights and, by
-`drop_progression`, enemy drops; never to shops, gifts or crafts. Killer-move levels learned
-past level 30 are expected once Fienal is open.
+`drop_progression`, enemy drops (with skillsanity, guild checks and learn levels too); never to
+shops, gifts or crafts. Killer-move levels and learn levels past level 30, and the guild sets of
+2,700 Fol and up, are expected once Fienal is open.
 
 ## Shops
 
@@ -375,9 +411,9 @@ checks, at 100, 200 and 300 uses).
 default), `hero` (the story route's hero's moves: Claude's, since Rena has none), or `any` (every
 member the logic can count on: the hero, the starting character, and members who join through
 their character item, which then becomes a progression item). Moves learned by level 30 are
-expected from the disc change, the rest from the Final Save Point. A member who may never join
-has no killer-move checks; one who joins only by your choice in the story holds only filler
-there.
+expected from the disc change, the rest from the Final Save Point (on a [hell seed](#hell-seeds),
+all of them from the Fun City arena). A member who may never join has no killer-move checks; one
+who joins only by your choice in the story holds only filler there.
 
 ## Skillsanity
 
@@ -390,8 +426,24 @@ there.
 | `special_only` | Every member knows the first killer move or spell of their list from the start (Claude's Air Slash, Rena's Heal, ...); every other one is an item ("Claude: Shooting Stars"), and each place it was learned is a check instead: a level ("Claude Lv 7: Shooting Stars"), Precis's and Opera's machines, and the Cave of Trials' learn chests. A member who joins past a level gets that level's checks at once. A move you receive before its member joins waits for them. With killer-move checks, a move's levels need the move |
 | `insanity` | Both |
 
-Guild checks and learn points never hold progression items. Item Creation needs its
-specialty's skills, so with craftsanity a craft may wait for the right skill items.
+**Guild checks and learn levels may hold progression items** (keys, characters, other worlds'
+progression), like any other check, once the logic can count on reaching them:
+
+- **A guild check** is expected once one of its set's guilds is in reach: the sets up to
+  1,600 Fol right away, the 2,700-4,500 Fol sets once you've finished Hilton and the Hoffmann
+  Ruins (story mode: from the disc switch; hub mode: once Fienal opens). A guild you can lose for
+  good, like old Clik's, never counts, and with `expel_progression` off only the guilds on Energy
+  Nede do.
+- **A learn level** counts as killer-move levels do: up to level 30 from the disc switch, higher
+  ones from the Final Save Point (hub mode: from the start, higher ones once Fienal opens), and
+  only for members the logic can count on. A member who joins through their character item needs
+  it first, so that character becomes a progression item.
+- Not with `encounter_rate: 0` (no battles, so no Fol and no levels), unless the seed is a
+  [hell seed](#hell-seeds). Precis's and Opera's machines, the Cave of Trials' learn chests and
+  Float never hold progression, and shops never do.
+
+Item Creation needs its specialty's skills, so with craftsanity a craft may wait for the right
+skill items.
 
 With shop slots on, `skillsanity_shop_share` (default 10%) puts some of your skill and move
 items in your shops, sold as themselves with the Archipelago mark: a move for its learn level
@@ -407,6 +459,30 @@ and MP, two thirds more attack, and more intelligence, accuracy and evasion). Wi
 Game asks, offering all three; normally that choice appears only once more than half of the
 Voice Collection has been heard. EXP, Fol, drops and encounters stay the same, so the logic is
 the same on every difficulty.
+
+## Hell seeds
+
+Set `encounter_rate: 0` (no random battles) together with `killer_move_checks`, or with
+`skillsanity` `special_only` or `insanity` (learn levels), and you get a **hell seed**: a game
+where the grind is meant to be preposterously hard. With no random battles, the only fights you
+can train in are the **Fun City Fighting Arena**'s (the desk in Fun City: Duel, Bullying, Team
+and Survival; any member in your party may enter). On a hell seed:
+
+- **The arena is free.** Registering normally costs 2,000 Fol; a hell seed waives the fee. Every
+  arena fight still pays its EXP and Fol, and killer-move uses count there as in any battle. On
+  every other seed the fee stays.
+- **Killer-move levels, learn levels and skill-guild checks count from the arena** and may hold
+  progression items: in story mode from the disc switch, in open world once you've finished the
+  Cave of Red Crystal (and hold the Fun City Pass, which you start with), in hub mode from the
+  start. A key you need may well sit behind a long stretch of arena fights. That's the point.
+- **Setup warns you.** When you choose such a seed, Shattered Stars 0.02.51's setup shows "Hell
+  Seed: no random battles. Killer-move levels and learn points are trained in the Fun City arena,
+  which is free on this seed. Expect a very long grind." on its Archipelago page, and the game
+  logs the same line. Shattered Stars 0.02.50 plays a hell seed the same way, without the
+  warning.
+
+`encounter_rate: 0` without those options is an ordinary seed: the arena's fee stays, and guild
+checks, learn levels and drops hold no progression.
 
 ## Expel
 
@@ -431,13 +507,14 @@ collects them before Expel closes behind you.
 | `world_mode` | `story` (default), `open_world`, `hub` | See [The three world modes](#the-three-world-modes) |
 | `hub_start` | `fun_city` (default), `arlia`, `random_town` | Hub mode only: where New Game puts you |
 | `fienal_requirement` | `fields_and_berle` (default), `fields`, `all_bosses` | Hub mode only: the bosses that open Fienal |
-| `expel_teleporter` | on (default), off | Open world only: once the Synard flies, Fun City's arena takes you back to Expel. Off: Expel reopens only at the late-game save point, and until then holds only non-progression items and this world's own area keys |
+| `expel_teleporter` | on (default), off | Open world only: once the Synard flies, Fun City's arena takes you back to Expel. Off: Expel reopens only at the late-game save point, and until then holds only non-progression items and this world's own area keys; you also start with the North City Pass and the Noel's House Pass |
 | `shuffle_shops` | `off` (default), `specials`, `full` | Turns shop slots into locations; you get what you buy and the check. See [Shops](#shops). Never progression |
 | `story_route` | `any` (default), `claude`, `rena` | `claude` or `rena` starts that hero's game and leaves the other one's locations out. New Game then skips the hero select and the naming screen: the hero keeps the default name (the camp menu's Status page can rename them). With `any`, you choose at New Game, and a location that belongs to only one story holds filler. In hub mode it also picks the hero's own boss (Varmillion or Azamgil). Called `protagonist` in 0.1.x |
 | `starting_character` | `hero` (default), `any`, or a member: `claude`, `rena`, `celine`, `bowman`, `dias`, `precis`, `ashton`, `leon`, `opera`, `ernest`, `noel`, `chisato` | Open world and hub mode: a member who joins at the start and leads. See [The starting character](#the-starting-character) |
 | `exclude_characters` | a list of names, for example `["Bowman", "Leon"]` (default: none) | Open world with `character_items`, and hub mode: these members are never items, so they never join. The hero can't be excluded |
+| `bench` | on (default), off | Open world with `character_items`, and hub mode: 12 places, the game's 8 and a bench of 4, so every member you haven't excluded is an item. Needs Shattered Stars 0.02.51; off keeps the classic 8. See [The bench](#the-bench) |
 | `missable_locations` | `exclude` (default), `include`, `remove` | See [Missable locations](#missable-locations) |
-| `expel_progression` | on (default), off | Off: keep other players' progression items out of Expel |
+| `expel_progression` | on (default), off | Off: keep other players' progression items out of Expel; in open world you then also start with the North City Pass and the Noel's House Pass |
 | `cave_of_trials` | off (default), on | Adds the Cave of Trials, a very hard post-game dungeon, with its chests, gifts and bosses (in hub mode behind the Cave of Trials Key) |
 | `boss_checks` | on (default), off | Defeating a boss (story, side quest or Cave of Trials) is a location. Indalecio is the goal, never a location |
 | `character_items` | off (default), on | Party members join through items. See [Party members](#party-members). Always on in hub mode |
@@ -452,7 +529,7 @@ collects them before Expel closes behind you.
 | `skillsanity_shop_share` | 0 to 100 (default 10) | With `shuffle_shops` and skillsanity: the share of your skill and move items sold in your shops |
 | `traps` | 0 to 100 (default 0) | The percentage of this world's filler replaced by traps |
 | `exp_multiplier`, `fol_multiplier` | 1 to 10 (default 1) | Multiplies the EXP or Fol a battle awards |
-| `encounter_rate` | 0 to 200% (default 100) | How often random encounters happen. 0 turns them off |
+| `encounter_rate` | 0 to 200% (default 100) | How often random encounters happen. 0 turns them off; with killer-move checks or learn levels that makes a [hell seed](#hell-seeds) |
 | `difficulty` | `earth` (default), `galaxy`, `universe`, `any` | See [Difficulty](#difficulty) |
 | `death_link` | off (default), on | See [DeathLink](#deathlink) |
 
@@ -490,8 +567,8 @@ Indalecio. The three fights the story lets you lose are not part of hub mode.
 
 ## Installing the .apworld
 
-1. Download `so2.apworld` and `Star.Ocean.The.Second.Story.yaml` from the
-   [latest release](https://github.com/IronJade/Shattered-Stars/releases/latest).
+1. Download `so2.apworld` and `Star.Ocean.The.Second.Story.yaml` from the world's own
+   release, [so2.apworld 0.2.1](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.1) (the game's releases don't carry them any more).
 2. Copy `so2.apworld` into the **`custom_worlds`** folder of your Archipelago installation. If
    an older `so2.apworld` is there, replace it.
 3. Make sure there is only one copy of the world: not one in `custom_worlds` and another
@@ -564,7 +641,8 @@ Open the setup program and go to its **Archipelago** page:
 1. **Seed:** press **Browse...** and choose the `AP_<number>.zip` (Browse opens Archipelago's
    `output` folder) or your `.apso2` file. If the zip holds seeds for more than one Star Ocean
    player, a **Your slot** list appears: choose yours. Setup checks the seed at once and shows
-   the seed and slot it was made for, and how many locations it has, or says what is wrong.
+   the seed and slot it was made for, and how many locations it has, or says what is wrong. A
+   [hell seed](#hell-seeds) gets a warning under that line.
 2. **Address:** enter the room's server address, such as `archipelago.gg:38281`. A `ws://` or
    `wss://` address works too; use whatever the host gives you.
 3. **Slot name:** the box hints at the slot name stored in your seed. Enter your slot name.
@@ -595,7 +673,9 @@ the seed by mistake, and the seed can never save over your ordinary saves.
   seed's and slot's) onto the seed's own card. Your ordinary card itself isn't changed.
 - Each save's Archipelago progress is kept in a small file beside the card (for example
   `memcard1.slot03.ap.json`), so the card itself stays compatible with the console. Keep these
-  files with the card when you back it up or move it.
+  files with the card when you back it up or move it. Since 0.02.51 it also keeps items still
+  waiting to be given, the bench, and Dias between his tournament fights; Shattered Stars 0.02.50
+  refuses such a save rather than lose them.
 
 **Only the seed's own saves load.** With a seed, a save loads only when the file beside it names
 this seed and slot and shows the save is exactly as the game wrote it. A save from another seed
@@ -629,7 +709,9 @@ apply.
   message names the real item and its owner: "Sent Hookshot to Alice." Your own items read as
   usual, for example "Got Blueberries."
 - Items from other players arrive the next time you are free to walk around, with a banner such
-  as "Received Revival Card from Alice."
+  as "Received Revival Card from Alice." An item that doesn't fit (twenty of a kind already)
+  steps aside with one banner ("Inventory full: Blackberries waiting") and arrives once there is
+  room; everything else keeps coming meanwhile.
 
   <img src="https://raw.githubusercontent.com/IronJade/Shattered-Stars/main/docs/images/ap-item-received.png" alt="A banner reading 'Received Blueberries from Bob' over the village of Arlia" width="560">
 
@@ -644,7 +726,7 @@ apply.
 
 - **Some of the new texts are English on every disc**: Port Hilton's captain ("Where to,
   matey?"), the hub's questions ("Face Shigeo now?" and the arena's options), the character
-  select's descriptions, and the banners (as before).
+  select's descriptions, the hell seed's warning, and the banners (as before).
 - **The leader in open world and hub mode:** a dash's afterimages still show the hero, and a long
   scene keeps the hero until free play (for example the opening's scenes, or a chamber's scene
   after the hero's own gesture).
@@ -664,8 +746,10 @@ apply.
 |---|---|
 | "Did not load ... as its game ... is already loaded." | The world is installed twice. Keep one copy only, in `custom_worlds` |
 | Setup won't accept your disc image | The North American, European, French and German discs work, both from the same release; Japanese discs don't yet. See [Installing and Setup](Installing-and-Setup#your-disc-images) |
-| "unsupported version 2" (or 3) | The seed uses 0.2.0's features and your Shattered Stars is older. Install 0.02.50 |
-| An open-world seed can't be finished | It was probably generated with `so2.apworld` 0.1.0. Install 0.2.0 and generate again (see [What changed in 0.1.1](#what-changed-in-011)) |
+| "unsupported version 2" (or 3) | The seed uses 0.2.0's features and your Shattered Stars is older. Install 0.02.51 |
+| "unsupported version 4" | The seed has [the bench](#the-bench) (0.2.1, on by default in open world with `character_items` and in hub mode) and your Shattered Stars is older. Install 0.02.51, or generate again with `bench: false` |
+| An open-world seed can't be finished | It was probably generated with `so2.apworld` 0.1.0. Install 0.2.1 and generate again (see [What changed in 0.1.1](#what-changed-in-011)) |
+| "No more spots to place ... Unplaced items: North City Pass" (or Noel's House Pass) | An open-world game with `expel_progression` or `expel_teleporter` off couldn't be generated with 0.2.0. Install 0.2.1, which starts you with those passes |
 | The connection is refused | Check the slot name and password against what the host gave you. The game reports the server's refusal rather than failing silently |
 | Setup says the seed isn't valid, or the zip holds no Star Ocean seed | Star Ocean wasn't one of the games generated, or the file is damaged. Get a fresh copy from the host |
 | "This archive holds 2 Star Ocean seeds: choose your slot below." | Pick yours in the **Your slot** list |
@@ -673,6 +757,52 @@ apply.
 | Your ordinary saves aren't there | A seed is chosen, so the seed's own card is used. Turn Archipelago off, or clear the seed |
 | An option in your YAML has no effect | 0.1.x names: `protagonist` is now `story_route`, `drops_as_checks` is now `enemy_dropsanity` |
 | You don't receive items | Items arrive in free play, not during scenes, menus or battles |
+
+## What changed in 0.2.1
+
+Version 0.2.1 of the world goes with Shattered Stars 0.02.51, and is the first released on its
+own ([so2.apworld 0.2.1](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.1); the game: [Shattered Stars 0.02.51](https://github.com/IronJade/Shattered-Stars/releases/tag/v0.02.51)):
+
+- **The bench** (`bench`, on by default): in open world with `character_items` and in hub mode,
+  every member you haven't excluded is in the pool, with no random choice, and up to 12 fit. The
+  healer guarantee is no longer needed then. More members also means more killer-move levels,
+  crafts and learn levels as checks. A bench seed needs Shattered Stars 0.02.51. See
+  [The bench](#the-bench).
+- **Open-world games that wouldn't generate.** With `expel_progression` off (and the teleporter
+  on), a Star Ocean world alone, or with only other Star Ocean players, stopped with "No more
+  spots to place ... Unplaced items: North City Pass"; with `boss_checks` off and either Expel
+  option off, the same happened to the Noel's House Pass. In open world you now start with both
+  passes, as well as the Arlia and Fun City passes, unless `expel_teleporter` and
+  `expel_progression` are both on.
+- **Skillsanity's guild checks and learn levels may hold progression** (see
+  [Skillsanity](#skillsanity)). This also fixes a rare mix that couldn't be generated at all.
+- **Hell seeds** (see [Hell seeds](#hell-seeds)).
+
+**Your seeds.** Seeds made with 0.2.0 keep working on Shattered Stars 0.02.50 and 0.02.51. With
+0.2.1, the same options and seed number make the same seed as 0.2.0 unless the bench applies (on
+by default; `bench: false` gives the seed from before the option), an open-world player has
+`expel_teleporter` or `expel_progression` off, a player has `skillsanity` on, or a player's seed
+is a hell seed.
+
+And in Shattered Stars 0.02.51:
+
+- **Your starting member leads from the first place**, the hero second, and the order you set
+  in the camp menu stays (see [The starting character](#the-starting-character)).
+- **The bench** in Party Order and Tactics, and **the hell seed's warning** in setup.
+- **Items still waiting to be given are kept when you save.** A check that gives several items
+  (a skill guild set, a boss, a craft, a killer-move level...) hands them out one at a time. A
+  save made while some were still waiting lost them for good; now they come back when you load
+  it, and nothing is given twice. Loading an older save after a game over, or after quitting
+  without saving, also gives you the items of the checks you had made since.
+- **A full inventory no longer holds up everything else you receive**: the item that doesn't fit
+  waits ("Inventory full: Blackberries waiting") and everything behind it keeps arriving.
+- **A shut door no longer lets you walk off the map** (open world and hub mode): at a door the
+  seed keeps shut, you now stop at the doorway.
+- **A full party no longer loses a member** when someone joins just for a fight (Claude in
+  Shingo Forest in Rena's game, Dias or Claude at the Lacour tournament) and the scene moved
+  people around meanwhile.
+- **Dias keeps his own levels and gear through the Lacour tournament** (a Dias you received or
+  started with), instead of coming out at the tournament's level with his starting equipment.
 
 ## What changed in 0.2.0
 

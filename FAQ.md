@@ -135,7 +135,9 @@ You can turn the PlayStation's colour dithering on or off.
 ### Where do I download it?
 
 From the [Releases page](https://github.com/IronJade/Shattered-Stars/releases/latest): the Windows zip or the Linux tarball. You can also
-[build it from source](Building-from-Source).
+[build it from source](Building-from-Source). The Archipelago world (`so2.apworld` and its
+options template) has releases of its own, apart from the game's:
+[so2.apworld 0.2.1](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.1).
 
 ## Archipelago and mods
 
@@ -146,9 +148,10 @@ world, or a hub with the whole game open from the start. See [Archipelago](Archi
 
 ### Which version of the Archipelago world do I need?
 
-`so2.apworld` 0.2.0, released with Shattered Stars 0.02.50. A 0.2.0 seed that uses its new
-features needs Shattered Stars 0.02.50; Shattered Stars 0.02.50 also plays seeds made with
-0.1.0 and 0.1.1. See [Archipelago](Archipelago#what-changed-in-020).
+`so2.apworld` 0.2.1, from [its own release](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.1), with Shattered Stars 0.02.51. A seed made
+with the bench (on by default in open world with `character_items` and in hub mode) needs
+Shattered Stars 0.02.51; Shattered Stars 0.02.51 also plays seeds made with 0.2.0, 0.1.1 and
+0.1.0. See [Archipelago](Archipelago#what-changed-in-021).
 
 ### Where did my saves go while I play a seed?
 

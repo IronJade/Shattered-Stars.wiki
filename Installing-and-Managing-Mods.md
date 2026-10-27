@@ -174,7 +174,7 @@ long as they don't touch the places the seed changes.
 
 A mod marked with a red **x** is never loaded, even if it is ticked. Click it to read the
 reason in its info panel, for example "It can't be loaded: needs port version 9.0 or newer
-(this is 0.02.50)." The reasons are:
+(this is 0.02.51)." The reasons are:
 
 - its `mod.json` is missing, isn't valid, or lacks a required field;
 - a patch file its `mod.json` lists is missing from its folder;

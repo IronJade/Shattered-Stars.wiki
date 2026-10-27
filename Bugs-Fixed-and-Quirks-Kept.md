@@ -203,6 +203,22 @@ the port didn't yet do what the original does. These were fixed in **0.02.50**:
 | **The Cave of Trials' learn chests in Archipelago seeds.** In seeds made with `so2.apworld` 0.1.x and the Cave of Trials on, the three spots where Leon learns Extinction, Ashton tri-Ace and Celine Meteor Swarm counted as item chests, and opening one made the game read and write outside the party members' records | 0.01.00 | Nothing is learned or written there, and the spot gives or sends its location's item. Script commands that pick a member's move by number now check that the number is in range (the original's own scripts always pass one that is). 0.2.0 seeds no longer have those locations |
 | **The shop mark that never showed.** 0.02.00 meant to show Archipelago shop slots still to check in another colour, but the colour was set too late to take effect, so they looked like any other entry | 0.02.00 | The Archipelago logo marks them; see [Archipelago](Archipelago#shops). Buying from such a slot also gives you what you bought now, as well as the check |
 
+And in **0.02.51**, all of them in Archipelago games (details on
+[Archipelago](Archipelago#what-changed-in-021)):
+
+- **Items still waiting to be given were lost when you saved.** A check that gives several items
+  hands them out one at a time; a save made before the last one arrived didn't keep the rest.
+  They are kept with the save now, and nothing is given twice.
+- **A full inventory held up everything else you received**, other players' items included,
+  until you made room. The item that doesn't fit now waits on its own.
+- **A door a seed keeps shut let you walk off the map** (open world and hub mode), and you could
+  get stuck. You now stop at the doorway.
+- **A member borrowed for a fight could push someone out of a full party** (Claude in Shingo
+  Forest in Rena's game, Dias or Claude at the Lacour tournament) when the scene moved people
+  around meanwhile. The game now remembers who borrowed the place.
+- **Dias came out of the Lacour tournament** at the tournament's level with his starting
+  equipment, when you had received him or started with him. He now comes out as he went in.
+
 ## Reporting a new one
 
 Found something that looks like a bug in the original, or a difference from the console?
