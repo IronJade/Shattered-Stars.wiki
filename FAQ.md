@@ -136,8 +136,9 @@ You can turn the PlayStation's colour dithering on or off.
 
 From the [Releases page](https://github.com/IronJade/Shattered-Stars/releases/latest): the Windows zip or the Linux tarball. You can also
 [build it from source](Building-from-Source). The Archipelago world (`so2.apworld` and its
-options template) has releases of its own, apart from the game's:
-[so2.apworld 0.2.1](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.1).
+options template) and the PopTracker pack have releases of their own, apart from the game's:
+[so2.apworld 0.2.2](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.2) and
+[PopTracker pack 1.0.0](https://github.com/IronJade/Shattered-Stars/releases/tag/poptracker-v1.0.0).
 
 ## Archipelago and mods
 
@@ -148,10 +149,17 @@ world, or a hub with the whole game open from the start. See [Archipelago](Archi
 
 ### Which version of the Archipelago world do I need?
 
-`so2.apworld` 0.2.1, from [its own release](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.1), with Shattered Stars 0.02.51. A seed made
+`so2.apworld` 0.2.2, from [its own release](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.2), with Shattered Stars 0.03.00. A seed made
 with the bench (on by default in open world with `character_items` and in hub mode) needs
-Shattered Stars 0.02.51; Shattered Stars 0.02.51 also plays seeds made with 0.2.0, 0.1.1 and
-0.1.0. See [Archipelago](Archipelago#what-changed-in-021).
+Shattered Stars 0.02.51 or later; Shattered Stars 0.03.00 also plays seeds made with 0.2.1, 0.2.0,
+0.1.1 and 0.1.0. See [Archipelago](Archipelago#what-changed-in-022).
+
+### Does it work with trackers?
+
+Yes: [Universal Tracker](Trackers#universal-tracker), with no YAML, and a
+[PopTracker pack](Trackers#poptracker) made for this world. With Shattered Stars 0.03.00 connected,
+both follow your game: the map you're on, and in story mode how far the story has got. The pack's
+real maps are drawn from your own disc by the game. See [Trackers](Trackers).
 
 ### Where did my saves go while I play a seed?
 

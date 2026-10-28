@@ -185,6 +185,7 @@ list.
 | `--mods DIR` | Read mods from another folder |
 | `--ap-seed FILE` | Play an [Archipelago](Archipelago#playing-offline) seed for this run only: the generator's zip or a `.apso2` |
 | `--ap-seed-entry NAME` | With `--ap-seed`: which seed to play, when the zip holds several Star Ocean seeds |
+| `--render-tracker-maps [DIR]` | Draw the [PopTracker pack's maps](Trackers#maps-from-your-own-disc) from your Disc 1 into PopTracker's override folder for the pack (or into DIR), then exit. Opens no window, saves nothing else |
 | `--debug` | Open a debug console in the terminal, for testing (see below) |
 | `--version` | Print the version and exit |
 

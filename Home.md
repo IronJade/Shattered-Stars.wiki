@@ -13,7 +13,8 @@ It is **not an emulator**, and it contains **no game code or data**. Everything 
 needs (maps, models, music, text, movies) is read from your disc images while you play.
 
 - Source code: [github.com/IronJade/Shattered-Stars](https://github.com/IronJade/Shattered-Stars)
-- Version: 0.02.51 (the Archipelago world, `so2.apworld`, is 0.2.1, released on its own)
+- Version: 0.03.00 (the Archipelago world, `so2.apworld`, is 0.2.2 and the PopTracker pack
+  1.0.0, each released on its own)
 - Licence: MIT
 - Maintainer: IronJade
 
@@ -38,6 +39,10 @@ needs (maps, models, music, text, movies) is read from your disc images while yo
 - **Archipelago built in.** Play in an [Archipelago](Archipelago) multiworld randomizer, with
   the network client built into the game: the story, an open world, or a hub with the whole
   game open from the start, with a party of up to twelve.
+- **Trackers that follow you.** [Universal Tracker](Trackers#universal-tracker) and a
+  [PopTracker pack](Trackers#poptracker) show what you can reach by the world's own logic. The game
+  tells them the map you're on and how far the story has got, and draws the pack's maps from your
+  own disc.
 - **Four releases.** The North American, European, French and German discs all play, each
   with its own text, on the same verified game logic ([Installing and Setup](Installing-and-Setup#your-disc-images)).
 - **Mods without touching your discs.** Small patch files can change chests, doors, items,
@@ -58,10 +63,13 @@ The port is complete enough to play the whole game:
 | Saves | Byte-compatible with real memory cards, in each release's own format |
 | Releases | North American, European (English), French and German; Japanese later |
 | Archipelago | Playable: story, open-world and hub modes; entrance shuffle is planned |
+| Trackers | Universal Tracker and a PopTracker pack, with story awareness and maps from your own disc ([Trackers](Trackers)) |
 | Mod manager | Done: packages, load order, conflict warnings and a verified list ([Modding](Modding)) |
 
-Download the [latest release](https://github.com/IronJade/Shattered-Stars/releases/latest) (0.02.51), or [build it from source](Building-from-Source).
-The Archipelago world has releases of its own: [so2.apworld 0.2.1](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.1).
+Download the [latest release](https://github.com/IronJade/Shattered-Stars/releases/latest) (0.03.00), or [build it from source](Building-from-Source).
+The Archipelago world and the PopTracker pack have releases of their own:
+[so2.apworld 0.2.2](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.2) and
+[PopTracker pack 1.0.0](https://github.com/IronJade/Shattered-Stars/releases/tag/poptracker-v1.0.0).
 
 ## Pages
 
@@ -75,6 +83,7 @@ The Archipelago world has releases of its own: [so2.apworld 0.2.1](https://githu
 - [Installing and Managing Mods](Installing-and-Managing-Mods): installing, ordering and
   removing mods in the setup program
 - [Archipelago](Archipelago): the multiworld randomizer
+- [Trackers](Trackers): Universal Tracker, the PopTracker pack, and the maps from your own disc
 - [FAQ](FAQ): common questions
 
 **Making and modding**

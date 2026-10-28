@@ -4,14 +4,17 @@ Shattered Stars can play *Star Ocean: The Second Story* as part of an
 [Archipelago](https://archipelago.gg) multiworld. The network client is built into the game,
 so there is no separate client program to run.
 
-This page describes **`so2.apworld` 0.2.1**, the world that goes with **Shattered Stars 0.02.51**.
+This page describes **`so2.apworld` 0.2.2**, the world that goes with **Shattered Stars 0.03.00**.
+The trackers that follow it, Universal Tracker and the PopTracker pack, have a page of their own:
+[Trackers](Trackers).
 
 > [!IMPORTANT]
-> **A seed made with the bench needs Shattered Stars 0.02.51.** The bench is on by default in
-> 0.2.1 for open world with `character_items` and for hub mode. Shattered Stars 0.02.50 refuses
-> such a seed with "unsupported version 4" and plays every other 0.2.1 seed (a hell seed without
-> its warning). Shattered Stars 0.02.51 plays every seed: 0.2.1's, 0.2.0's, and those made with
-> 0.1.0 and 0.1.1. See [What changed in 0.2.1](#what-changed-in-021).
+> **A seed made with the bench needs Shattered Stars 0.02.51 or later.** The bench is on by
+> default (since 0.2.1) for open world with `character_items` and for hub mode. Shattered Stars
+> 0.02.50 refuses such a seed with "unsupported version 4" and plays every other 0.2.1 and 0.2.2
+> seed (a hell seed without its warning). Shattered Stars 0.03.00 plays every seed: 0.2.2's,
+> 0.2.1's, 0.2.0's, and those made with 0.1.0 and 0.1.1. See
+> [What changed in 0.2.2](#what-changed-in-022) and [in 0.2.1](#what-changed-in-021).
 
 ## What is Archipelago?
 
@@ -37,13 +40,14 @@ Some terms used below:
 
 ## What you need
 
-- **Shattered Stars 0.02.51**, set up with your own disc images of the North American,
+- **Shattered Stars 0.03.00** (0.02.51 plays 0.2.2's seeds too, without telling trackers your
+  map and story), set up with your own disc images of the North American,
   European, French or German release (see [Installing and Setup](Installing-and-Setup)). One
   seed works with any of them, so the players of a multiworld can each use their own release.
 - **Archipelago 0.6.8 or newer**, from [archipelago.gg](https://archipelago.gg).
 - **This world's `.apworld` file** (`so2.apworld`) and its options template
   (downloaded as `Star.Ocean.The.Second.Story.yaml`), from the world's own release,
-  [so2.apworld 0.2.1](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.1). The world is released apart from the game, so either can
+  [so2.apworld 0.2.2](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.2). The world is released apart from the game, so either can
   be updated without the other. They can also be built from source
   ([Building from Source](Building-from-Source#the-apworld)).
 
@@ -568,7 +572,7 @@ Indalecio. The three fights the story lets you lose are not part of hub mode.
 ## Installing the .apworld
 
 1. Download `so2.apworld` and `Star.Ocean.The.Second.Story.yaml` from the world's own
-   release, [so2.apworld 0.2.1](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.1) (the game's releases don't carry them any more).
+   release, [so2.apworld 0.2.2](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.2) (the game's releases don't carry them any more).
 2. Copy `so2.apworld` into the **`custom_worlds`** folder of your Archipelago installation. If
    an older `so2.apworld` is there, replace it.
 3. Make sure there is only one copy of the world: not one in `custom_worlds` and another
@@ -721,6 +725,9 @@ apply.
   have, in a player's or an item's name, shows as a similar character or a space.
 - Setup's [Gameplay](Installing-and-Setup#gameplay) page can make text appear at once and move
   on by itself, which helps through the story's long scenes. It never answers a choice for you.
+- **Trackers** can follow along, next to the game: Universal Tracker and the PopTracker pack
+  ([Trackers](Trackers)). They update while the game is online; checks you make offline show once
+  it reconnects.
 
 ## Known issues
 
@@ -739,6 +746,8 @@ apply.
 - **On the French and German discs**, a very long item name in a shop list may run under the
   Archipelago mark.
 - **Entrance shuffle** is designed but not built yet.
+- **Trackers update only while the game is online**
+  ([Trackers](Trackers#trackers-update-when-the-game-is-online)).
 
 ## Troubleshooting
 
@@ -746,10 +755,10 @@ apply.
 |---|---|
 | "Did not load ... as its game ... is already loaded." | The world is installed twice. Keep one copy only, in `custom_worlds` |
 | Setup won't accept your disc image | The North American, European, French and German discs work, both from the same release; Japanese discs don't yet. See [Installing and Setup](Installing-and-Setup#your-disc-images) |
-| "unsupported version 2" (or 3) | The seed uses 0.2.0's features and your Shattered Stars is older. Install 0.02.51 |
-| "unsupported version 4" | The seed has [the bench](#the-bench) (0.2.1, on by default in open world with `character_items` and in hub mode) and your Shattered Stars is older. Install 0.02.51, or generate again with `bench: false` |
-| An open-world seed can't be finished | It was probably generated with `so2.apworld` 0.1.0. Install 0.2.1 and generate again (see [What changed in 0.1.1](#what-changed-in-011)) |
-| "No more spots to place ... Unplaced items: North City Pass" (or Noel's House Pass) | An open-world game with `expel_progression` or `expel_teleporter` off couldn't be generated with 0.2.0. Install 0.2.1, which starts you with those passes |
+| "unsupported version 2" (or 3) | The seed uses 0.2.0's features and your Shattered Stars is older. Install 0.03.00 |
+| "unsupported version 4" | The seed has [the bench](#the-bench) (0.2.1, on by default in open world with `character_items` and in hub mode) and your Shattered Stars is older. Install 0.03.00, or generate again with `bench: false` |
+| An open-world seed can't be finished | It was probably generated with `so2.apworld` 0.1.0. Install 0.2.2 and generate again (see [What changed in 0.1.1](#what-changed-in-011)) |
+| "No more spots to place ... Unplaced items: North City Pass" (or Noel's House Pass) | An open-world game with `expel_progression` or `expel_teleporter` off couldn't be generated with 0.2.0. Install 0.2.2 (since 0.2.1 you start with those passes) |
 | The connection is refused | Check the slot name and password against what the host gave you. The game reports the server's refusal rather than failing silently |
 | Setup says the seed isn't valid, or the zip holds no Star Ocean seed | Star Ocean wasn't one of the games generated, or the file is damaged. Get a fresh copy from the host |
 | "This archive holds 2 Star Ocean seeds: choose your slot below." | Pick yours in the **Your slot** list |
@@ -757,6 +766,43 @@ apply.
 | Your ordinary saves aren't there | A seed is chosen, so the seed's own card is used. Turn Archipelago off, or clear the seed |
 | An option in your YAML has no effect | 0.1.x names: `protagonist` is now `story_route`, `drops_as_checks` is now `enemy_dropsanity` |
 | You don't receive items | Items arrive in free play, not during scenes, menus or battles |
+| A tracker can't connect, or shows something unexpected | See [Trackers](Trackers#troubleshooting) |
+
+## What changed in 0.2.2
+
+Version 0.2.2 of the world goes with Shattered Stars 0.03.00 and the PopTracker pack 1.0.0, each
+released on its own ([so2.apworld 0.2.2](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.2);
+the game: [Shattered Stars 0.03.00](https://github.com/IronJade/Shattered-Stars/releases/tag/v0.03.00);
+the pack: [PopTracker pack 1.0.0](https://github.com/IronJade/Shattered-Stars/releases/tag/poptracker-v1.0.0)).
+It adds tracker support ([Trackers](Trackers)):
+
+- **Universal Tracker without your YAML.** UT rebuilds your room from its own data (every option,
+  your party pool, the hub's start town), and lists exactly what the generator counted on, in
+  story order. `/explain <location>` says what a location needs: the world's rules are now data
+  (Archipelago's Rule Builder), with the same logic as 0.2.1's. A room UT can't rebuild is refused
+  with a message naming the `so2.apworld` to install.
+- **The room carries its logic** (about 4 to 35 KB of slot data), which the PopTracker pack
+  evaluates: green in logic, red not, the same as UT.
+- **Story mode follows the story** in both trackers, with Shattered Stars 0.03.00 connected
+  ([Story awareness](Trackers#story-awareness-story-mode)).
+- **Older rooms** track in UT with 0.2.2 installed: 0.2.1's exactly, 0.2.0's too, with a warning
+  when Skillsanity is on; a 0.2.0 hell seed is refused ([Older rooms](Trackers#older-rooms)). In
+  PopTracker an older room is a checklist.
+
+**Your seeds.** The same options and seed number make the same seed as 0.2.1: the same items in
+the same places and the same spoiler. Only the version number written into the seed changes, and
+the room's slot data gains three keys for trackers. There are no new options.
+
+And in Shattered Stars 0.03.00:
+
+- **Trackers follow your game.** While it is connected to its room, the game keeps the map you're
+  on (and your position on a world map) and the story's chapter in the server's data storage, so
+  trackers can switch to your map and follow the story. Offline, with Archipelago off or with
+  another room's seed it writes nothing, and nothing goes into your saves.
+- **Maps for PopTracker from your own disc**: setup's **Render tracker maps for PopTracker**
+  button, or `--render-tracker-maps`, draws every area, every room (with a lettered box at each
+  doorway) and both world maps into PopTracker's override folder for the pack
+  ([Maps from your own disc](Trackers#maps-from-your-own-disc)).
 
 ## What changed in 0.2.1
 
@@ -875,7 +921,7 @@ open-world Star Ocean slot generated with 0.1.0, generate it again.
 ## For developers
 
 The seed format, the client's design and the world's logic are documented in the repository:
-[docs/ap/seed_format.md](https://github.com/IronJade/Shattered-Stars/blob/main/docs/ap/seed_format.md),
-[docs/ap/apworld.md](https://github.com/IronJade/Shattered-Stars/blob/main/docs/ap/apworld.md)
-and the world's source in
+[docs/apworld/seed_format.md](https://github.com/IronJade/Shattered-Stars/blob/main/docs/apworld/seed_format.md),
+[docs/apworld/apworld.md](https://github.com/IronJade/Shattered-Stars/blob/main/docs/apworld/apworld.md)
+(its trackers: [Trackers](Trackers#for-developers)) and the world's source in
 [apworld/so2](https://github.com/IronJade/Shattered-Stars/tree/main/apworld/so2).

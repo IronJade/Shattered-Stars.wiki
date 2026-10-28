@@ -6,6 +6,7 @@
 - [Bugs Fixed and Quirks Kept](Bugs-Fixed-and-Quirks-Kept)
 - [Installing and Managing Mods](Installing-and-Managing-Mods)
 - [Archipelago](Archipelago)
+- [Trackers](Trackers)
 - [FAQ](FAQ)
 
 **Making and modding**

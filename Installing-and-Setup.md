@@ -53,27 +53,33 @@ needs it from New Game.)
 ## Downloads
 
 Each release has two packages, one per system, on the
-[Releases page](https://github.com/IronJade/Shattered-Stars/releases/latest). The 0.02.50
+[Releases page](https://github.com/IronJade/Shattered-Stars/releases/latest). The 0.03.00
 files are:
 
 | Package | Contents |
 |---|---|
-| `ShatteredStars-0.02.50-win64.zip` | `shattered-stars.exe` (the game), `setup.exe` (the setup program), `SDL3.dll`, the README, `LICENSE`, the third-party licences and an empty `discs` folder |
-| `ShatteredStars-0.02.50-linux-x86_64.tar.gz` | `shattered-stars` (the game), `shattered-stars-setup` (the setup program), the README, `LICENSE`, the third-party licences, an empty `discs` folder, and `install-desktop-entry.sh` with a `desktop` folder (the optional menu entries and icon) |
+| `ShatteredStars-0.03.00-win64.zip` | `shattered-stars.exe` (the game), `setup.exe` (the setup program), `SDL3.dll`, the README, `LICENSE`, the third-party licences and an empty `discs` folder |
+| `ShatteredStars-0.03.00-linux-x86_64.tar.gz` | `shattered-stars` (the game), `shattered-stars-setup` (the setup program), the README, `LICENSE`, the third-party licences, an empty `discs` folder, and `install-desktop-entry.sh` with a `desktop` folder (the optional menu entries and icon) |
 
 The packages are self-contained: there is no installer, and nothing else to install. If no
 release is published yet, see [Building from Source](Building-from-Source).
 
+The Archipelago world and the PopTracker pack are downloads of their own, from their own releases:
+[so2.apworld 0.2.2](https://github.com/IronJade/Shattered-Stars/releases/tag/apworld-v0.2.2)
+([Archipelago](Archipelago)) and
+[PopTracker pack 1.0.0](https://github.com/IronJade/Shattered-Stars/releases/tag/poptracker-v1.0.0)
+([Trackers](Trackers)).
+
 ## Installing
 
-**Windows:** unzip `ShatteredStars-0.02.50-win64.zip` anywhere you like, for example in your
+**Windows:** unzip `ShatteredStars-0.03.00-win64.zip` anywhere you like, for example in your
 Documents folder, and run **`setup.exe`**.
 
 **Linux:** unpack the archive and run the setup program:
 
 ```sh
-tar xzf ShatteredStars-0.02.50-linux-x86_64.tar.gz
-cd ShatteredStars-0.02.50-linux-x86_64
+tar xzf ShatteredStars-0.03.00-linux-x86_64.tar.gz
+cd ShatteredStars-0.03.00-linux-x86_64
 ./shattered-stars-setup
 ```
 
@@ -214,7 +220,7 @@ mods enabled, the game plays unmodified. Everything on this page is explained in
 </p>
 
 Where you choose an Archipelago seed and, to play online, the room's server, your slot name and
-its password. With no seed, the game plays as the original. The page has three parts:
+its password. With no seed, the game plays as the original. The page has four parts:
 
 - **Seed:** **Browse...** starts in Archipelago's own `output` folder (or in the folder of the
   seed already chosen). Choose the `AP_<number>.zip` the generator made (no need to unpack it)
@@ -226,6 +232,12 @@ its password. With no seed, the game plays as the original. The page has three p
   whether it holds saves yet, and **Open folder** shows it.
 - **Server:** the **Address** (leave it empty to play offline), the **Slot name** (the box hints
   at the one in your seed) and the **Password**, with **Show**.
+- **Trackers** (at the bottom; it needs only a valid Disc 1, no seed): **Render tracker maps for
+  PopTracker** draws the PopTracker pack's maps from your Disc 1 into PopTracker's override folder
+  for the pack (862 images, about 20 seconds). A progress bar shows how far it is, and the rest of
+  setup can be used meanwhile; at the end it says where the images went, with **Open folder**.
+  Closing setup stops it and keeps the images made so far. See
+  [Trackers](Trackers#maps-from-your-own-disc).
 
 **The on / off switch.** The Archipelago row in the list of pages has a switch of its own. Off,
 the game plays exactly as the original, on your ordinary memory cards, and the seed and server
